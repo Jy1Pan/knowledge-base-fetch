@@ -12,7 +12,7 @@
 	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.pv-magazine-australia.com/</link>
 	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
-	<lastBuildDate>Fri, 27 Nov 2026 06:23:22 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 30 Nov 2026 00:01:50 +0000</lastBuildDate>
 	<language>en-AU</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,139 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Queensland boosts solar panel and battery recycling capacity</title>
+		<link>https://www.pv-magazine-australia.com/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 00:01:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Modules]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18912</guid>
+
+					<description><![CDATA[The Queensland government has committed $11.4 million to deliver the state’s first dedicated battery recycling facility and expand solar panel recycling capacity.]]></description>
+										<content:encoded><![CDATA[
+<p>EcoBatt has secured a $10 million (USD 6.64 million) Queensland government grant to support the development of an all-chemistries battery recycling facility in Brisbane, and Pan Pacific Recycling has locked in $1.4 million to expand solar panel recycling capacity at its existing plant on the city’s southern fringe. The two projects are expected to divert more than 46,500 tonnes of solar and battery waste from landfill annually while recovering valuable materials like silver, copper, glass, and lithium.</p>
+
+
+
+<p>Pan Pacific is planning to double solar panel recycling capacity at its Crestmead facility which has been <a href="https://www.pv-magazine-australia.com/2024/10/10/queensland-solar-panel-recycling-solution-aims-to-scale-up-nationwide/">operating commercially</a> since 2024. The plant is capable of dismantling panels back to their core materials including glass, metals and semiconductors, with 99% of materials retrieved and ready for market.</p>
+
+
+
+<p>The expanded facility is forecast to divert an additional 2,134 tonnes of waste from landfill each year.&nbsp;</p>
+
+
+
+<p>“This funding will help us expand our facility to double our recycling capabilities for <a href="https://www.pv-magazine-australia.com/2026/11/12/federal-government-cancels-panel-recycling-pilot-considers-next-steps/">end-of-life solar panels</a> and associated products,” Pan Pacific Recycling Chief Technical Officer John Hill said. “It will mean silver, copper, plastics and glass can be reused instead of being sent to landfill.”</p>
+
+
+
+<p>Victoria-headquartered EcoBatt has secured government support to develop a dedicated battery recycling facility in the east Brisbane suburb of Hemmant that will help manage the growing volumes of end-of-life batteries. The company said the $60 million plant will be capable of diverting more than 44,500 tonnes of battery waste from landfill each year.  </p>
+
+
+
+<p>EcoBatt said its new plant, identified by the Queensland government as the state’s first dedicated battery recycling facility, will collect, sort and process batteries across all chemistries, recovering critical minerals and metals.</p>
+
+
+
+<p>Part of the wider EcoCycle Group, EcoBatt said the project includes an advanced mixed battery sorting plant, a battery discharge plant, a battery-in-device shredding (BIDS) plant, and dedicated battery collection infrastructure.</p>
+
+
+
+<p>It will also include a lithium battery shredding (LiBS) plant designed to process lithium batteries of all types, from household and power tool batteries to electric vehicle (EV) batteries and residential, commercial and large-scale energy storage systems.</p>
+
+
+
+<p>Following discharge and preparation, batteries entering the LiBS plant will be shredded in a controlled nitrogen atmosphere, dried and separated into recoverable materials, including copper, aluminium and iron.</p>
+
+
+
+<p>The process will also produce black mass, a mixture of battery materials that can undergo further refining for use in new products. Electrolyte recovery and dedicated gas treatment systems form part of the plant’s design, with controls to manage fluorides and volatile organic compounds released during processing.</p>
+
+
+
+<p>The LiBS plant will have an annual processing capacity of more than 30,000 tonnes, with commissioning planned for the fourth quarter of 2027.</p>
+
+
+
+<p>EcoCycle Group Managing Director Doug Rowe said the Hemmant development will connect with EcoBatt’s national battery collection and transport network, helping to build the recycling infrastructure Australia needs as battery use continues to grow.</p>
+
+
+
+<p>“Australia is embracing batteries and we need to be equally committed to what happens when they reach the end of their life,” he said.</p>
+
+
+
+<p>“This is an important investment not just for EcoBatt, but for Queensland’s resource recovery industry and Australia’s broader ambition to strengthen sovereign capability, secure domestic critical minerals and metals supply chains, and retain greater economic and environmental benefits through onshore processing and resource recovery.”</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Chinese inverter maker bundles DC-coupled storage for commercial sites</title>
+		<link>https://www.pv-magazine-australia.com/2026/11/30/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/11/30/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/#respond</comments>
+		
+		<dc:creator><![CDATA[Brian Publicover]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 21:59:00 +0000</pubDate>
+				<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18907</guid>
+
+					<description><![CDATA[GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C&#38;I) sites just over 1 MWh of storage.]]></description>
+										<content:encoded><![CDATA[
+<p>GoodWe has launched a DC-coupled solar and storage solution for C&amp;I applications. The solution combines its ETR 75 kW to 125 kW three-phase hybrid inverter, its BAT-C 261 kWh battery cabinet, and its STS 375/750 kW static transfer switch, all of which were already in its product range. GoodWe introduced the BAT-C Series at Intersolar Europe in June.</p>
+
+
+
+<p>The Chinese company said that connecting PV and batteries on the DC side reduces conversion steps, so more solar output can be stored and used on site. It is targeting manufacturing facilities, commercial buildings, and industrial parks.</p>
+
+
+
+<p>Each BAT-C cabinet stores 261 kWh, and up to four can operate in parallel for a total of 1,044 kWh. According to GoodWe’s datasheet, the cabinet uses 314 Ah lithium iron phosphate (LFP) cells arranged in five 52.24 kWh packs, with a nominal voltage of 832 V. It is liquid-cooled, rated IP55, and operates from -25 C to 55 C.</p>
+
+
+
+<p>GoodWe rates the cabinet for at least 10,000 cycles, and its warranty specifies a minimum throughput of 844.42 MWh for the 261 kWh model. The company said the cabinet has three-hour fire resistance, along with aerosol fire suppression at pack and cabinet level, but it did not name the standard behind the fire-resistance rating. The cabinet is serviced from the front, so it can be installed close to a wall.</p>
+
+
+
+<p><strong>Power electronics</strong></p>
+
+
+
+<p>The ETR inverter supports up to 10 maximum power point trackers (MPPTs) and up to 200% PV oversizing. Its standard models accept battery voltages from 700 V to 1,000 V. It includes arc-fault detection (AFCI 3.0), rapid shutdown (RSD 2.0), and insulation, over-temperature, and reverse-polarity protection.</p>
+
+
+
+<p>The STS switches between on-grid and off-grid operation in as little as 20 ms to maintain supply to critical loads. GoodWe lists it as compatible with its ET 75–100 kW and ETR 50–125 kW inverters.</p>
+
+
+
+<p>Jiangsu-based GoodWe did not disclose round-trip efficiency, C-rate, certifications, cell supplier, pricing, or market availability.</p>
+
+
+
+<p>Earlier this year, Risen Energy launched a&nbsp;<a href="https://www.ess-news.com/2026/02/13/risen-energy-adds-sic-and-full-liquid-cooling-to-new-131-kw-261-kwh-ci-storage-unit/" target="_blank" rel="noreferrer noopener">131 kW/261 kWh all-in-one C&amp;I storage unit</a>&nbsp;with a silicon carbide converter. Unlike GoodWe’s new solution, the Risen unit builds power conversion into the cabinet. GoodWe also sells AC-coupled all-in-one systems through its ESA Series, which it&nbsp;<a href="https://www.ess-news.com/2026/03/13/goodwe-introduces-low-noise-all-in-one-storage-system-for-rooftop-pv/" target="_blank" rel="noreferrer noopener">extended with a three-phase model for rooftop PV</a>&nbsp;in March.</p>
+
+
+
+<p><strong><a href="https://www.ess-news.com/">From ESS News</a></strong></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/30/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Very remote cattle station in WA steers in new off-grid solar and battery system</title>
 		<link>https://www.pv-magazine-australia.com/2026/11/27/very-remote-cattle-station-in-wa-steers-in-new-off-grid-solar-and-battery-system/</link>
 					<comments>https://www.pv-magazine-australia.com/2026/11/27/very-remote-cattle-station-in-wa-steers-in-new-off-grid-solar-and-battery-system/#respond</comments>
@@ -815,166 +948,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/26/proposed-8-gwh-bess-project-in-nsw-backed-by-1-4-billion-investment/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Untapped transmission capacity freed by dynamic battery load-sharing: report</title>
-		<link>https://www.pv-magazine-australia.com/2026/11/26/untapped-transmission-capacity-freed-by-dynamic-battery-load-sharing-report/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/11/26/untapped-transmission-capacity-freed-by-dynamic-battery-load-sharing-report/#respond</comments>
-		
-		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
-		<pubDate>Thu, 26 Nov 2026 00:38:17 +0000</pubDate>
-				<category><![CDATA[Markets & Policy]]></category>
-		<category><![CDATA[Research & Development]]></category>
-		<category><![CDATA[Batteries]]></category>
-		<category><![CDATA[Energy Storage]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18866</guid>
-
-					<description><![CDATA[A new report from the IEEFA shows coordinated multiple battery reserves could unlock underutilised transmission capacity, pointing to a flexible BESS-SIPS portfolio that could can extend existing big battery support of transmission networks.]]></description>
-										<content:encoded><![CDATA[
-<p>A new report from the Institute for Energy Economics and Financial Analysis (IEEFA) shows coordinated multiple battery reserves could unlock <a href="https://www.pv-magazine-australia.com/2026/11/25/australias-wasted-solar-much-of-the-fix-is-already-installed/" target="_blank" rel="noreferrer noopener">underutilised</a> transmission capacity, saying a flexible battery energy storage (BESS)-system integrity protection scheme (SIPS) portfolio can build on existing big battery support of transmission networks.</p>
-
-
-
-<p>Designed to meet the increased uptake in consumer electrification and data centre connections, the report says a Flexible BESS-SIPS Portfolio could have the potential to keep pace with increasing renewable energy connections to the National Electricity Market (NEM), which currently outpace transmission <a href="https://www.pv-magazine-australia.com/2026/11/23/energyco-taps-transgrid-to-advance-hunter-transmission-project/" target="_blank" rel="noreferrer noopener">projects</a> by up to eight years.</p>
-
-
-
-<p>The IEEFA ‘Dynamic battery reserves can deliver network benefits’ Report Author and Engineer Dr Sarah Probert says that while new generation and load connections have delivery timeframes typically of two to three years, transmission projects are much longer.</p>
-
-
-
-<p>“The sequencing gap between connections and transmission development increases the risk of energy supply limitations and high electricity prices arising from insufficient transmission capacity,” Probert says in the report.</p>
-
-
-
-<p>Highlighting the Victorian Big Battery and <a href="https://www.pv-magazine-australia.com/press-releases/waratah-super-battery-reaches-full-capacity-and-ushers-in-a-new-era-for-australias-electricity-grid/" target="_blank" rel="noreferrer noopener">Waratah Super Battery</a> transmission supports under existing SIPS contracts, and the Waratah contract being more flexible to improve utilisation, the report recommends a broader Flexible BESS–SIPS Portfolio to extend these services.</p>
-
-
-
-<p>Coordinating multiple batteries across corridors could provide rapid fault response, slow resecuring support, or both, and enable transmission lines to run at higher levels, unlocking more renewable energy from renewable energy zones (REZs).</p>
-
-
-
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1000" height="640" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105613-e1795652407178.png" alt="" class="wp-image-151701" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105613-e1795652407178.png 1000w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105613-e1795652407178-300x192.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105613-e1795652407178-768x492.png 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105613-e1795652407178-260x166.png 260w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption">Diagram: 500 kV double circuit transmission without Flexible BESS-SIPS Portfolio | <i>Image: IEEFA</i></figcaption></figure>
-
-
-
-<p>Probert recommends the concept be tested through modelling and a system trial that tests feasibility, costs, battery locations, transfer uplift, and the frequency and duration of reserve needs.</p>
-
-
-
-<p>The initial procurement could use tenders or existing network and transitional-service contracts, with a dedicated mechanism for later consideration, Probert recommends.</p>
-
-
-
-<p>Probert says a new System Operator function should be established to co-ordinate the Flexible BESS–<a href="https://www.pv-magazine-australia.com/press-releases/akaysha-energy-welcomes-aer-approval-of-modified-sips-agreement-as-waratah-super-battery-reaches-full-operations/" target="_blank" rel="noreferrer noopener">SIPS</a> Portfolio.</p>
-
-
-
-<p>The System Operator could identify when additional reserves are required, particularly during periods of high REZ generation, high demand or planned outages, and optimise the quantity and type of reserve response from any participating BESS.</p>
-
-
-
-<p>“This function would support greater utilisation of existing transmission infrastructure and facilitate higher levels of renewable energy transfer,” Probert says.</p>
-
-
-
-<p>“The Australian Energy Market Commission (AEMC) should consider the benefits of standalone BESS and hybrid systems delivering a Flexible BESS–SIPS Portfolio response to increase network capacity as part of its Electricity Network Regulation Review.”</p>
-
-
-
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1010" height="647" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105555-e1795652431391.png" alt="" class="wp-image-151702" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105555-e1795652431391.png 1010w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105555-e1795652431391-300x192.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105555-e1795652431391-768x492.png 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-105555-e1795652431391-260x167.png 260w" sizes="auto, (max-width: 1010px) 100vw, 1010px" /><figcaption class="wp-element-caption">Diagram: 500 kV double circuit transmission with Flexible BESS-SIPS Portfolio. | <i>Image: IEEFA</i></figcaption></figure>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/26/untapped-transmission-capacity-freed-by-dynamic-battery-load-sharing-report/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>UNSW, UtmoLight achieve 19.6% efficiency for 2.81 m² perovskite solar module</title>
-		<link>https://www.pv-magazine-australia.com/2026/11/26/unsw-utmolight-achieve-19-6-efficiency-for-2-81-m%c2%b2-perovskite-solar-module/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/11/26/unsw-utmolight-achieve-19-6-efficiency-for-2-81-m%c2%b2-perovskite-solar-module/#respond</comments>
-		
-		<dc:creator><![CDATA[Vincent Shaw]]></dc:creator>
-		<pubDate>Wed, 25 Nov 2026 21:45:00 +0000</pubDate>
-				<category><![CDATA[Research & Development]]></category>
-		<category><![CDATA[Modules]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18863</guid>
-
-					<description><![CDATA[The reported result corresponds to a power output of around 551 W and represents a 15% relative efficiency increase over UtmoLight’s previous benchmark. The module was tested at Germany’s Fraunhofer Institute for Solar Energy Systems. ]]></description>
-										<content:encoded><![CDATA[
-<p>Chinese perovskite solar module manufacturer UtmoLight and researchers from the University of New South Wales<a href="https://www.pv-magazine.com/2026/02/02/unsw-researchers-identify-new-damp-heat-induced-failure-mechanism-in-topcon-solar-modules/" target="_blank" rel="noreferrer noopener"> </a>(UNSW) Sydney have reportedly achieved a stabilised power conversion efficiency of 19.6% for a single-junction perovskite solar module measuring 2.81 m².</p>
-
-
-
-<p>According to technical documentation seen by <strong>pv magazine</strong>, the result was obtained through maximum power point tracking (MPPT) tests conducted at Germany’s Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).</p>
-
-
-
-<p>The reported full-area efficiency corresponds to a power output of approximately 551 W under standard test conditions.</p>
-
-
-
-<p>The result represents an improvement of 2.56 percentage points over UtmoLight’s previous efficiency benchmark for modules of comparable size, equivalent to a relative efficiency increase of around 15%.</p>
-
-
-
-<p>Maintaining high power conversion efficiencies while increasing module size remains one of the main challenges in the commercialisation of perovskite photovoltaics. Large-area module fabrication requires precise control of thin-film uniformity, crystallisation, defect passivation, electrical interconnections, and interface quality.</p>
-
-
-
-<p>The collaboration combines UNSW’s expertise in materials science and device engineering with UtmoLight’s large-area processing and industrial manufacturing capabilities.</p>
-
-
-
-<p>Earlier this year, the two partners <a href="https://www.pv-magazine.com/2026/10/07/unsw-researchers-achieve-23-5-efficiency-record-for-large-scale-perovskite-pv-submodule/?utm_source=chatgpt.com" target="_blank" rel="noreferrer noopener">achieved a certified stabilised efficiency of 23.5%</a> for a 30 cm × 30 cm single-junction perovskite solar submodule with an aperture area of 676 cm².</p>
-
-
-
-<p>The researchers eliminated the conventional nickel oxide layer through a fabrication process that enables the direct formation of a hole-selective contact.</p>
-
-
-
-<p>The UNSW team subsequently announced plans to scale up the technology to a module area of 2.8 m², targeting a power conversion efficiency of between 18% and 19%.</p>
-
-
-
-<p>UtmoLight has been working on the development of commercial-sized perovskite solar modules for several years. In November 2024, the company <a href="https://www.pv-magazine.com/2024/11/13/utmolight-unveils-450-w-perovskite-solar-module-with-16-1-efficiency/?utm_source=chatgpt.com" target="_blank" rel="noreferrer noopener">unveiled a 450 W perovskite solar panel</a> with a power conversion efficiency of 16.1%, an area of 2.8 m², and a dual-glass design.</p>
-
-
-
-<p>In February 2025, it <a href="https://www.pv-magazine.com/2025/02/07/chinese-pv-industry-brief-utmolight-begins-perosvkite-solar-module-production-at-gw-scale-facility/?utm_source=chatgpt.com" target="_blank" rel="noreferrer noopener">began production at its GW-scale perovskite solar module factory</a> in Wuxi, in China’s Jiangsu province.</p>
-
-
-
-<p>A month later, the manufacturer <a href="https://www.pv-magazine.com/2025/03/06/utmolight-pushes-perovksite-pv-module-efficiency-to-18-1/?utm_source=chatgpt.com" target="_blank" rel="noreferrer noopener">achieved a stabilised full-area efficiency of 18.1%</a> for a 0.72 m² perovskite solar module with a power output of 130.5 W. The device was fabricated on the company’s 150 MW pilot production line, with the results confirmed by the US National Renewable Energy Laboratory (NREL).</p>
-
-
-
-<p>In May 2025, TÜV Rheinland reportedly confirmed a stabilised power output of 480.5 W and a full-area efficiency of 17.04% for a 2.82 m² module developed by the Chinese manufacturer.</p>
-
-
-
-<p>UtmoLight has also been working to improve the mechanical durability of its products. At the SNEC trade show in Shanghai in June 2026, the company <a href="https://www.pv-magazine.com/2026/06/16/utmolight-launches-new-perovskite-solar-module-series/?utm_source=chatgpt.com" target="_blank" rel="noreferrer noopener">introduced two new perovskite solar modules</a> targeting different deployment scenarios.</p>
-
-
-
-<p>Its 500 W Chuangshi S2 module measures 2.81 m² and features a dual-glass design incorporating 3.2 mm tempered glass. The panel passed front- and rear-side mechanical load tests of 5,400 Pa and 2,400 Pa, respectively.</p>
-
-
-
-<p>The company also unveiled the Chuangshi S1, a lightweight 0.72 m² perovskite solar module weighing 4 kg and designed for building-integrated photovoltaics (BIPV) and rooftops with limited load-bearing capacity.</p>
-
-
-
-<p>UtmoLight is targeting a power conversion efficiency of 20% in mass production.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/26/unsw-utmolight-achieve-19-6-efficiency-for-2-81-m%c2%b2-perovskite-solar-module/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
