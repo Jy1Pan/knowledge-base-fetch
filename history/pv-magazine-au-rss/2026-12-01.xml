@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>pv magazine Australia</title>
+	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.pv-magazine-australia.com/</link>
+	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
+	<lastBuildDate>Tue, 01 Dec 2026 03:00:10 +0000</lastBuildDate>
+	<language>en-AU</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.8.13</generator>
+
+<image>
+	<url>https://www.pv-magazine-australia.com/wp-content/uploads/2024/12/cropped-fav-australia-32x32.png</url>
+	<title>pv magazine Australia</title>
+	<link>https://www.pv-magazine-australia.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>AEMO declares timely delivery of project pipeline critical for NEM transition</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/01/aemo-declares-timely-delivery-of-project-pipeline-critical-for-nem-transition/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/01/aemo-declares-timely-delivery-of-project-pipeline-critical-for-nem-transition/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 04:48:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[transmission]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18938</guid>
+
+					<description><![CDATA[Timely delivery of a “record-level pipeline” of new generation, energy storage and transmission projects and continued investment will be critical to avoid power “reliability gaps” according to an update released by the Australian Energy Market Operator.]]></description>
+										<content:encoded><![CDATA[
+<p>Delays to the Commonwealth’s $25 billion&nbsp;Snowy 2.0 pumped hydro project&nbsp;have triggered a reassessment by the Australian Energy Market Operator (AEMO) of actions needed to keep the electricity grid secure and maintain reliability as coal-fired power stations continue to exit the system.</p>
+
+
+
+<p>AEMO has published its annual Transition Plan for System Security (TPSS) and updated its 2026 Electricity Statement of Opportunities (ESOO) report, <a href="https://www.pv-magazine-australia.com/2026/08/25/40-gw-project-pipeline-has-australias-energy-transition-on-track/">released in August</a>, following Snowy Hydro’s re-scheduled full commissioning date for<a href="https://www.pv-magazine-australia.com/2026/10/23/350-gwh-snowy-2-0-project-cost-update-now-peaks-at-25-billion/"> Snowy 2.0</a> from December 2028 to September 2029.</p>
+
+
+
+<p>The two reports look at what the power system needs through the energy transition, from the technical requirements to operate the grid securely to the generation and storage needed to meet electricity demand.&nbsp;</p>
+
+
+
+<p>AEMO Chief Executive Officer Daniel Westerman said a record-level pipeline of new projects is being delivered, but the energy transition is becoming increasingly complex, reinforcing the importance of timely and coordinated delivery before major transition points in the NEM.</p>
+
+
+
+<p>“Australia is now 15 years into a multi-decade energy transition, having already delivered the generation, storage and network investments needed to replace 10 coal-fired power stations,” he said.</p>
+
+
+
+<p>“Over the next decade, asset owners have scheduled the retirement of seven major power stations as electricity demand is forecast to grow. That makes the timely and co-ordinated delivery of new energy infrastructure critical to maintaining reliability, keeping the grid secure and minimising costs over the years ahead.”</p>
+
+
+
+<p>AEMO said almost 10 GW of new generation and storage capacity has been commissioned across the National Electricity Market (NEM) in 2026, household battery capacity increased more than 40% to 6.1 GW, and similar investment is expected in coming years through utility-scale and behind-the-meter generation and storage, electrification, data centre growth, and major transmission projects.</p>
+
+
+
+<p>By July 2030, the pipeline is expected to include 9.2 GW of committed and anticipated generation developments, 20.9 GW of committed and anticipated grid-scale storage, and a further 19.0 GW of additional government-supported developments, including 7.9 GW of utility storage and 11.2 GW of renewable energy solar and wind developments.</p>
+
+
+
+<p>If delivered as planned, AEMO said this pipeline is sufficient to maintain reliability in the assessment period to 2029-30, as scheduled coal-fired generation retires, even with the advised delay of Snowy 2.0.</p>
+
+
+
+<p>The market operator did however caution that if recent project delivery delays continue and no projects beyond those currently assessed as committed and anticipated come online, reliability gaps could emerge in New South Wales (NSW) and Victoria in the winters of 2029 and 2030 – one year earlier than previously anticipated.</p>
+
+
+
+<p>“The observed key challenge is timely delivery,” the report says. “Recent experience shows that projects continue to experience various delays affecting their development.”</p>
+
+
+
+<p>“With major coal-fired power stations scheduled to retire over the coming decade, maintaining reliability will require stronger focus across governments and industry on overcoming barriers to timely project delivery.”</p>
+
+
+
+<p>AEMO said the forecast of reliability risks emerging as a result does not suggest that consumers will necessarily lose power in 2029 but is an early warning that future supply may fall short of strict reliability standards if no further action is taken.</p>
+
+
+
+<p>Westerman said the message from both AEMO’s reliability outlook and its transition plan for system security are clear: planned projects must be delivered and there is little room for delay.</p>
+
+
+
+<p>“There is now more new generation and storage seeking to connect to the NEM than the system’s existing capacity,” he said. “That strong pipeline is encouraging, but what matters for consumers is getting these projects delivered on time.”</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/01/aemo-declares-timely-delivery-of-project-pipeline-critical-for-nem-transition/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>HSBC launches Australian renewables platform with 4 GW solar and battery buy</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/01/hsbc-launches-australian-renewables-platform-with-4-gw-solar-and-battery-buy/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/01/hsbc-launches-australian-renewables-platform-with-4-gw-solar-and-battery-buy/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 02:34:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18937</guid>
+
+					<description><![CDATA[The asset management arm of banking giant HSBC has launched a new Australian renewable energy platform with a seed portfolio comprising more than 2 GW of late-stage solar, battery energy storage, and hybrid developments.]]></description>
+										<content:encoded><![CDATA[
+<p>HSBC Asset Management (HSBC AM) has signed an agreement to acquire German renewables developer ib vogt’s Australian renewable energy business, assuming ownership of more than 2 GW of advanced solar, battery energy storage system (BESS), and hybrid projects. </p>
+
+
+
+<p>The portfolio spans a mix of renewable energy projects in New South Wales, Victoria and Tasmania, at stages from early to late development. About 2 GW are advanced projects positioned for a near-term notice to proceed (NTP). ib vogt said another 2 GW are early-stage assets that the local team will continue to develop.</p>
+
+
+
+<p>Among the late-stage projects are the 120 MW / 480 MWh Wagga North BESS in New South Wales and the 288 MW <a href="https://www.pv-magazine-australia.com/2025/05/30/local-council-gives-green-tick-to-288-mw-tasmanian-solar-farm/">Cimitiere Plains Solar Farm</a> planned for Tasmania. The pipeline also includes the 360 MW / 1,440 MWh Giddi BESS and the Trafalgar East hybrid solar and battery project in Victoria. The Trafalgar East project comprises 200 MW solar paired with 200 MW / 800 MWh of storage.</p>
+
+
+
+<p>HSBC AM said the acquisition will underpin the launch of Vantura Energy, a new renewables platform focused on the Australian market.</p>
+
+
+
+<p>Vantura aims to become a scaled, integrated renewable energy developer and independent power producer (IPP), HSBC AM said, pursuing growth through delivery of its seed portfolio, strategic acquisitions and new project development.</p>
+
+
+
+<p>“Vantura Energy offers an attractive opportunity to invest in Australia’s energy transition through an established platform, an experienced team, and a diversified seed portfolio of renewable generation and storage projects,” said Rowan te Kloot, a managing principal in the London-headquartered HSBC’s Asia Pacific energy transition infrastructure team.</p>
+
+
+
+<p>“We look forward to supporting its transition into an integrated independent power producer that delivers clean energy solutions to Australian consumers and long-term value for our investors.”</p>
+
+
+
+<p>For ib vogt, the sale reflects a decision to focus its resources on developing, building and owning projects within its global portfolio.</p>
+
+
+
+<p>The company, which entered the Australian market in 2016 and has delivered 500 MW of solar capacity here to date, said it is building its own IPP business step by step and continues development work in several regions.</p>
+
+
+
+<p>“The Australian team has built a portfolio of hybrid and storage projects that is attractive to an institutional investor,” ib vogt Chief Executive Andreas Schell said. “Selling it is a deliberate portfolio decision. It lets us put our capital and development capacity into the projects we plan to build and own.”</p>
+
+
+
+<p>Closing of the transaction is targeted for later this month, subject to customary closing conditions.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/01/hsbc-launches-australian-renewables-platform-with-4-gw-solar-and-battery-buy/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>ClearVue reveals name change to Augenium</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/01/clearvue-reveals-name-change-to-augenium/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/01/clearvue-reveals-name-change-to-augenium/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 01:11:00 +0000</pubDate>
+				<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[bipv]]></category>
+		<category><![CDATA[Modules]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18920</guid>
+
+					<description><![CDATA[ClearVue Technologies has rebranded itself as Augenium to reflect its evolution beyond transparent solar glass into a broader portfolio of renewable energy technologies and advanced building materials.]]></description>
+										<content:encoded><![CDATA[
+<p>Australian solar glass pioneer ClearVue Technologies says it has rebranded as Augenium as part of a strategic repositioning that reflects its expanding capabilities across building-integrated PV (BIPV) and advanced building materials.</p>
+
+
+
+<p>The Perth-based company has expanded considerably from its original focus on transparent solar glass, developing technologies that turn traditionally passive building surfaces into renewable energy-generating assets. The result is a growing portfolio of advanced building materials and engineered solutions designed to integrate renewable energy generation into the buildings themselves.</p>
+
+
+
+<p>The company’s product offerings include energy-generating glazing, cladding, skylights and balustrades, with select products also offering enhanced thermal performance, alongside bespoke framing and electrical components. Its opaque solar spandrels, which sit between floors on high-rise buildings, can generate up to 200 W per square metre, as can its <a href="https://www.pv-magazine-australia.com/2026/04/01/clearvue-secures-global-certification-for-metal-backed-solar-panels/">trafficable industrial roofing panels</a>. </p>
+
+
+
+<p>“The ClearVue name was strongly associated with transparent solar glass. As our work expanded, we needed an identity that could represent the full business and remain relevant as we grow,” Augenium Chief Executive Officer Doug Hunt said.</p>
+
+
+
+<p>“The opportunities our products unlock now extends across the entire building envelope. Helping architects, developers and engineers incorporate energy generation into their projects takes both the right materials and the right expertise to make them work in practice. That combination is central to our direction as Augenium.”</p>
+
+
+
+<p>Hunt said there’s also a practical reason for the rebrand that comes as the company looks to accelerate the commercial and widespread adoption of BIPV technology across the entire building envelope, supported by a growing international network of manufacturing and licensing partners.</p>
+
+
+
+<p>Businesses operating under the same or similar names in international markets has presented challenges in securing trademarks and domain names, particularly in related industries.</p>
+
+
+
+<p>“We are building a global technology business, not simply an Australian company selling into overseas markets,” Hunt said. “To do that successfully, we need a brand we can own, protect and establish consistently across our international operations.”</p>
+
+
+
+<p>The name Augenium comes from the words “aura” which suggests energy and light and “ingenium” which is the Latin root associated with engineering and ingenuity.</p>
+
+
+
+<p>The rebrand comes during a busy period for the company. Its technology has been selected for Canva’s new headquarters in Sydney and the Rio Business Centre redevelopment in Cyprus. It has also been <a href="https://www.pv-magazine-australia.com/2026/11/17/clearvue-secures-solar-cladding-supply-deal-for-singapore-project/">awarded a contract</a> to supply a Singapore government building project.</p>
+
+
+
+<p>For Augenium, priorities in 2027 include delivering existing projects, converting its global project pipeline, supporting commercial partners and advancing product certification.</p>
+
+
+
+<p>“Our focus remains firmly on commercial execution, delivering projects, expanding our international presence and building long-term shareholder value,” Hunt said.</p>
+
+
+
+<p>ClearVue Technologies will remain the ASX-listed parent company, with its registered name and trading codes unchanged.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/01/clearvue-reveals-name-change-to-augenium/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Correct core system key for installers looking to change up office habits</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/01/correct-core-system-key-for-installers-looking-to-change-up-office-habits/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/01/correct-core-system-key-for-installers-looking-to-change-up-office-habits/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 00:16:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18936</guid>
+
+					<description><![CDATA[The pitch many solar and battery installers are hearing is this: move quoting, scheduling, stock, rebates, customer messages and invoicing onto one platform, add AI on top, and the back office takes care of itself. While it sounds appealing, a staggered approach can be more effective.]]></description>
+										<content:encoded><![CDATA[
+<p>Many installers already run job management software for scheduling and ordering, and a handful of other tools that don&#8217;t share information. Somebody in the office spends much of the week re-typing what the techs already entered: job notes, hours on a timesheet, a supplier invoice against the job. One platform that does it all sounds like the cure.</p>
+
+
+
+<p>For most small and mid-sized installers, that&#8217;s the wrong first move. Not because the platforms are bad, but because a business busy on roofs every day can&#8217;t change every office habit at once. The better path is to pick one core system, get it running properly, then decide what comes next.</p>
+
+
+
+<h3 class="wp-block-heading">Why the full stack ends up half used</h3>
+
+
+
+<p>When a big rollout stalls, it&#8217;s usually a few ordinary pressures arriving together.</p>
+
+
+
+<p>The first is timing. Training happens in the weeks the business can least afford it, when the office is already overloaded. People learn the new screens between phone calls and fall back on the old way the moment a job gets complicated.</p>
+
+
+
+<p>The second is open work. Every installer has jobs halfway through: quotes waiting on a decision, installs booked, network applications lodged, STC paperwork waiting on photos. Those jobs don&#8217;t move neatly into a new system. So the old tools stay on &#8220;just for the jobs already in progress&#8221;, and that period quietly stretches on.</p>
+
+
+
+<p>The third is the crew. Techs already enter job notes and hours in the field, and those timesheets often decide whether they get paid. If the field app changes at the same time as the office tools, the crew has to learn something new on the roof, in the heat, with a customer watching. They go back to texting photos to the office, which is then left re-typing the same details.</p>
+
+
+
+<p>Put those together and you get the pattern a lot of owners will recognise: a platform that looks complete, a few modules in daily use, and the rest paid for but ignored.</p>
+
+
+
+<h3 class="wp-block-heading">Which process should go first? A fair test</h3>
+
+
+
+<p>If one system comes first, the next question is which one. For most installers it comes down to quoting, or a sore spot already in the job management software: timesheets, supplier invoice entry, or scheduling and ordering. Rather than picking what looked best in a demo, run them through the same three questions.</p>
+
+
+
+<p>How often does it go wrong today? Quotes get revised constantly: bigger battery, different inverter, a back-ordered panel. If your team regularly can&#8217;t tell which version the customer accepted, quoting is the sore spot. If quotes are fine but the office is still keying timesheets so techs get paid, or entering supplier invoices and chasing approval for payment, start there.</p>
+
+
+
+<p>Who notices when it fails? A wrong quote is noticed by the customer, often at invoice time, the worst moment. A timesheet error is noticed by the tech on payday, and a supplier invoice coded to the wrong job shows up later, when the job cost is wrong. All of them matter, but the one that damages trust usually deserves to go first.</p>
+
+
+
+<p>Can you tell within a month whether it&#8217;s working? This is the question people skip. A good first system is one you can see the team actually using. With quoting, is every accepted quote in one place, and is it the version that ends up on the invoice? With timesheets and supplier invoices, are the hours that get paid the hours lodged against the job, and are invoices entered against the right job and approved for payment, without the office re-keying them? With scheduling, can the office run a Monday morning from the schedule alone, without ringing anyone?</p>
+
+
+
+<p>Whichever wins is your one system. Leave the rest alone for now.</p>
+
+
+
+<h3 class="wp-block-heading">Trial it beside the rebate and job apps, not instead of them</h3>
+
+
+
+<p>The fear that stops many installers is that they&#8217;ll break the parts that already work. The rebate portal and the job app are where compliance lives, and nobody wants to be the person who lost the photos for a claim.</p>
+
+
+
+<p>So don&#8217;t touch them at the start. Run the new process alongside what you have, for one salesperson, one region, or one type of job such as battery retrofits. The old way keeps running for everything else.</p>
+
+
+
+<p>When the new system needs to pass information on, have a person check it first. An accepted quote can create a draft job for the office to confirm, rather than writing straight into the job app. Once the team trusts what&#8217;s coming through, more of it can flow on its own. This is also where an agentic system earns its place: reading a revised quote and flagging what changed, checking hours against the job notes, or drafting a supplier invoice entry for someone to approve for payment. It works best with a person signing off, not acting unchecked.</p>
+
+
+
+<p>Give the trial a few weeks rather than an open-ended run, and agree up front what &#8220;working&#8221; means. Then check it with the people doing the work, not just the person who chose the software.</p>
+
+
+
+<h3 class="wp-block-heading">Signs it&#8217;s time for the next piece</h3>
+
+
+
+<p>You&#8217;ll know the first system has settled when nobody asks which version of a quote is current, new staff are shown the new way first, the workaround spreadsheet has stopped being updated, and the people using it start asking for the next thing, usually &#8220;can this also do&#8230;?&#8221;</p>
+
+
+
+<p>That last sign matters most. When the request for the next piece comes from the office or the crew, adoption is already done. When it comes only from the seller, wait.</p>
+
+
+
+<p>The next piece is usually what sits directly downstream: accepted quotes into scheduling without re-typing, or stopping the office re-typing the rest of what the techs already entered. Build outward from what works, one connection at a time.</p>
+
+
+
+<h3 class="wp-block-heading">The case for doing it all at once</h3>
+
+
+
+<p>To be fair, there is an argument for the all-in-one pitch: one migration instead of several, one supplier, one bill, and no awkward period where systems half talk to each other.</p>
+
+
+
+<p>For a quiet, well-staffed business with someone who can own the change full time, that can work. Most installers aren&#8217;t in that position. They are busy, short of office hands and relying on a few people who already know where everything lives. For them, the risk isn&#8217;t the cost of the software. It&#8217;s the months of muddle while the team works two ways at once, and the jobs that slip through in between.</p>
+
+
+
+<p>Starting with one system is slower on paper. In practice it is usually the quicker way to end up with a back office that the whole team actually uses.</p>
+
+
+
+<p><em>Author: Marcus Barnett, co-founder, <a href="https://turnerbarnettconsulting.com/">Turner &amp; Barnett Consulting</a></em></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/01/correct-core-system-key-for-installers-looking-to-change-up-office-habits/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>NSW tender targets 2.5 GW of clean energy generation</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/01/nsw-tender-targets-2-5-gw-of-clean-energy-generation/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/01/nsw-tender-targets-2-5-gw-of-clean-energy-generation/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 23:07:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18935</guid>
+
+					<description><![CDATA[New South Wales has launched the latest of its planned tenders seeking 2.5 GW of new solar, wind and hybrid generation and storage projects as the state prepares for the exit of ageing coal power stations.]]></description>
+										<content:encoded><![CDATA[
+<p>The New South Wales (NSW) government has kicked off a competitive tender process for the underwriting of 2.5 GW of new large-scale generation infrastructure as it presses ahead with the shift to a renewables-dominated grid.</p>
+
+
+
+<p>AusEnergy Services Limited (ASL), responsible for delivering the state government’s ambitions in electricity infrastructure, has opened registrations for Tender 10 under the NSW Electricity Infrastructure Roadmap.</p>
+
+
+
+<p>The tender is seeking an indicative 2.5 GW of new solar and wind generation capacity. It is also open to hybrid projects that share a common connection point and combine eligible generation and storage technologies with at least four hours duration.</p>
+
+
+
+<p>Eligible projects can bid for long-term revenue support through a Generation Long-Term Energy Service Agreement (LTESA) or Hybrid Generation LTESA. The successful projects would benefit from financial contracts with the state government that would improve project bankability and underpin their construction.</p>
+
+
+
+<p>ASL said it is calling on proponents to bring forward high-quality projects and bid competitively for the support they need to reach financial close and commercial operations.</p>
+
+
+
+<p>“We’re looking for projects that combine strong value for NSW consumers with credible pathways to operation, capable delivery teams and meaningful benefits for their host communities,” ASL Chief Executive Officer Nevenka Codevelle said.</p>
+
+
+
+<p>“More investment has the potential to deliver greater benefits for NSW electricity consumers, but competition is critical. Our message to proponents is clear and consistent: bring forward credible, deliverable projects and bid competitively for the support you genuinely need to reach financial close.”</p>
+
+
+
+<p>ASL said the size of Tender 10 size is indicative and it retains the discretion to award more or less than 2.5 GW depending on the value demonstrated by projects through the competitive tender process.</p>
+
+
+
+<p>Registration and bids for Tender 10 are now open. Proponents must register by 29 January 2027 to participate while bids close on 8 February 2027.</p>
+
+
+
+<p>Tender 10 is the latest to be opened as part of NSW’s Electricity Infrastructure Roadmap, following the launch of <a href="https://www.pv-magazine-australia.com/2026/05/20/nsw-opens-tenders-for-2-5-gw-of-solar-and-wind-alongside-12-5-gwh-of-storage/">Tenders 8 and 9</a> in May seeking 2.5 GW of new generation capacity and 12.5 GWh of long-duration energy storage respectively. &nbsp;Outcomes from Tenders 8 and 9 are expected to be announced shortly.</p>
+
+
+
+<p>NSW’s Electricity Infrastructure Roadmap targets at least 16 GW of new renewable power generation by 2030, helping replace capacity lost with the shutdown of coal power generators. It is also seeking 42 GWh of long‑duration storage capacity by 2034.</p>
+
+
+
+<p>The opening of the NSW tender comes just days after the federal government announced the launch of its latest tender – for <a href="https://www.pv-magazine-australia.com/2026/11/27/cis-tender-12-seeks-5-gw-of-solar-or-wind-generation-across-the-nem-excludes-nsw/">5 GW of new wind and solar</a> capacity – as part of the separate Capacity Investment Scheme.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/01/nsw-tender-targets-2-5-gw-of-clean-energy-generation/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Hoymiles launches 125 kW/522 kWh four-hour C&#038;I storage system</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/01/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/01/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system/#respond</comments>
+		
+		<dc:creator><![CDATA[Tristan Rayner]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 22:02:00 +0000</pubDate>
+				<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18932</guid>
+
+					<description><![CDATA[The HoyUltra 522A doubles the storage capacity of its predecessor as longer durations become more relevant for commercial and industrial sites.]]></description>
+										<content:encoded><![CDATA[
+<p>Hoymiles has launched a new long-duration HoyUltra 522A 125 kW / 522 kWh battery energy storage system (BESS) this week for commercial and industrial (C&amp;I) applications. The HoyUltra 522A combines its battery storage in packs and a power conversion system (PCS) in a single cabinet, while doubling the capacity of its HoyUltra 261A predecessor. Model numbers provide a clue as to the relative capacities.</p>
+
+
+
+<p>The Chinese manufacturer is targeting four-hour storage projects and cabinets can be combined. Hoymiles in its marketing said the larger capacity reduces the number of cabinets required, which also reduces cable connections and runs, while an optional internal static transfer switch (STS) removes the need for a separate cabinet for that feature.</p>
+
+
+
+<p>According to Hoymiles’ datasheet, the system uses 314 Ah lithium iron phosphate (LFP) cells arranged in 52.25 kWh packs. Both the batteries and PCS are liquid-cooled. The cabinet operates from -30 C to 55 C, with full rated output up to 50 C and derating above that temperature.</p>
+
+
+
+<p>Hoymiles lists maximum round-trip efficiency of 90.3% and noise of 60 dB(A), but does not specify the efficiency test conditions or noise measurement distance. The datasheet listed on Hoymiles’ website is watermarked “Preliminary,” although the published press release matches the data.</p>
+
+
+
+<p>Each cabinet measures 2,010 mm wide, 2,320 mm high, and 1,500 mm deep. The standard model weighs 5,000 kg, rising to 5,100 kg with the STS. The cabinet is rated IP55, while Hoymiles said its battery packs are rated IP67.</p>
+
+
+
+<p>The datasheet lists two models, the HESS-522-4h and HESS-522-4h-S, both rated at 125 kW for on-grid and off-grid operation. The S model includes the STS, with a specified backup transfer time below 20 ms. Both support three-phase AC voltages from 340 V to 440 V.</p>
+
+
+
+<p>The PCS and thermal management equipment are mounted at the bottom of the cabinet for ground-level servicing. Hoymiles said modular components and plug-in connections allow component-level maintenance in less than two hours.</p>
+
+
+
+<p>The system is said to be designed for more than 15 years of service, though the manufacturer did not disclose cycle life, warranty throughput, product certifications, cell supplier, pricing, or market availability in the supplied material.</p>
+
+
+
+<p><strong><a href="https://www.ess-news.com/">From ESS News</a></strong></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/01/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>CSIRO steps up testing of solar module performance</title>
+		<link>https://www.pv-magazine-australia.com/2026/11/30/csiro-steps-up-testing-of-solar-module-performance/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/11/30/csiro-steps-up-testing-of-solar-module-performance/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 05:28:00 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[modules & cells]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18913</guid>
+
+					<description><![CDATA[Australia’s national science agency is undertaking a “significant refurbishment and extension” of its PV research and testing facilities in Newcastle in New South Wales.]]></description>
+										<content:encoded><![CDATA[
+<p>The Commonwealth Scientific and Industrial Research Organisation (CSIRO) has expanded and upgraded its infrastructure for solar research and testing at the CSIRO Energy Centre in Newcastle. The upgrades include a move from traditional flash-lamp solar simulators to LED technology, increases in the size and power of devices that can be tested, and improvements to experiment control and data storage. </p>
+
+
+
+<p>The organisation said this will all work towards ensuring it can continue in its role as the national reference laboratory for the performance of solar cells and modules.</p>
+
+
+
+<p>Australia is a global leader in solar development and adoption, but more than 99% of its solar panels are imported. Those modules are sold based on a nameplate power rating, but the energy generated under real-world conditions – such as changing temperatures and irradiance levels throughout the day and year, plus manufacturing process variability, shipping and handling, extreme weather, and long-term exposure – can significantly affect performance.</p>
+
+
+
+<p>CSIRO PV Measurement Engineer Dr Iskra Zafirovska said performance testing on Australian shores is essential to protect consumers, support industry quality control and the domestic research community, mitigate the risk of deploying underperforming products, and ensure value for money.</p>
+
+
+
+<p>“The responsibility to specify PV module nameplate ratings, i.e. product power output and power tolerance, lies with the PV module manufacturers themselves,” she said, adding that “this lack of accountability has led to some module manufacturers overreporting their nameplate ratings in a move to add price mark-ups to underperforming products.”</p>
+
+
+
+<p>Zafirovska said local availability and accessibility to independent PV module testing is the best way to force this accountability onto module manufacturers, ensuring Australia’s transition to clean energy is built on reliable, high-quality technology.</p>
+
+
+
+<p>“The presence of independent PV module testing capacity in Australia is necessary to command better products for the local market from module manufacturers,” she said.</p>
+
+
+
+<p>CSIRO operates multiple specialised PV laboratories at the CSIRO Energy Centre in Newcastle, including a suite of facilities under the PV Performance Laboratory banner that includes the recently commissioned Sinus-3000 Advanced solar simulator. Manufactured by German PV testing equipment provider <a href="https://www.pv-magazine.com/2023/06/13/wavelabs-launches-led-based-flashers-for-module-manufacturers-and-rd-lab/">Wavelabs</a> and colloquially referred to as the “Parachute” because of its size and shape, the device utilises more than 10,000 high-intensity LEDs with 25 different wavelengths to exceed the A+ classification of spectral match. It is used for controlled indoor experiments and the analysis of PV devices such as modules and mini-modules.</p>
+
+
+
+<p>“The spectrum output by the Parachute can be finely tuned to replicate variable solar conditions, or to target individual junctions in a multi-junction PV device,” Zafirovska said. “Precision optics create a highly uniform light field, which is essential for the accuracy of measurements. A climate chamber keeps PV devices at a carefully controlled temperature, which is important for both measurement accuracy and for simulating performance in real operating environments.”</p>
+
+
+
+<p>The system also has cameras for high resolution electroluminescence (EL) imaging, which allows issues that aren’t visible to the naked eye or evident in electrical measurements to be identified. These include microcracks caused by shipping and manual handling, manufacturing defects such as cell contamination or soldering faults, light and elevated temperature-induced degradation, and bypass diode failure.</p>
+
+
+
+<p>“EL imaging is the most effective method of identifying a wide range of failure modes and defects,” Zafirovska said. “Many issues can be detected early in their onset and are often invisible during visual inspection or standard electrical testing.”</p>
+
+
+
+<p>CSIRO is also upgrading its Solar Cell Measurement Laboratory, having recently acquired a Sinus-430 Advanced solar simulator from Wavelabs. Zafirovska said this smaller unit parallels the performance of the Sinus-3000 but is geared towards measuring smaller devices such as individual solar cells.</p>
+
+
+
+<p>“This upgrade will support extending our IEC 17025 laboratory accreditation to include the emerging multi-junction PV device technology,” she said.</p>
+
+
+
+<p>CSIRO’s module testing infrastructure also includes the PV Outdoor Research Facility, which hosts 60 test beds for commercial scale modules and more than 20 research-device stations, co-located with a solar ground station that records sunlight characteristics, spectral content, weather, and device temperature data.</p>
+
+
+
+<p>Zafirovska said CSIRO is working through a significant refurbishment and extension of this facility to accommodate modern PV modules with higher power outputs. The upgraded facility will also make use of advances in AI and automation.</p>
+
+
+
+<p>“The upgraded system will make it easier for CSIRO and partner researchers to trial new approaches to reducing the cost of solar energy such as automated fault detection, robotic cleaning and maintenance, contactless imaging to assess degradation, and understanding a module’s energy yield in different potential environments,” she said.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/30/csiro-steps-up-testing-of-solar-module-performance/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>CleanPeak teams with Chinese manufacturer on 1 GWh battery pipeline</title>
+		<link>https://www.pv-magazine-australia.com/2026/11/30/cleanpeak-teams-with-chinese-manufacturer-on-1-gwh-battery-pipeline/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/11/30/cleanpeak-teams-with-chinese-manufacturer-on-1-gwh-battery-pipeline/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 03:59:19 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18915</guid>
+
+					<description><![CDATA[CleanPeak Energy has signed a framework agreement with one of China’s largest lithium-ion battery manufacturers covering a combined 1 GWh pipeline of energy storage projects in the Australian market.]]></description>
+										<content:encoded><![CDATA[
+<p>Solar and storage developer and operator CleanPeak Energy has signed a memorandum of understanding with Chinese battery manufacturer EVE Energy covering 1 GWh of energy storage projects in Australia.</p>
+
+
+
+<p>The two parties said the long-term framework establishes cooperation across the full project lifecycle, from battery energy storage system (BESS) supply to grid connection and long-term asset management.</p>
+
+
+
+<p>“We will build an end-to-end deep partnership covering BESS and system supply, technical collaboration, project delivery, grid connection and commissioning, and asset operation and maintenance,” EVE said in a statement.</p>
+
+
+
+<p>CleanPeak said it is already actively installing, commissioning and operating numerous EVE BESS across its <a href="https://www.pv-magazine-australia.com/2026/01/22/cleanpeak-buys-25-mw-solar-and-100-mwh-battery-storage-projects-in-nsw/">substantial portfolio</a> of small and mid-scale utility solar-and-battery projects and large-scale industrial installs across Australia.&nbsp;&nbsp;</p>
+
+
+
+<p>This includes a 30 MW / 120 MWh BESS installed as part of an <a href="https://www.pv-magazine-australia.com/2026/07/06/cleanpeak-plans-9-mw-rooftop-install-as-part-of-renewable-electricity-supply-deal-for-new-sydney-airport/">integrated energy solution</a> deployed at Western Sydney International Airport. The renewable energy system combines the BESS with 9 MWp of new rooftop solar with an existing 4.5 MWp on-site solar.</p>
+
+
+
+<p>EVE said the project is the first in Australia to feature its flagship Mr Giant energy storage system. Powered by 628 Ah battery cells, the system delivers 5 MWh within a standard 20-foot container and can be scaled with up to four units in parallel. Eve said the system supports applications such as renewable integration, peak shaving, and frequency regulation.</p>
+
+
+
+<p><a href="https://www.pv-magazine-australia.com/2025/07/28/cleanpeak-secures-500-million-to-grow-solar-and-storage-platform/">CleanPeak</a> said EVE’s “technologically advanced” batteries are well suited to its business strategy which includes the development and operation of solar and battery assets to meet the energy needs of its corporate customers.</p>
+
+
+
+<p>“CleanPeak&#8217;s preference is to build a large distributed portfolio of 5 MW hybrid farms across the NEM in support of our retail load,” the company said. “We further support our customers with generation and storage solutions that we build, own and operate directly on their sites.”</p>
+
+
+
+<p>The company currently operates more than 50 distributed generation sites across Australia including more than 200 MW of rooftop and utility-scale solar, and 35 MWh of battery energy storage, as well as microgrids providing energy and heating and cooling services for more than one million square metres of floor space. </p>
+
+
+
+<p>The latest addition to the company’s operational portfolio is the Boggabri Solar Farm in northwest New South Wales.</p>
+
+
+
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="574" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/boggabri-solar-farm-cleanpeak-1024x574.jpg" alt="" class="wp-image-151922" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/boggabri-solar-farm-cleanpeak-1024x574.jpg 1024w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/boggabri-solar-farm-cleanpeak-300x168.jpg 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/boggabri-solar-farm-cleanpeak-768x431.jpg 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/boggabri-solar-farm-cleanpeak-260x146.jpg 260w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/11/boggabri-solar-farm-cleanpeak.jpg 1280w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">The Boggabri Solar Farm comprises more than 12,000 panels mounted on mounted on single-axis trackers. | Image: CleanPeak Energy</figcaption></figure>
+
+
+
+<p>The facility, that was officially launched earlier this month, combines a 4.99 MW solar farm with 20 MWh battery capacity. Operating at full capacity, the plant is expected to generate about 10 GWh of clean electricity each year.</p>
+
+
+
+<p>“It adds to the renewable supply available to our customers, helping meet electricity needs beyond what they can generate at their own sites,” CleanPeak said.</p>
+
+
+
+<p>The signing of the agreement with EVE come after the Chinese manufacturer opened an office in Melbourne as part of the company&#8217;s efforts to establish localised operations in Australia.</p>
+
+
+
+<p>EVE is one of China’s largest lithium-ion battery manufacturers. It shipped 44.46 GWh of energy storage batteries in the first half of 2026, up 54.9% year on year, alongside 35.76 GWh of power batteries.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/30/cleanpeak-teams-with-chinese-manufacturer-on-1-gwh-battery-pipeline/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Pacific Hydro puts 2.3 GW renewables pipeline on sales block</title>
+		<link>https://www.pv-magazine-australia.com/2026/11/30/pacific-hydro-puts-2-3-gw-renewables-pipeline-on-sales-block/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/11/30/pacific-hydro-puts-2-3-gw-renewables-pipeline-on-sales-block/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 02:09:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18914</guid>
+
+					<description><![CDATA[Chinese-owned Australian renewable energy company Pacific Hydro has launched a sale process for a 2.3 GW Australian renewable energy development portfolio.]]></description>
+										<content:encoded><![CDATA[
+<p> Pacific Hydro, a subsidiary of China’s State Power Investment Corporation (SPIC), has commenced a structured sale process for its Australian renewable energy development portfolio as part of plans to maximise the performance of its existing generation and storage assets. </p>
+
+
+
+<p>The portfolio comprises solar, wind, battery energy storage and pumped hydro projects under development across Queensland and Victoria, representing approximately 2.3 GW of potential capacity.</p>
+
+
+
+<p>Included in the portfolio is the proposed <a href="https://www.pv-magazine-australia.com/2024/11/13/pacific-blue-gets-green-light-for-300-mw-solar-expansion-and-400-mwh-big-battery/">300 MW Haughton Solar Farm Stage 2</a> and a co-located 200 MW / 400 MWh battery energy storage system (BESS) near Townsville in Queensland’s north. It also includes the 201 MW / 866 MWh Bendigo and Lang Lang BESS projects in Victopria, along with wind development and a pumped hydro project.</p>
+
+
+
+<p>Pacific Hydro Chief Operating Officer Simon Maan said the decision to sell the projects follows a review of the company&#8217;s long-term strategic priorities and reflects a realignment of its investment priorities rather than a change in the company’s assessment of the commercial potential of the development portfolio.</p>
+
+
+
+<p>“Our focus is on maximising the performance of our existing generation assets and pursuing investment opportunities that offer a clearer pathway to construction and operation,” he said.</p>
+
+
+
+<p>Pacific Hydro owns and operates wind, solar and hydro power assets totalling more than 660 MW and 130 MWh of battery energy storage in Victoria, Queensland, Western Australia, South Australia and New South Wales. It also owns retailer Tango Energy, which has more than 150,000 customers.</p>
+
+
+
+<p>The company said the sale of the development portfolio is part of a strategic shift away from long-term, early-stage project development towards renewable energy generation, asset operations, energy retail and investment in more advanced projects.</p>
+
+
+
+<p>“This is a change in our strategic focus, not a change in our long-term commitment to Australia,” Mann said. “We remain open to opportunities to expand our generation portfolio through investment in, acquisition of, or construction of more advanced renewable energy projects.”</p>
+
+
+
+<p>Pacific Hydro is now looking to identify suitable buyers and said it will consider partnerships and alternative commercial arrangements that could support the progression and delivery of projects within the development portfolio.</p>
+
+
+
+<p>The company also confirmed it will retain full ownership of its local retail electricity business, Tango Energy.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/30/pacific-hydro-puts-2-3-gw-renewables-pipeline-on-sales-block/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Queensland boosts solar panel and battery recycling capacity</title>
+		<link>https://www.pv-magazine-australia.com/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 00:01:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Modules]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=18912</guid>
+
+					<description><![CDATA[The Queensland government has committed $11.4 million to deliver the state’s first dedicated battery recycling facility and expand solar panel recycling capacity.]]></description>
+										<content:encoded><![CDATA[
+<p>EcoBatt has secured a $10 million (USD 6.64 million) Queensland government grant to support the development of an all-chemistries battery recycling facility in Brisbane, and Pan Pacific Recycling has locked in $1.4 million to expand solar panel recycling capacity at its existing plant on the city’s southern fringe. The two projects are expected to divert more than 46,500 tonnes of solar and battery waste from landfill annually while recovering valuable materials like silver, copper, glass, and lithium.</p>
+
+
+
+<p>Pan Pacific is planning to double solar panel recycling capacity at its Crestmead facility which has been <a href="https://www.pv-magazine-australia.com/2024/10/10/queensland-solar-panel-recycling-solution-aims-to-scale-up-nationwide/">operating commercially</a> since 2024. The plant is capable of dismantling panels back to their core materials including glass, metals and semiconductors, with 99% of materials retrieved and ready for market.</p>
+
+
+
+<p>The expanded facility is forecast to divert an additional 2,134 tonnes of waste from landfill each year.&nbsp;</p>
+
+
+
+<p>“This funding will help us expand our facility to double our recycling capabilities for <a href="https://www.pv-magazine-australia.com/2026/11/12/federal-government-cancels-panel-recycling-pilot-considers-next-steps/">end-of-life solar panels</a> and associated products,” Pan Pacific Recycling Chief Technical Officer John Hill said. “It will mean silver, copper, plastics and glass can be reused instead of being sent to landfill.”</p>
+
+
+
+<p>Victoria-headquartered EcoBatt has secured government support to develop a dedicated battery recycling facility in the east Brisbane suburb of Hemmant that will help manage the growing volumes of end-of-life batteries. The company said the $60 million plant will be capable of diverting more than 44,500 tonnes of battery waste from landfill each year.  </p>
+
+
+
+<p>EcoBatt said its new plant, identified by the Queensland government as the state’s first dedicated battery recycling facility, will collect, sort and process batteries across all chemistries, recovering critical minerals and metals.</p>
+
+
+
+<p>Part of the wider EcoCycle Group, EcoBatt said the project includes an advanced mixed battery sorting plant, a battery discharge plant, a battery-in-device shredding (BIDS) plant, and dedicated battery collection infrastructure.</p>
+
+
+
+<p>It will also include a lithium battery shredding (LiBS) plant designed to process lithium batteries of all types, from household and power tool batteries to electric vehicle (EV) batteries and residential, commercial and large-scale energy storage systems.</p>
+
+
+
+<p>Following discharge and preparation, batteries entering the LiBS plant will be shredded in a controlled nitrogen atmosphere, dried and separated into recoverable materials, including copper, aluminium and iron.</p>
+
+
+
+<p>The process will also produce black mass, a mixture of battery materials that can undergo further refining for use in new products. Electrolyte recovery and dedicated gas treatment systems form part of the plant’s design, with controls to manage fluorides and volatile organic compounds released during processing.</p>
+
+
+
+<p>The LiBS plant will have an annual processing capacity of more than 30,000 tonnes, with commissioning planned for the fourth quarter of 2027.</p>
+
+
+
+<p>EcoCycle Group Managing Director Doug Rowe said the Hemmant development will connect with EcoBatt’s national battery collection and transport network, helping to build the recycling infrastructure Australia needs as battery use continues to grow.</p>
+
+
+
+<p>“Australia is embracing batteries and we need to be equally committed to what happens when they reach the end of their life,” he said.</p>
+
+
+
+<p>“This is an important investment not just for EcoBatt, but for Queensland’s resource recovery industry and Australia’s broader ambition to strengthen sovereign capability, secure domestic critical minerals and metals supply chains, and retain greater economic and environmental benefits through onshore processing and resource recovery.”</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
