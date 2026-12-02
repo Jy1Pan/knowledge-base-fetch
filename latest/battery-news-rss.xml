@@ -12,7 +12,7 @@
 	<atom:link href="https://battery-news.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://battery-news.de/</link>
 	<description>Die Newsbroker-Webseite zum Thema Lithium-Ionen-Batterien in Deutschland</description>
-	<lastBuildDate>Mon, 30 Nov 2026 17:30:29 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 01 Dec 2026 23:25:43 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,58 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Samsung SDI meldet 18-fach längere Lebensdauer für anodenfreie Natrium-Metall-Batterien</title>
+		<link>https://battery-news.de/2026/12/02/samsung-sdi-meldet-18-fach-laengere-lebensdauer-fuer-anodenfreie-natrium-metall-batterien/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieentwicklung]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40482</guid>
+
+					<description><![CDATA[<p>Der südkoreanische Batteriehersteller Samsung SDI hat eine Beschichtungstechnologie vorgestellt, die nach eigenen Angaben die Zyklenlebensdauer anodenfreier Natrium-Metall-Batterien etwa um das 18-Fache verlängert. Laut Unternehmen wurden die Ergebnisse am 26. November [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/02/samsung-sdi-meldet-18-fach-laengere-lebensdauer-fuer-anodenfreie-natrium-metall-batterien/">Samsung SDI meldet 18-fach längere Lebensdauer für anodenfreie Natrium-Metall-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Der südkoreanische Batteriehersteller Samsung SDI hat eine Beschichtungstechnologie vorgestellt, die nach eigenen Angaben die Zyklenlebensdauer anodenfreier Natrium-Metall-Batterien etwa um das 18-Fache verlängert. Laut Unternehmen wurden die Ergebnisse am 26. November in der Fachzeitschrift EES Batteries der britischen Royal Society of Chemistry veröffentlicht.</p>
+
+
+
+<p><strong>H2: Eine einzige Molekülschicht auf dem Stromableiter</strong></p>
+
+
+
+<p>Anodenfreie Zellen enthalten kein Anodenaktivmaterial: Natrium scheidet sich beim Laden direkt auf dem Stromableiter ab. Nach Angaben von Samsung SDI könnten Zellen so kleiner und leichter werden. Ungleichmäßige Natriumabscheidung bildet jedoch Dendriten und verbraucht Elektrolyt. Die ultradünne Beschichtung des Unternehmens, eine selbstorganisierte Monolage auf Basis fluorierter Silane auf Kupfer, soll eine gleichmäßige Abscheidung und eine stabile Grenzschicht fördern.</p>
+
+
+
+<p>Laut der Studie erreichte eine gestapelte 2,3-Ah-Zelle eine anfängliche Coulomb-Effizienz von 93,1 %. Nach 500 Zyklen bei 0,5C behielt sie 95,02 % ihrer Kapazität. Samsung SDI bezeichnet die Arbeit als seine erste Natrium-Studie, die vollständig auf eigener Forschung beruht. Die Ergebnisse stammen aus Laborzellen, einen Zeitplan für die Kommerzialisierung nannte das Unternehmen nicht.</p>
+
+
+
+<p><strong>H2: Natrium auf dem Weg in den Markt</strong></p>
+
+
+
+<p>Samsung SDI verweist auf die geringen Kosten, die breite Verfügbarkeit und die gute Tieftemperaturleistung von Natrium. Als Anwendungen nennt das Unternehmen Energiespeicher sowie unterbrechungsfreie Stromversorgungen.</p>
+
+
+
+<p>Herkömmliche Natrium-Ionen-Zellen ziehen bereits in Fahrzeuge ein. Im Februar 2026 stellten CATL und Changan das nach eigenen Angaben erste Serien-Pkw-Modell mit Natrium-Ionen-Batterien vor. Es ist mit CATLs Naxtra-Zellen mit 175 Wh/kg ausgestattet.</p>
+
+
+
+<p><em>Quellen:<br><a href="https://www.samsungsdi.com/sdi-now/sdi-news/5142.html" target="_blank" rel="noreferrer noopener">https://www.samsungsdi.com/sdi-now/sdi-news/5142.html</a><br><a href="https://www.koreaherald.com/article/10955247" target="_blank" rel="noreferrer noopener">https://www.koreaherald.com/article/10955247</a><br><a href="https://www.indexbox.io/blog/samsung-sdi-develops-anode-free-sodium-metal-battery-with-fluorinated-silane-interface/" target="_blank" rel="noreferrer noopener">https://www.indexbox.io/blog/samsung-sdi-develops-anode-free-sodium-metal-battery-with-fluorinated-silane-interface/</a></em></p>
+
+
+
+<p></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/02/samsung-sdi-meldet-18-fach-laengere-lebensdauer-fuer-anodenfreie-natrium-metall-batterien/">Samsung SDI meldet 18-fach längere Lebensdauer für anodenfreie Natrium-Metall-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Addtech übernimmt deutschen Batterietestsystem-Hersteller BaSyTec</title>
 		<link>https://battery-news.de/2026/12/01/addtech-uebernimmt-deutschen-batterietestsystem-hersteller-basytec/</link>
 		
@@ -419,55 +471,6 @@
 
 <p></p>
 <p>Der Beitrag <a href="https://battery-news.de/2026/11/24/litona-stellt-natrium-ionen-batterie-fuer-lkw-bordnetze-vor/">Litona stellt Natrium-Ionen-Batterie für Lkw-Bordnetze vor </a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>CBAK Energy steigt auf Platz vier bei großen Rundzellen in China auf</title>
-		<link>https://battery-news.de/2026/11/24/cbak-energy-steigt-auf-platz-vier-bei-grossen-rundzellen-in-china-auf/</link>
-		
-		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
-		<pubDate>Tue, 24 Nov 2026 07:00:00 +0000</pubDate>
-				<category><![CDATA[Batterieproduktion]]></category>
-		<category><![CDATA[Batteriezellproduktion]]></category>
-		<guid isPermaLink="false">https://battery-news.de/?p=40359</guid>
-
-					<description><![CDATA[<p>Der chinesische Batteriehersteller CBAK Energy ist bei den Auslieferungen großer Rundzellen in China in den ersten neun Monaten 2026 auf Platz vier vorgerückt, wie das Unternehmen am 23. November mitteilte. [&#8230;]</p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/11/24/cbak-energy-steigt-auf-platz-vier-bei-grossen-rundzellen-in-china-auf/">CBAK Energy steigt auf Platz vier bei großen Rundzellen in China auf</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p>Der chinesische Batteriehersteller CBAK Energy ist bei den Auslieferungen großer Rundzellen in China in den ersten neun Monaten 2026 auf Platz vier vorgerückt, wie das Unternehmen am 23. November mitteilte. Laut CBAK basiert das Ranking des Start Point Institute of Research (SPIR) auf der ausgelieferten Kapazität in GWh. Im Ranking für das Gesamtjahr 2025 lag das Unternehmen demnach auf Platz sechs.</p>
-
-
-
-<h3 class="wp-block-heading">Full-Tab-LFP-Zellen für Zweiräder und Speicher</h3>
-
-
-
-<p>Nach Angaben von CBAK stieg der gemeinsame Umsatz mit den Lithium-Eisenphosphat-Zellen 32140 FS und 40135 FS im Vorjahresvergleich um 152,78 %. Beide setzen auf ein Full-Tab-Design. Die 32140 FS soll in portablen Speichern sowie in elektrischen Zwei- und Dreirädern und Batteriewechselsystemen zum Einsatz kommen und ließ sich in Firmentests bei 2C in rund 30 Minuten vollständig laden. Die 40135 FS zielt auf Gabelstapler und portable Speicher und erreichte demnach mehr als 4.000 Zyklen bei 0,5C. Auslieferungsmengen wurden nicht genannt, die Zahlen sind ungeprüft, und die Leistungsdaten stammen aus internen Labortests.</p>
-
-
-
-<h3 class="wp-block-heading">Ausbau in Nanjing auf 10,5 GWh</h3>
-
-
-
-<p>CBAK fertigt Zellen in Nanjing, Dalian und Shangqiu. Die Jahreskapazität in Nanjing liegt derzeit bei 4,5 GWh, bis Ende 2026 will das Unternehmen 6 GWh hinzufügen und den Standort auf 10,5 GWh bringen.</p>
-
-
-
-<p>Im August 2026 hatte CBAK einen Zellauftrag im Wert von rund 96 Millionen USD von einem der führenden indischen Zwei- und Dreiradhersteller gemeldet, dessen Auslieferung 2027 abgeschlossen sein soll.</p>
-
-
-
-<p><em>Quellen:<br><a href="https://www.globenewswire.com/news-release/2026/11/23/3408421/0/en/cbak-energy-rises-to-fourth-in-china-for-large-cylindrical-battery-shipments-through-september-2026.html" target="_blank" rel="noreferrer noopener">https://www.globenewswire.com/news-release/2026/11/23/3408421/0/en/cbak-energy-rises-to-fourth-in-china-for-large-cylindrical-battery-shipments-through-september-2026.html</a><br><a href="https://www.financialcontent.com/article/gnwcq-2026-8-25-cbak-energy-secures-approximately-us96-million-battery-cell-order-from-indian-customer" target="_blank" rel="noreferrer noopener">https://www.financialcontent.com/article/gnwcq-2026-8-25-cbak-energy-secures-approximately-us96-million-battery-cell-order-from-indian-customer</a></em></p>
-
-
-
-<p></p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/11/24/cbak-energy-steigt-auf-platz-vier-bei-grossen-rundzellen-in-china-auf/">CBAK Energy steigt auf Platz vier bei großen Rundzellen in China auf</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
 ]]></content:encoded>
 					
 		
