@@ -12,7 +12,7 @@
 	<atom:link href="https://battery-news.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://battery-news.de/</link>
 	<description>Die Newsbroker-Webseite zum Thema Lithium-Ionen-Batterien in Deutschland</description>
-	<lastBuildDate>Tue, 01 Dec 2026 23:25:43 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 23:32:17 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,54 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>CATL und BYD halten mehr als die Hälfte des weltweiten Markts für E-Auto-Batterien</title>
+		<link>https://battery-news.de/2026/12/03/catl-und-byd-halten-mehr-als-die-haelfte-des-weltweiten-markts-fuer-e-auto-batterien/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieproduktion]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40523</guid>
+
+					<description><![CDATA[<p>Die chinesischen Batteriehersteller CATL und BYD haben von Januar bis Oktober 2026 mehr als die Hälfte aller weltweit in Elektrofahrzeugen verbauten Batterien geliefert. Das geht aus Daten hervor, die das [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/03/catl-und-byd-halten-mehr-als-die-haelfte-des-weltweiten-markts-fuer-e-auto-batterien/">CATL und BYD halten mehr als die Hälfte des weltweiten Markts für E-Auto-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Die chinesischen Batteriehersteller CATL und BYD haben von Januar bis Oktober 2026 mehr als die Hälfte aller weltweit in Elektrofahrzeugen verbauten Batterien geliefert. Das geht aus Daten hervor, die das südkoreanische Marktforschungsunternehmen SNE Research am 2. Dezember veröffentlicht hat. Die weltweit verbaute Batteriekapazität stieg demnach im Jahresvergleich um 21,4 % auf 1.142,4 GWh.</p>
+
+
+
+<p><strong>H2: Chinesische Anbieter legen zu, koreanische verlieren</strong></p>
+
+
+
+<p>Laut SNE Research verbaute CATL 438,7 GWh, ein Plus von 23,3 %, und kam auf einen Marktanteil von 38,4 %. Es folgte BYD mit 178,2 GWh und 15,6 %, wobei das Wachstum vor allem aus Märkten außerhalb Chinas kam. LG Energy Solution belegte mit 89,1 GWh Platz drei. Das Volumen blieb nahezu unverändert, der Anteil sank jedoch von 9,4 % auf 7,8 %. Gotion, CALB und EVE Energy folgten auf den Plätzen vier bis sechs.</p>
+
+
+
+<p>Die sieben chinesischen Unternehmen in den Top Ten erreichten zusammen 73,6 %. Der Anteil der drei koreanischen Anbieter LG Energy Solution, SK On und Samsung SDI fiel auf 12,0 %. SK On verzeichnete als einziges Top-Ten-Unternehmen ein Minus von 16,9 %, Samsung SDI rutschte auf Platz 13 ab. Die Zahlen umfassen Batterie-Elektroautos, Plug-in-Hybride und Hybride, stationäre Energiespeicher sind nicht enthalten.</p>
+
+
+
+<p><strong>H2: Koreanische Hersteller setzen auf Speicher</strong></p>
+
+
+
+<p>Koreanische Hersteller verlagern zunehmend Kapazitäten in Richtung Energiespeicher. SK On stellt nach eigenen Angaben 3 GWh seines 7-GWh-Werks in Seosan auf LFP-Zellen für Speicher um. LG Energy Solution führte sein Umsatzwachstum im dritten Quartal auf höhere Speicherlieferungen in Nordamerika zurück.</p>
+
+
+
+<p><em>Quellen:</em><br><em><a href="https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/" target="_blank" rel="noreferrer noopener">https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/</a><br><a href="https://chinaevhome.com/2026/12/02/catl-extends-lead-as-global-ev-battery-usages-rise-21-4-in-first-10-months/" target="_blank" rel="noreferrer noopener">https://chinaevhome.com/2026/12/02/catl-extends-lead-as-global-ev-battery-usages-rise-21-4-in-first-10-months/</a></em><br></p>
+
+
+
+<p></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/03/catl-und-byd-halten-mehr-als-die-haelfte-des-weltweiten-markts-fuer-e-auto-batterien/">CATL und BYD halten mehr als die Hälfte des weltweiten Markts für E-Auto-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Samsung SDI meldet 18-fach längere Lebensdauer für anodenfreie Natrium-Metall-Batterien</title>
 		<link>https://battery-news.de/2026/12/02/samsung-sdi-meldet-18-fach-laengere-lebensdauer-fuer-anodenfreie-natrium-metall-batterien/</link>
 		
@@ -132,34 +180,6 @@
 		
 			</item>
 		<item>
-		<title>AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</title>
-		<link>https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/</link>
-		
-		<dc:creator><![CDATA[Redaktion]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
-				<category><![CDATA[Batterieproduktion]]></category>
-		<guid isPermaLink="false">https://battery-news.de/?p=40454</guid>
-
-					<description><![CDATA[<p>AMG Lithium hat in Frankfurt das Performance Lab „PerLa“ in Betrieb genommen. Das Labor dient der Entwicklung und Erprobung sulfidischer Festelektrolyte für Festkörperbatterien. Mit mehr als 200 Messplätzen für Standardtests [&#8230;]</p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/">AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p>AMG Lithium hat in Frankfurt das Performance Lab „PerLa“ in Betrieb genommen. Das Labor dient der Entwicklung und Erprobung sulfidischer Festelektrolyte für Festkörperbatterien. Mit mehr als 200 Messplätzen für Standardtests und detaillierte elektrochemische Analysen will das Unternehmen die Zusammenarbeit mit Kunden und Partnern in gemeinsamen Entwicklungsprojekten ausbauen.</p>
-
-
-
-<p>Eine neue Glovebox-Linie deckt den gesamten Herstellungsprozess von Labor-Batteriezellen ab: von der Herstellung der Elektrodenpasten über die Beschichtung und Zellassemblierung bis zur Verpackung in Pouch-Zellen. Sämtliche Schritte erfolgen unter kontrollierter, inerter Atmosphäre. Die Materialien können in praxisnahen Batteriezellen nach standardisierten Protokollen getestet werden. Im Zuge der Erweiterung wurde die Laborfläche um 250 auf insgesamt rund 1.100 Quadratmeter vergrößert.</p>
-
-
-
-<p>Nach Angaben von AMG-Lithium-CEO Stefan Scherer soll das Performance Lab den Markteintritt der Festelektrolyttechnologie unterstützen und die gezielte Zusammenarbeit mit Kunden ermöglichen. AMG Lithium gehört zu AMG Critical Materials und entwickelt neben Lithiumhydroxid in Batteriequalität auch Materialien für Festkörperbatterien.</p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/">AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
 		<title>PEM-Ausgründung Skellium gewinnt Made in Germany Award für Lithium-Metall-Elektroden</title>
 		<link>https://battery-news.de/2026/11/30/pem-ausgruendung-skellium-gewinnt-made-in-germany-award-fuer-lithium-metall-elektroden/</link>
 		
@@ -206,6 +226,34 @@
 
 <p>© i&amp;u Studios, Jonas Peschel</p>
 <p>Der Beitrag <a href="https://battery-news.de/2026/11/30/pem-ausgruendung-skellium-gewinnt-made-in-germany-award-fuer-lithium-metall-elektroden/">PEM-Ausgründung Skellium gewinnt Made in Germany Award für Lithium-Metall-Elektroden</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</title>
+		<link>https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/</link>
+		
+		<dc:creator><![CDATA[Redaktion]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieproduktion]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40454</guid>
+
+					<description><![CDATA[<p>AMG Lithium hat in Frankfurt das Performance Lab „PerLa“ in Betrieb genommen. Das Labor dient der Entwicklung und Erprobung sulfidischer Festelektrolyte für Festkörperbatterien. Mit mehr als 200 Messplätzen für Standardtests [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/">AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>AMG Lithium hat in Frankfurt das Performance Lab „PerLa“ in Betrieb genommen. Das Labor dient der Entwicklung und Erprobung sulfidischer Festelektrolyte für Festkörperbatterien. Mit mehr als 200 Messplätzen für Standardtests und detaillierte elektrochemische Analysen will das Unternehmen die Zusammenarbeit mit Kunden und Partnern in gemeinsamen Entwicklungsprojekten ausbauen.</p>
+
+
+
+<p>Eine neue Glovebox-Linie deckt den gesamten Herstellungsprozess von Labor-Batteriezellen ab: von der Herstellung der Elektrodenpasten über die Beschichtung und Zellassemblierung bis zur Verpackung in Pouch-Zellen. Sämtliche Schritte erfolgen unter kontrollierter, inerter Atmosphäre. Die Materialien können in praxisnahen Batteriezellen nach standardisierten Protokollen getestet werden. Im Zuge der Erweiterung wurde die Laborfläche um 250 auf insgesamt rund 1.100 Quadratmeter vergrößert.</p>
+
+
+
+<p>Nach Angaben von AMG-Lithium-CEO Stefan Scherer soll das Performance Lab den Markteintritt der Festelektrolyttechnologie unterstützen und die gezielte Zusammenarbeit mit Kunden ermöglichen. AMG Lithium gehört zu AMG Critical Materials und entwickelt neben Lithiumhydroxid in Batteriequalität auch Materialien für Festkörperbatterien.</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/">AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
 ]]></content:encoded>
 					
 		
@@ -419,58 +467,6 @@
 
 <p><em>Quellen:<br><a href="https://thelec.net/news/articleView.html?idxno=15898" target="_blank" rel="noreferrer noopener">https://thelec.net/news/articleView.html?idxno=15898</a><br><a href="https://investor.gm.com/news-releases/news-release-details/gm-and-lg-energy-solution-pioneer-lmr-battery-cell-technology/" target="_blank" rel="noreferrer noopener">https://investor.gm.com/news-releases/news-release-details/gm-and-lg-energy-solution-pioneer-lmr-battery-cell-technology/</a></em></p>
 <p>Der Beitrag <a href="https://battery-news.de/2026/11/25/lg-energy-solution-bereitet-offenbar-produktionslinien-fuer-lmr-batterien-vor/">LG Energy Solution bereitet offenbar Produktionslinien für LMR-Batterien vor</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Litona stellt Natrium-Ionen-Batterie für Lkw-Bordnetze vor </title>
-		<link>https://battery-news.de/2026/11/24/litona-stellt-natrium-ionen-batterie-fuer-lkw-bordnetze-vor/</link>
-		
-		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
-		<pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-				<category><![CDATA[Batterieproduktion]]></category>
-		<guid isPermaLink="false">https://battery-news.de/?p=40348</guid>
-
-					<description><![CDATA[<p>Das Ulmer Unternehmen Litona präsentiert auf dem Future Battery Forum am 24. und 25. November 2026 in Berlin den Prototyp einer 24-Volt-Natrium-Ionen-Batterie für Nutzfahrzeuge. Das System mit dem Namen „nabada“ [&#8230;]</p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/11/24/litona-stellt-natrium-ionen-batterie-fuer-lkw-bordnetze-vor/">Litona stellt Natrium-Ionen-Batterie für Lkw-Bordnetze vor </a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p>Das Ulmer Unternehmen Litona präsentiert auf dem Future Battery Forum am 24. und 25. November 2026 in Berlin den Prototyp einer 24-Volt-Natrium-Ionen-Batterie für Nutzfahrzeuge. Das System mit dem Namen „nabada“ soll zwei herkömmliche 12-Volt-Blei-Säure-Batterien im Lkw ersetzen und das Batteriegewicht um rund 100 Kilogramm reduzieren.&nbsp;</p>
-
-
-
-<p><strong>Hohe Startleistung bei niedrigen Temperaturen</strong>&nbsp;</p>
-
-
-
-<p>Der seriennahe Prototyp wiegt nach Unternehmensangaben 25 Kilogramm und bietet eine Kapazität von 80 Amperestunden. Bei minus 20 Grad Celsius soll er Pulsströme von bis zu 1.200 Ampere liefern; der Entladebetrieb ist bis minus 40 Grad Celsius vorgesehen. Litona nennt mehr als 2.000 Vollzyklen bei vollständiger Entladung und stellt eine bis zu dreimal längere Lebensdauer gegenüber Blei-Säure-Batterien in Aussicht. Die prognostizierte Senkung der Batteriekosten über die Nutzungsdauer eines Lkw um rund 55 Prozent basiert auch auf einem bislang angestrebten Serienpreis.&nbsp;</p>
-
-
-
-<p>Das Batteriegehäuse orientiert sich an den Abmessungen einer genormten 12-Volt-Lkw-Batterie. Ein von Litona entwickeltes Batteriemanagementsystem soll Kaltstart und Ladebetrieb bei niedrigen Temperaturen unterstützen. Im Batteriepack kommen 48 Natrium-Ionen-Rundzellen mit Preußisch Weiß als Kathodenmaterial zum Einsatz. Nach Angaben des Herstellers benötigen diese weder Lithium noch Nickel, Kobalt, Blei oder Graphit.&nbsp;</p>
-
-
-
-<p><strong>Europäische Zellen ab 2027 geplant</strong>&nbsp;</p>
-
-
-
-<p>Die Zellen für die erste Batteriegeneration bezieht Litona von einem Auftragshersteller in Asien. Die Entwicklung des Batteriepacks und des Batteriemanagements erfolgt in Ulm. Parallel arbeitet das 2023 gegründete Unternehmen mit europäischen Partnern an einer weiteren Zellgeneration. Erste in Europa gefertigte Musterzellen sind für 2027 vorgesehen. Nach Angaben von Litona laufen bereits Validierungsprojekte mit europäischen Fahrzeugherstellern.&nbsp;</p>
-
-
-
-<p>Quelle: </p>
-
-
-
-<p><em><a href="https://www.litona.de/" target="_blank" rel="noreferrer noopener">https://www.litona.de/ </a></em></p>
-
-
-
-<p></p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/11/24/litona-stellt-natrium-ionen-batterie-fuer-lkw-bordnetze-vor/">Litona stellt Natrium-Ionen-Batterie für Lkw-Bordnetze vor </a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
 ]]></content:encoded>
 					
 		
