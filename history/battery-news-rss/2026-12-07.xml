@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Battery-News</title>
+	<atom:link href="https://battery-news.de/feed/" rel="self" type="application/rss+xml" />
+	<link>https://battery-news.de/</link>
+	<description>Die Newsbroker-Webseite zum Thema Lithium-Ionen-Batterien in Deutschland</description>
+	<lastBuildDate>Sun, 06 Dec 2026 13:23:05 +0000</lastBuildDate>
+	<language>de</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.7.12</generator>
+
+<image>
+	<url>https://battery-news.de/wp-content/uploads/2019/01/cropped-Battery-News-Logo-1-32x32.jpg</url>
+	<title>Battery-News</title>
+	<link>https://battery-news.de/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>574 Gigawatt angefragt, 54 Gigawatt zugesagt: Was das Netzanschlusspaket für Batteriespeicher ändern könnte</title>
+		<link>https://battery-news.de/2026/12/04/574-gigawatt-angefragt-54-gigawatt-zugesagt-was-das-netzanschlusspaket-fuer-batteriespeicher-aendern-koennte/</link>
+		
+		<dc:creator><![CDATA[Redaktion]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 08:30:00 +0000</pubDate>
+				<category><![CDATA[Top Story]]></category>
+		<category><![CDATA[Top-Story]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40584</guid>
+
+					<description><![CDATA[<p>Union und SPD haben sich auf EEG-Novelle und Netzanschlusspaket geeinigt. Für Batteriespeicher steckt darin mehr, als die Debatte um die Solarförderung vermuten lässt: Neue Regeln für die Anschlussleistung von Wind- [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/04/574-gigawatt-angefragt-54-gigawatt-zugesagt-was-das-netzanschlusspaket-fuer-batteriespeicher-aendern-koennte/">574 Gigawatt angefragt, 54 Gigawatt zugesagt: Was das Netzanschlusspaket für Batteriespeicher ändern könnte</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p><em>Union und SPD haben sich auf EEG-Novelle und Netzanschlusspaket geeinigt. Für Batteriespeicher steckt darin mehr, als die Debatte um die Solarförderung vermuten lässt: Neue Regeln für die Anschlussleistung von Wind- und Solarparks könnten bestehende Netzanschlüsse zum wichtigsten Standortfaktor machen.</em></p>
+
+
+
+<p>Wer in Deutschland einen Großspeicher bauen will, scheitert selten an der Technik, aber oft am Netzanschluss. Wie groß der Stau ist, zeigen <a href="https://www.smard.de/page/home/topic-article/444/221208/entwicklung-bei-uenb-und-vnb" target="_blank" rel="noreferrer noopener">Zahlen der Bundesnetzagentur</a>: 2025 gingen bei den Netzbetreibern 18.158 Anfragen für den Anschluss von Batteriespeichern ein. Zusammen kamen sie auf knapp 574 Gigawatt (GW) Leistung und rund 1.583 Gigawattstunden (GWh) Kapazität. Zugesagt wurden im selben Jahr 1.937 Anschlüsse mit gut 54 GW, darunter auch Anfragen aus den Vorjahren.</p>
+
+
+
+<p>Am 30. November haben sich die Verhandler von Union und SPD auf <a href="https://www.energiezukunft.eu/politik/einigung-erzielt-aber-fraktionen-muessen-noch-zustimmen" target="_blank" rel="noreferrer noopener">Eckpunkte für die EEG-Novelle und das Netzanschlusspaket</a> verständigt. In den Schlagzeilen steht vor allem die Einspeisevergütung für kleine Dachanlagen. Für Speicher sind andere Punkte wichtiger: Die Einigung ändert, wie neue Wind- und Solarparks ans Netz gehen. Damit ändert sich auch, wo Speicher künftig am ehesten einen Anschluss finden.</p>
+
+
+
+<h2 class="wp-block-heading">Viel Andrang, wenig Anschluss</h2>
+
+
+
+<p>Die Zahl der Anfragen lag laut Bundesnetzagentur 194 Prozent über dem Vorjahr. Einen Ausbaupfad kann man aus der angefragten Leistung trotzdem kaum ableiten. Entwickler fragen für dasselbe Vorhaben oft mehrere Standorte an, und viele Projekte werden nie gebaut.</p>
+
+
+
+<p>Aussagekräftiger sind die Zusagen. Von der 2025 neu beantragten Leistung erhielten bis Jahresende rund 34 GW eine Zusage, etwa je zur Hälfte im Verteil- und im Übertragungsnetz. Im Verteilnetz entspricht das gut vier Prozent der dort angefragten Leistung.</p>
+
+
+
+<p>Auch eine Zusage ist noch keine Anlage. Laut Bundesnetzagentur sind derzeit 1.292 Batteriespeicher ab der Mittelspannungsebene in Betrieb, mit zusammen rund 3,6 GW und 6 GWh. Deutlich höhere Bestandszahlen, die häufig zitiert werden, schließen private Heimspeicher ein.</p>
+
+
+
+<h2 class="wp-block-heading">Neue Anschlussregel für Wind- und Solarparks</h2>
+
+
+
+<p>Kern der Einigung ist die <a href="https://www.energiezukunft.eu/politik/einigung-erzielt-aber-fraktionen-muessen-noch-zustimmen" target="_blank" rel="noreferrer noopener">systemdienliche Anschlussleistung (SAL)</a>. Bisher müssen Netzbetreiber Anschlüsse so dimensionieren, dass Wind- und Solarparks ihre volle Leistung einspeisen können, obwohl diese Spitzen nur an wenigen Stunden im Jahr auftreten. Künftig sollen neue Photovoltaikanlagen nur mit 70 Prozent ihrer Leistung angeschlossen werden. Bei Windenergieanlagen soll die Grenze bei 280 Watt je Quadratmeter Rotorfläche liegen, bei 160 Metern Rotordurchmesser also bei rund 5,6 Megawatt. So passen mehr Anlagen ins bestehende Netz. Die SAL ersetzt den umstrittenen <a href="https://dserver.bundestag.de/btd/21/078/2107866.pdf" target="_blank" rel="noreferrer noopener">Redispatch-Vorbehalt aus dem Regierungsentwurf</a>. Danach hätten neue Anlagen in ausgewiesenen Engpassgebieten bei Abregelungen auf Entschädigung verzichten müssen, und zwar für bis zu 20 Prozent ihres Jahresstromertrags.</p>
+
+
+
+<p>Für Speicher entscheidend ist ein zweiter Grundsatz: „Nutzen statt Abregeln“. Strom oberhalb der Anschlussgrenze soll vor dem Netzverknüpfungspunkt genutzt werden dürfen, also noch bevor er das öffentliche Netz erreicht. Genannt werden das Laden einer Batterie, die Erzeugung von Wasserstoff und die Speicherung als Wärme. Für einen Speicher am selben Anschluss wird die gekappte Spitze damit zur Lademenge.</p>
+
+
+
+<h2 class="wp-block-heading">Rechenbeispiel: Wie groß muss der Speicher sein?</h2>
+
+
+
+<p>Ein vereinfachtes Beispiel zeigt die Logik. Ein Solarpark mit zehn Megawatt (MW) Leistung dürfte nach der 70-Prozent-Regel höchstens sieben MW einspeisen. Liefert er an einem sonnigen Mittag neun MW, kann eine Batterie mit zwei MW Ladeleistung den Überschuss aufnehmen. Hält die Spitze eine halbe Stunde an, braucht die Batterie dafür rund eine Megawattstunde (MWh) Kapazität, bei zwei Stunden vier MWh. Sinkt die Solarleistung am Nachmittag, wird am Anschluss wieder Kapazität frei, und der gespeicherte Strom kann über dieselbe Leitung vermarktet werden.</p>
+
+
+
+<p>Ob sich das rechnet, folgt nicht aus der Differenz zwischen Anlagen- und Anschlussleistung. Entscheidend ist der Erzeugungsverlauf über ein ganzes Jahr: Wie oft überschreitet der Park die Grenze? Wie lange dauern die Spitzen? Welche Preise lassen sich in den Stunden erzielen, in denen der Speicher entlädt? Hinzu kommt, ob die Batterie auch an anderen Märkten eingesetzt werden kann. Für Speicher an EEG-geförderten Anlagen gelten dabei eigene Regeln, wann sie zusätzlich Netzstrom laden dürfen. Erst aus diesen Faktoren ergeben sich Leistung, Kapazität und Wirtschaftlichkeit.</p>
+
+
+
+<h2 class="wp-block-heading">In Engpassregionen wird der Speicher Teil der Planung</h2>
+
+
+
+<p>Zusätzlich sieht die Einigung eine <a href="https://www.energiezukunft.eu/politik/einigung-erzielt-aber-fraktionen-muessen-noch-zustimmen" target="_blank" rel="noreferrer noopener">regionalisierte SAL (rSAL)</a> vor. Sie gilt in Gebieten, in denen im Dreijahresmittel acht Prozent der Strommenge abgeregelt wurden. Neue Anlagen dürfen dort sieben Jahre lang in Spitzenzeiten nur 50 Prozent ihrer Leistung (Photovoltaik) beziehungsweise 245 Watt je Quadratmeter Rotorfläche (Wind) einspeisen. Strom darüber hinaus können sie über lokale Speicher zeitversetzt ins Netz bringen. Der Netzbetreiber muss in dieser Zeit den Netzausbau nachholen.</p>
+
+
+
+<p>Für neue Parks in solchen Regionen wird ein Speicher damit fast zur Voraussetzung, um die Anlage in den ersten Jahren auszulasten. Wer ihn finanziert, muss aber die Zeit danach mitdenken. Fällt die Begrenzung nach sieben Jahren weg, braucht die Batterie ein Geschäftsmodell, das nicht allein auf den Überschüssen des eigenen Parks beruht.</p>
+
+
+
+<h2 class="wp-block-heading">Der wertvollste Anschluss ist der, den es schon gibt</h2>
+
+
+
+<p>Bisher stecken vor allem eigenständige Großspeicher im Anschlussstau. Die Einigung lenkt den Blick auf Speicher hinter bestehenden Anschlüssen von Wind- und Solarparks. Der <a href="https://dserver.bundestag.de/btd/21/078/2107866.pdf" target="_blank" rel="noreferrer noopener">Regierungsentwurf</a> enthält dafür bereits eine Regel: Ein Speicher an einem bestehenden Netzverknüpfungspunkt darf nicht wegen fehlender Kapazität abgelehnt werden. Voraussetzung ist, dass die bisherige maximale Ein- und Ausspeiseleistung unverändert bleibt und eine flexible Netzanschlussvereinbarung geschlossen wird. Zugleich stellt der Entwurf klar, dass der Anschlussvorrang für EEG- und KWK-Anlagen nicht gegenüber Speichern gilt.</p>
+
+
+
+<p>Wie der finale Änderungsantrag diese Passagen fasst, ist noch nicht bekannt. Die Richtung ist aber klar: Wer einen Anschluss hat, kann ihn mit einem Speicher besser auslasten, ohne neue Kapazität beim Netzbetreiber zu beantragen. Damit wird die Frage zentral, welche Rolle Batteriespeicher im Stromsystem überhaupt übernehmen können.</p>
+
+
+
+<p>Warum Batteriespeicher vor allem für den Ausgleich zwischen Mittag und Abend taugen und weshalb das System für mehrtägige Dunkelflauten zusätzlich andere Lösungen braucht, erklärt Merlin Frank im Video des YouTube-Kanals „Spannungsfeld“.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe title="Das Energiesysteme der Zukunft: Netze, Speicher &amp; Digitalisierung // Batterieforscher erkärt" width="1200" height="675" src="https://www.youtube.com/embed/tw9XjSVicbc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div></figure>
+
+
+
+<p></p>
+
+
+
+<h2 class="wp-block-heading">Stand-alone-Speicher: mehr Transparenz, kein Vorrang</h2>
+
+
+
+<p>Für eigenständige Großspeicher bringt das Paket vor allem neue Verfahrensregeln. Diese Speicher brauchen Anschlussleistung in beide Richtungen, zum Laden aus dem Netz und zum Einspeisen. <a href="https://dserver.bundestag.de/btd/21/078/2107866.pdf" target="_blank" rel="noreferrer noopener">Laut Regierungsentwurf</a> sollen Netzbetreiber freie Anschlusskapazitäten an den Umspannebenen Höchst- zu Hochspannung und Hoch- zu Mittelspannung auf einer Karte veröffentlichen und monatlich aktualisieren. Einen Anspruch auf die angezeigte Kapazität begründet das nicht. Entwickler könnten aber gezielter anfragen.</p>
+
+
+
+<p>Reservierungen im Verteilnetz sollen künftig befristet vergeben und an den Projektfortschritt gebunden werden. Welche Nachweise dafür reichen, sollen die Verteilnetzbetreiber gemeinsam festlegen. Die Gesetzesbegründung nennt als mögliche Beispiele behördliche Genehmigungen, Vorbescheide und Finanzierungszusagen. Die Bundesnetzagentur muss die Vorgaben bestätigen, ein Reservierungsentgelt ist zulässig. Abgelöst werden soll damit das bisherige Windhundprinzip, bei dem vor allem der Zeitpunkt der Anfrage zählt. Kommen Projekte nicht voran, würde Kapazität für andere frei.</p>
+
+
+
+<p>Bei Engpässen im Übertragungsnetz kann der Anschluss zudem an eine flexible Netzanschlussvereinbarung geknüpft werden, wenn die Bundesnetzagentur die Leistungsbegrenzung genehmigt hat. Der Speicher müsste seine Leistung dann in bestimmten Situationen begrenzen. Für die Finanzierung kommt es darauf an, wie oft und wie lange der Netzbetreiber eingreifen darf.</p>
+
+
+
+<h2 class="wp-block-heading">Was die Speicherbranche fordert</h2>
+
+
+
+<p>Der Bundesverband Energiespeicher Systeme (BVES) fordert in einem <a href="https://www.lobbyregister.bundestag.de/media/cd/b4/857308/Stellungnahme-Gutachten-SG2610060015.pdf" target="_blank" rel="noreferrer noopener">Positionspapier zum Netzanschlusspaket</a> unter anderem einen Anspruch auf eine flexible Netzanschlussvereinbarung, wenn ein regulärer Anschluss nicht möglich ist. Außerdem verlangt er Vorrang und einen reduzierten Baukostenzuschuss für netzentlastende Speicher sowie kürzere Fristen im Anschlussverfahren. Damit flexible Anschlüsse finanzierbar bleiben, sollen entschädigungsfreie Beschränkungen auf höchstens 500 Stunden im Jahr begrenzt werden. Darüber hinaus fordert der Verband einen Ausgleich nach den Redispatch-Regeln und einen Abschlag beim Baukostenzuschuss. Ob die Einigung diese Punkte aufgreift, geht aus den bislang bekannten Eckpunkten nicht hervor.</p>
+
+
+
+<h2 class="wp-block-heading">Was noch offen ist</h2>
+
+
+
+<p>Die Einigung ist noch kein geltendes Recht. Die Fraktionen von Union und SPD müssen dem Verhandlungsergebnis zustimmen. In der Unionsfraktion stieß der Kompromiss <a href="https://table.media/berlin/news/streit-ums-eeg-warum-es-in-der-union-noch-gespraechsbedarf-gibt" target="_blank" rel="noreferrer noopener">nach Medienberichten</a> zunächst auf Kritik, unter anderem von Abgeordneten aus Niedersachsen. Beschließen soll die Fraktion ihn am 8. Dezember, der Bundestag soll das Paket in derselben Woche verabschieden. Danach befasst sich der Bundesrat damit, dessen letzte Sitzung des Jahres am 18. Dezember stattfindet. Das neue EEG soll am 1. Januar 2027 in Kraft treten und braucht vorher die Genehmigung der EU-Kommission. Ohne sie droht laut dem <a href="https://www.cleanthinking.de/foerderstopp-fuer-neue-solaranlagen" target="_blank" rel="noreferrer noopener">Bundesverband Solar- &amp; Batteriewirtschaft</a> ein Förderstopp für neue Solaranlagen.</p>
+
+
+
+<p>Unberührt bleiben Netzentgelte und Baukostenzuschüsse für Speicher. Sie regelt die Bundesnetzagentur in eigenen Verfahren.</p>
+
+
+
+<h2 class="wp-block-heading">Quellen</h2>
+
+
+
+<p><a href="https://www.smard.de/page/home/topic-article/444/221208/entwicklung-bei-uenb-und-vnb" target="_blank" rel="noreferrer noopener">Bundesnetzagentur/SMARD: Entwicklung bei ÜNB und VNB (Stand der Batteriespeicheranfragen 2025/2026), 20.08.2026</a></p>
+
+
+
+<p><a href="https://www.energiezukunft.eu/politik/einigung-erzielt-aber-fraktionen-muessen-noch-zustimmen" target="_blank" rel="noreferrer noopener">energiezukunft: EEG 2027 und Netzpaket – Einigung erzielt, aber Fraktionen müssen noch zustimmen, 01.12.2026</a></p>
+
+
+
+<p><a href="https://dserver.bundestag.de/btd/21/078/2107866.pdf">Deutscher Bundestag: Regierungsentwurf Netzanschlusspaket, Drucksache 21/7866</a></p>
+
+
+
+<p><a href="https://www.lobbyregister.bundestag.de/media/cd/b4/857308/Stellungnahme-Gutachten-SG2610060015.pdf" target="_blank" rel="noreferrer noopener">BVES: Systemdienliche Speicher im Netzanschlusspaket (Positionspapier), Oktober 2026</a></p>
+
+
+
+<p><a href="https://table.media/berlin/news/streit-ums-eeg-warum-es-in-der-union-noch-gespraechsbedarf-gibt" target="_blank" rel="noreferrer noopener">Table.Briefings: Streit ums EEG – Warum es in der Union noch Gesprächsbedarf gibt, 02.12.2026</a></p>
+
+
+
+<p><a href="https://www.cleanthinking.de/foerderstopp-fuer-neue-solaranlagen" target="_blank" rel="noreferrer noopener">Cleanthinking: Unternehmen warnen vor Förderstopp für neue Solaranlagen, Dezember 2026</a></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/04/574-gigawatt-angefragt-54-gigawatt-zugesagt-was-das-netzanschlusspaket-fuer-batteriespeicher-aendern-koennte/">574 Gigawatt angefragt, 54 Gigawatt zugesagt: Was das Netzanschlusspaket für Batteriespeicher ändern könnte</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>GM testet Berichten zufolge Natrium-Ionen-Zellen des koreanischen Unternehmens PNT</title>
+		<link>https://battery-news.de/2026/12/04/gm-testet-berichten-zufolge-natrium-ionen-zellen-des-koreanischen-unternehmens-pnt/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieentwicklung]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40592</guid>
+
+					<description><![CDATA[<p>General Motors hat Natrium-Ionen-Batteriemuster des südkoreanischen Unternehmens PNT erhalten. Das berichten koreanische Branchenmedien. Die PNT-Tochter PNT Materials soll eine Natrium-Ionen-Zelle mit 60 Ah geliefert haben, GMs Leistungstests sollen bis Ende [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/04/gm-testet-berichten-zufolge-natrium-ionen-zellen-des-koreanischen-unternehmens-pnt/">GM testet Berichten zufolge Natrium-Ionen-Zellen des koreanischen Unternehmens PNT</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>General Motors hat Natrium-Ionen-Batteriemuster des südkoreanischen Unternehmens PNT erhalten. Das berichten koreanische Branchenmedien. Die PNT-Tochter PNT Materials soll eine Natrium-Ionen-Zelle mit 60 Ah geliefert haben, GMs Leistungstests sollen bis Ende 2026 abgeschlossen sein. Weder GM noch PNT haben die Lieferungen offiziell bestätigt. Für welche Anwendung GM die Zellen prüft, geht aus dem Bericht nicht hervor.</p>
+
+
+
+<p><strong>Anlagen, Materialien und Zellen aus einer Gruppe</strong></p>
+
+
+
+<p>PNT ist als Hersteller von Anlagen für die Elektrodenfertigung wie Beschichtungsanlagen bekannt. PNT Materials verfolgt Berichten zufolge sowohl Lithium-Eisenphosphat- (LFP) als auch Natrium-Ionen-Batterien. Das im Juni 2026 fertiggestellte vierte Werk in Gumi umfasst eine LFP-Kathodenmateriallinie mit 6.000 Tonnen Jahreskapazität und eine LFP-Zelllinie mit 0,2 GWh. Am Standort wird zudem NFPP-Kathodenmaterial für Natrium-Ionen-Zellen entwickelt. Im ersten Halbjahr 2027 will PNT Materials demnach Kundenbewertungen für größere Zellen mit 160 bis 170 Ah einholen.</p>
+
+
+
+<p><strong>GMs Natrium-Ionen-Strategie für Netzspeicher</strong></p>
+
+
+
+<p>Im Juni 2026 hatte GM eine Partnerschaft mit dem US-Speicherunternehmen Peak Energy angekündigt, um Natrium-Ionen-Zellen für Netzspeicher zu entwickeln. Laut GM entwickelt der Konzern die Zellen in seinen Batterielaboren in Michigan und behält die exklusiven Fertigungsrechte. Peak integriert sie in seine Speichersysteme. GM Ventures beteiligte sich zudem strategisch an Peak Energy.</p>
+
+
+
+<p><em>Quellen:</em><br><a href="https://www.thelec.net/news/articleView.html?idxno=16153" target="_blank" rel="noreferrer noopener"><em>https://www.thelec.net/news/articleView.html?idxno=16153</em></a><br><em><a href="https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0609-sodium-ion-batteries-grid-scale-energy-storage.html" target="_blank" rel="noreferrer noopener">https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0609-sodium-ion-batteries-grid-scale-energy-storage.html</a><br><a href="https://www.utilitydive.com/news/peak-energy-gm-partner-to-scale-domestic-sodium-ion-battery-supplies/823050/" target="_blank" rel="noreferrer noopener">https://www.utilitydive.com/news/peak-energy-gm-partner-to-scale-domestic-sodium-ion-battery-supplies/823050/</a></em></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/04/gm-testet-berichten-zufolge-natrium-ionen-zellen-des-koreanischen-unternehmens-pnt/">GM testet Berichten zufolge Natrium-Ionen-Zellen des koreanischen Unternehmens PNT</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>CATL und BYD halten mehr als die Hälfte des weltweiten Markts für E-Auto-Batterien</title>
+		<link>https://battery-news.de/2026/12/03/catl-und-byd-halten-mehr-als-die-haelfte-des-weltweiten-markts-fuer-e-auto-batterien/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieproduktion]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40523</guid>
+
+					<description><![CDATA[<p>Die chinesischen Batteriehersteller CATL und BYD haben von Januar bis Oktober 2026 mehr als die Hälfte aller weltweit in Elektrofahrzeugen verbauten Batterien geliefert. Das geht aus Daten hervor, die das [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/03/catl-und-byd-halten-mehr-als-die-haelfte-des-weltweiten-markts-fuer-e-auto-batterien/">CATL und BYD halten mehr als die Hälfte des weltweiten Markts für E-Auto-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Die chinesischen Batteriehersteller CATL und BYD haben von Januar bis Oktober 2026 mehr als die Hälfte aller weltweit in Elektrofahrzeugen verbauten Batterien geliefert. Das geht aus Daten hervor, die das südkoreanische Marktforschungsunternehmen SNE Research am 2. Dezember veröffentlicht hat. Die weltweit verbaute Batteriekapazität stieg demnach im Jahresvergleich um 21,4 % auf 1.142,4 GWh.</p>
+
+
+
+<p><strong>Chinesische Anbieter legen zu, koreanische verlieren</strong></p>
+
+
+
+<p>Laut SNE Research verbaute CATL 438,7 GWh, ein Plus von 23,3 %, und kam auf einen Marktanteil von 38,4 %. Es folgte BYD mit 178,2 GWh und 15,6 %, wobei das Wachstum vor allem aus Märkten außerhalb Chinas kam. LG Energy Solution belegte mit 89,1 GWh Platz drei. Das Volumen blieb nahezu unverändert, der Anteil sank jedoch von 9,4 % auf 7,8 %. Gotion, CALB und EVE Energy folgten auf den Plätzen vier bis sechs.</p>
+
+
+
+<p>Die sieben chinesischen Unternehmen in den Top Ten erreichten zusammen 73,6 %. Der Anteil der drei koreanischen Anbieter LG Energy Solution, SK On und Samsung SDI fiel auf 12,0 %. SK On verzeichnete als einziges Top-Ten-Unternehmen ein Minus von 16,9 %, Samsung SDI rutschte auf Platz 13 ab. Die Zahlen umfassen Batterie-Elektroautos, Plug-in-Hybride und Hybride, stationäre Energiespeicher sind nicht enthalten.</p>
+
+
+
+<p><strong>Koreanische Hersteller setzen auf Speicher</strong></p>
+
+
+
+<p>Koreanische Hersteller verlagern zunehmend Kapazitäten in Richtung Energiespeicher. SK On stellt nach eigenen Angaben 3 GWh seines 7-GWh-Werks in Seosan auf LFP-Zellen für Speicher um. LG Energy Solution führte sein Umsatzwachstum im dritten Quartal auf höhere Speicherlieferungen in Nordamerika zurück.</p>
+
+
+
+<p><em>Quellen:</em><br><em><a href="https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/" target="_blank" rel="noreferrer noopener">https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/</a><br><a href="https://chinaevhome.com/2026/12/02/catl-extends-lead-as-global-ev-battery-usages-rise-21-4-in-first-10-months/" target="_blank" rel="noreferrer noopener">https://chinaevhome.com/2026/12/02/catl-extends-lead-as-global-ev-battery-usages-rise-21-4-in-first-10-months/</a></em><br></p>
+
+
+
+<p></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/03/catl-und-byd-halten-mehr-als-die-haelfte-des-weltweiten-markts-fuer-e-auto-batterien/">CATL und BYD halten mehr als die Hälfte des weltweiten Markts für E-Auto-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Samsung SDI meldet 18-fach längere Lebensdauer für anodenfreie Natrium-Metall-Batterien</title>
+		<link>https://battery-news.de/2026/12/02/samsung-sdi-meldet-18-fach-laengere-lebensdauer-fuer-anodenfreie-natrium-metall-batterien/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieentwicklung]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40482</guid>
+
+					<description><![CDATA[<p>Der südkoreanische Batteriehersteller Samsung SDI hat eine Beschichtungstechnologie vorgestellt, die nach eigenen Angaben die Zyklenlebensdauer anodenfreier Natrium-Metall-Batterien etwa um das 18-Fache verlängert. Laut Unternehmen wurden die Ergebnisse am 26. November [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/02/samsung-sdi-meldet-18-fach-laengere-lebensdauer-fuer-anodenfreie-natrium-metall-batterien/">Samsung SDI meldet 18-fach längere Lebensdauer für anodenfreie Natrium-Metall-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Der südkoreanische Batteriehersteller Samsung SDI hat eine Beschichtungstechnologie vorgestellt, die nach eigenen Angaben die Zyklenlebensdauer anodenfreier Natrium-Metall-Batterien etwa um das 18-Fache verlängert. Laut Unternehmen wurden die Ergebnisse am 26. November in der Fachzeitschrift EES Batteries der britischen Royal Society of Chemistry veröffentlicht.</p>
+
+
+
+<p><strong>H2: Eine einzige Molekülschicht auf dem Stromableiter</strong></p>
+
+
+
+<p>Anodenfreie Zellen enthalten kein Anodenaktivmaterial: Natrium scheidet sich beim Laden direkt auf dem Stromableiter ab. Nach Angaben von Samsung SDI könnten Zellen so kleiner und leichter werden. Ungleichmäßige Natriumabscheidung bildet jedoch Dendriten und verbraucht Elektrolyt. Die ultradünne Beschichtung des Unternehmens, eine selbstorganisierte Monolage auf Basis fluorierter Silane auf Kupfer, soll eine gleichmäßige Abscheidung und eine stabile Grenzschicht fördern.</p>
+
+
+
+<p>Laut der Studie erreichte eine gestapelte 2,3-Ah-Zelle eine anfängliche Coulomb-Effizienz von 93,1 %. Nach 500 Zyklen bei 0,5C behielt sie 95,02 % ihrer Kapazität. Samsung SDI bezeichnet die Arbeit als seine erste Natrium-Studie, die vollständig auf eigener Forschung beruht. Die Ergebnisse stammen aus Laborzellen, einen Zeitplan für die Kommerzialisierung nannte das Unternehmen nicht.</p>
+
+
+
+<p><strong>H2: Natrium auf dem Weg in den Markt</strong></p>
+
+
+
+<p>Samsung SDI verweist auf die geringen Kosten, die breite Verfügbarkeit und die gute Tieftemperaturleistung von Natrium. Als Anwendungen nennt das Unternehmen Energiespeicher sowie unterbrechungsfreie Stromversorgungen.</p>
+
+
+
+<p>Herkömmliche Natrium-Ionen-Zellen ziehen bereits in Fahrzeuge ein. Im Februar 2026 stellten CATL und Changan das nach eigenen Angaben erste Serien-Pkw-Modell mit Natrium-Ionen-Batterien vor. Es ist mit CATLs Naxtra-Zellen mit 175 Wh/kg ausgestattet.</p>
+
+
+
+<p><em>Quellen:<br><a href="https://www.samsungsdi.com/sdi-now/sdi-news/5142.html" target="_blank" rel="noreferrer noopener">https://www.samsungsdi.com/sdi-now/sdi-news/5142.html</a><br><a href="https://www.koreaherald.com/article/10955247" target="_blank" rel="noreferrer noopener">https://www.koreaherald.com/article/10955247</a><br><a href="https://www.indexbox.io/blog/samsung-sdi-develops-anode-free-sodium-metal-battery-with-fluorinated-silane-interface/" target="_blank" rel="noreferrer noopener">https://www.indexbox.io/blog/samsung-sdi-develops-anode-free-sodium-metal-battery-with-fluorinated-silane-interface/</a></em></p>
+
+
+
+<p></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/02/samsung-sdi-meldet-18-fach-laengere-lebensdauer-fuer-anodenfreie-natrium-metall-batterien/">Samsung SDI meldet 18-fach längere Lebensdauer für anodenfreie Natrium-Metall-Batterien</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Addtech übernimmt deutschen Batterietestsystem-Hersteller BaSyTec</title>
+		<link>https://battery-news.de/2026/12/01/addtech-uebernimmt-deutschen-batterietestsystem-hersteller-basytec/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieproduktion]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40477</guid>
+
+					<description><![CDATA[<p>Der schwedische Technikkonzern Addtech hat sämtliche Anteile an der BaSyTec GmbH übernommen, einem Hersteller von Batterietestsystemen mit Sitz im baden-württembergischen Asselfingen. Laut Addtech wurde die Transaktion am 27. November 2026 [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/01/addtech-uebernimmt-deutschen-batterietestsystem-hersteller-basytec/">Addtech übernimmt deutschen Batterietestsystem-Hersteller BaSyTec</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Der schwedische Technikkonzern Addtech hat sämtliche Anteile an der BaSyTec GmbH übernommen, einem Hersteller von Batterietestsystemen mit Sitz im baden-württembergischen Asselfingen. Laut Addtech wurde die Transaktion am 27. November 2026 über den Geschäftsbereich Addtech Electrification unterzeichnet und abgeschlossen.</p>
+
+
+
+<p><strong>H2: Tests von der Zelle bis zum Pack</strong></p>
+
+
+
+<p>Nach Angaben von Addtech entwickelt und fertigt BaSyTec eigene Hard- und Software für das Testen und Validieren von Batteriezellen, -modulen und kompletten Batteriepacks. Die Kunden sind demnach vor allem in der Industrie, der Batterieproduktion sowie in Forschung und Entwicklung tätig. Das Unternehmen beschäftigt laut Addtech 20 Mitarbeitende und erzielt einen Jahresumsatz von rund 4 Mio. Euro. BaSyTec wird Teil der bestehenden Geschäftseinheit Battery Systems. Ein Kaufpreis wurde nicht genannt, und Addtech erwartet im laufenden Geschäftsjahr nur einen geringfügig positiven Effekt auf den Gewinn je Aktie.</p>
+
+
+
+<p>Laut Produktunterlagen von BaSyTec prüft das rückspeisefähige MRS-System Zellen mit bis zu 900 A, im Parallelbetrieb mit bis zu 2.500 A. Module testet es bis 70 V und 14 kW.</p>
+
+
+
+<p><strong>H2: Addtechs Ausbau im Bereich Elektrifizierung</strong></p>
+
+
+
+<p>Addtech ist an der Nasdaq Stockholm notiert und zählt nach eigenen Angaben rund 5.000 Beschäftigte in mehr als 150 Tochtergesellschaften, die unter eigenen Marken auftreten.</p>
+
+
+
+<p>Im Februar 2026 hatte Addtech Electrification die Übernahme des deutschen Elektromotorenherstellers RAMME Electric Machines vereinbart. Konzernchef Niklas Stenberg erklärte damals, der Schritt stärke die Position des Konzerns bei Elektrifizierung und elektrischen Antriebssträngen.</p>
+
+
+
+<p><em>Quellen:<br><a href="https://news.cision.com/addtech/r/addtech-acquires-basytec-gmbh,c4430276" target="_blank" rel="noreferrer noopener">https://news.cision.com/addtech/r/addtech-acquires-basytec-gmbh,c4430276</a><br><a href="https://sa.marketscreener.com/news/addtech-acquires-german-motor-manufacturer-ce7e5adbdc8af625" target="_blank" rel="noreferrer noopener">https://sa.marketscreener.com/news/addtech-acquires-german-motor-manufacturer-ce7e5adbdc8af625</a></em></p>
+
+
+
+<p></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/01/addtech-uebernimmt-deutschen-batterietestsystem-hersteller-basytec/">Addtech übernimmt deutschen Batterietestsystem-Hersteller BaSyTec</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</title>
+		<link>https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/</link>
+		
+		<dc:creator><![CDATA[Redaktion]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieproduktion]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40454</guid>
+
+					<description><![CDATA[<p>AMG Lithium hat in Frankfurt das Performance Lab „PerLa“ in Betrieb genommen. Das Labor dient der Entwicklung und Erprobung sulfidischer Festelektrolyte für Festkörperbatterien. Mit mehr als 200 Messplätzen für Standardtests [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/">AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>AMG Lithium hat in Frankfurt das Performance Lab „PerLa“ in Betrieb genommen. Das Labor dient der Entwicklung und Erprobung sulfidischer Festelektrolyte für Festkörperbatterien. Mit mehr als 200 Messplätzen für Standardtests und detaillierte elektrochemische Analysen will das Unternehmen die Zusammenarbeit mit Kunden und Partnern in gemeinsamen Entwicklungsprojekten ausbauen.</p>
+
+
+
+<p>Eine neue Glovebox-Linie deckt den gesamten Herstellungsprozess von Labor-Batteriezellen ab: von der Herstellung der Elektrodenpasten über die Beschichtung und Zellassemblierung bis zur Verpackung in Pouch-Zellen. Sämtliche Schritte erfolgen unter kontrollierter, inerter Atmosphäre. Die Materialien können in praxisnahen Batteriezellen nach standardisierten Protokollen getestet werden. Im Zuge der Erweiterung wurde die Laborfläche um 250 auf insgesamt rund 1.100 Quadratmeter vergrößert.</p>
+
+
+
+<p>Nach Angaben von AMG-Lithium-CEO Stefan Scherer soll das Performance Lab den Markteintritt der Festelektrolyttechnologie unterstützen und die gezielte Zusammenarbeit mit Kunden ermöglichen. AMG Lithium gehört zu AMG Critical Materials und entwickelt neben Lithiumhydroxid in Batteriequalität auch Materialien für Festkörperbatterien.</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/amg-lithium-eroeffnet-testlabor-fuer-festelektrolyte-in-frankfurt-2/">AMG Lithium eröffnet Testlabor für Festelektrolyte in Frankfurt</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PEM-Ausgründung Skellium gewinnt Made in Germany Award für Lithium-Metall-Elektroden</title>
+		<link>https://battery-news.de/2026/11/30/pem-ausgruendung-skellium-gewinnt-made-in-germany-award-fuer-lithium-metall-elektroden/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batteriekomponenten]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40459</guid>
+
+					<description><![CDATA[<p>© i&#038;u Studios, Jonas Peschel</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/pem-ausgruendung-skellium-gewinnt-made-in-germany-award-fuer-lithium-metall-elektroden/">PEM-Ausgründung Skellium gewinnt Made in Germany Award für Lithium-Metall-Elektroden</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Skellium, ein Start-up aus dem Lehrstuhl „Production Engineering of E-Mobility Components“ (PEM) der RWTH Aachen, hat den Made in Germany Award in der Kategorie Energie gewonnen, wie das PEM am 26. November mitteilte. Ausgezeichnet wurde das Gründungsteam laut PEM für sein Verfahren zur Fertigung von Lithium-Metall-Elektroden. Die Verleihung fand am 23. November in Berlin statt.</p>
+
+
+
+<h3 class="wp-block-heading">Flüssiges Lithium für Zellen der nächsten Generation</h3>
+
+
+
+<p>Nach Angaben des PEM verarbeitet Skellium Lithium in flüssiger Form. Dadurch lassen sich auch Lithium-Legierungen für Batterien nutzen, was die Einsatzmöglichkeiten von Lithium-Metall-Elektroden erweitert. Das Start-up strebt eine Energiedichte von 550 Wh/kg auf Zellebene an und hat demnach bereits erste Elektroden an Kunden ausgeliefert. Mitgründer Gerrit Bockey entwickelte das Verfahren und die zugehörige Anlagentechnik im Rahmen seiner Promotion am PEM. Skellium wurde in seiner heutigen Form im Oktober 2025 gegründet und wird über das Programm EXIST-Forschungstransfer gefördert. Die 550 Wh/kg sind ein Zielwert, unabhängige Leistungsdaten liegen bislang nicht vor.</p>
+
+
+
+<h3 class="wp-block-heading">Öffentliche Abstimmung entscheidet</h3>
+
+
+
+<p>Eine Expertenjury der SPRIND wählte die Finalisten aus, über den Sieger entschied eine öffentliche Abstimmung. Im Finale der Kategorie Energie setzte sich Skellium gegen zwei Finalisten aus dem Bereich synthetischer Kraftstoffe durch. PEM-Leitungsmitglied Heiner Heimes sieht für Lithium-Metall zudem eine wichtige Rolle in der Trockenbeschichtung.</p>
+
+
+
+<p>Laut SPRIND richtet sich der Preis an Projekte, die das Laborstadium bereits verlassen haben, und wird gemeinsam mit dem Bundesministerium für Forschung, Technologie und Raumfahrt ausgerichtet.</p>
+
+
+
+<p><em>Quellen:<br><a href="https://www.pem.rwth-aachen.de/" target="_blank" rel="noreferrer noopener">https://www.pem.rwth-aachen.de/</a><br><a href="https://sprind.org/en/words/magazine/made-in-germany-awards" target="_blank" rel="noreferrer noopener">https://sprind.org/en/words/magazine/made-in-germany-awards</a></em></p>
+
+
+
+<p>Bildquelle: </p>
+
+
+
+<p>© i&amp;u Studios, Jonas Peschel</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/30/pem-ausgruendung-skellium-gewinnt-made-in-germany-award-fuer-lithium-metall-elektroden/">PEM-Ausgründung Skellium gewinnt Made in Germany Award für Lithium-Metall-Elektroden</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Karte: Hersteller passiver Batteriesystemkomponenten in Europa</title>
+		<link>https://battery-news.de/2026/11/29/karte-hersteller-passiver-batteriesystemkomponenten-in-europa/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 15:42:17 +0000</pubDate>
+				<category><![CDATA[Top Story]]></category>
+		<category><![CDATA[Top-Story]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40466</guid>
+
+					<description><![CDATA[<p>In Kooperation mit dem Lehrstuhl „Production Engineering of E-Mobility Components“ (PEM) der RWTH Aachen präsentiert Battery-News eine Karte der Hersteller passiver Batteriesystemkomponenten in Europa (Stand: Februar 2026). Erstellt wurde die [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/29/karte-hersteller-passiver-batteriesystemkomponenten-in-europa/">Karte: Hersteller passiver Batteriesystemkomponenten in Europa</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>In Kooperation mit dem Lehrstuhl „Production Engineering of E-Mobility Components“ (PEM) der RWTH Aachen präsentiert Battery-News eine Karte der Hersteller passiver Batteriesystemkomponenten in Europa (Stand: Februar 2026). Erstellt wurde die Übersicht von Maximilian Graaf und Professor Heiner Heimes (PEM, RWTH Aachen).</p>
+
+
+
+<p>Die Karte ordnet Zulieferer in 27 europäischen Ländern vier Komponentengruppen zu: Gehäusekomponenten, Niedervolt-Komponenten, Hochvolt-Komponenten und Thermosysteme. Deutschland stellt mit Abstand die meisten Einträge, gefolgt von größeren Clustern in Frankreich, Großbritannien, Italien und Polen. Zulieferer wie Magna, LEM, Valeo, Freudenberg und Marelli sind in zahlreichen Ländern vertreten. Zu den passiven Batteriesystemkomponenten zählen alle Bauteile eines Batteriesystems außerhalb der Zellen – von Gehäusen und Kühlsystemen bis zu Sensorik, Steckverbindern und Elektronik auf Nieder- und Hochvoltebene.</p>
+
+
+
+<p>Die Zuordnung spiegelt den jeweiligen Schwerpunkt der Unternehmen wider, Mehrfachnennungen sind möglich. Die Karte steht in hoher Auflösung zum <a href="https://battery-news.de/downloads/" target="_blank" rel="noreferrer noopener">kostenlosen Download</a> bereit. Die Übersicht erhebt keinen Anspruch auf Vollständigkeit – die Redaktion freut sich über Korrekturen und Ergänzungen über das Kontaktformular.</p>
+
+
+
+<p></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/29/karte-hersteller-passiver-batteriesystemkomponenten-in-europa/">Karte: Hersteller passiver Batteriesystemkomponenten in Europa</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Fortum stellt erste batterietaugliche Recyclingmuster aus Nickel, Kobalt und Lithium her</title>
+		<link>https://battery-news.de/2026/11/27/fortum-stellt-erste-batterietaugliche-recyclingmuster-aus-nickel-kobalt-und-lithium-her/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterierecycling]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40441</guid>
+
+					<description><![CDATA[<p>Der finnische Energiekonzern Fortum hat erste Kundenmuster von batterietauglichem Nickelsulfat, Kobaltsulfat und Lithiumhydroxid aus recycelten Batterien hergestellt, wie das Unternehmen mitteilte. Laut Fortum stammen die Materialien aus einer Pilotkampagne seines [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/27/fortum-stellt-erste-batterietaugliche-recyclingmuster-aus-nickel-kobalt-und-lithium-her/">Fortum stellt erste batterietaugliche Recyclingmuster aus Nickel, Kobalt und Lithium her</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Der finnische Energiekonzern Fortum hat erste Kundenmuster von batterietauglichem Nickelsulfat, Kobaltsulfat und Lithiumhydroxid aus recycelten Batterien hergestellt, wie das Unternehmen mitteilte. Laut Fortum stammen die Materialien aus einer Pilotkampagne seines Recyclingverfahrens der nächsten Generation am Standort Harjavalta in Finnland.</p>
+
+
+
+<h3 class="wp-block-heading">Reagenzien im Kreislauf</h3>
+
+
+
+<p>Nach Angaben von Fortum liegt der Kern des Verfahrens in der internen Kreislaufführung wichtiger Reagenzien, was Chemikalienverbrauch, Abfall und CO₂-Emissionen senkt. Statt externer Chemikalien nutzt der Prozess demnach sauberen Strom. Anssi Airas, Leiter von Fortum Battery Recycling, bezeichnete die Fähigkeit, diese Materialien an Kunden zu liefern, als wichtigen Schritt hin zu einer stärkeren regionalen Batterieversorgung in Europa. Anlagenkapazität, Produktionsmengen, Rückgewinnungsquoten und Kunden wurden nicht genannt, die bisherigen Ergebnisse stammen aus einer Pilotkampagne.</p>
+
+
+
+<h3 class="wp-block-heading">Gefördert von EU und Finnland</h3>
+
+
+
+<p>Der geplante Ausbau in Harjavalta wurde 2025 als strategisches Projekt im Rahmen des EU-Gesetzes über kritische Rohstoffe eingestuft. Zudem erhielt Fortum eine Förderzusage von Business Finland über 84,6 Millionen Euro (etwa 98 Millionen USD) und unterzeichnete eine Fördervereinbarung über bis zu 40 Millionen Euro (etwa 46 Millionen USD) aus dem EU-Innovationsfonds.</p>
+
+
+
+<p>Laut Fortum soll die geplante Anlage NEXT HYDROMET jährlich 3.000 Tonnen Schwarzmasse verarbeiten und dabei chromatografische Trennung sowie die elektrochemische Herstellung wichtiger Prozesschemikalien vor Ort nutzen.</p>
+
+
+
+<p><em>Quellen:<br><a href="https://batteriesnews.com/fortum-oyj-battery-recycling-reaches-key-milestone-with-battery-grade-recycled-nickel-cobalt-and-lithium-materials-produced-in-harjavalta/" target="_blank" rel="noreferrer noopener">https://batteriesnews.com/fortum-oyj-battery-recycling-reaches-key-milestone-with-battery-grade-recycled-nickel-cobalt-and-lithium-materials-produced-in-harjavalta/</a><br><a href="https://www.fortum.com/services/battery-recycling/next-hydromet" target="_blank" rel="noreferrer noopener">https://www.fortum.com/services/battery-recycling/next-hydromet</a><br><a href="https://www.fortum.com/services/battery-recycling/news-and-releases/fortum-battery-recycling-receive-grant-business-finland" target="_blank" rel="noreferrer noopener">https://www.fortum.com/services/battery-recycling/news-and-releases/fortum-battery-recycling-receive-grant-business-finland</a></em></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/27/fortum-stellt-erste-batterietaugliche-recyclingmuster-aus-nickel-kobalt-und-lithium-her/">Fortum stellt erste batterietaugliche Recyclingmuster aus Nickel, Kobalt und Lithium her</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>BASF startet Lieferung von Kathodenmaterial an CATL aus Schwarzheide</title>
+		<link>https://battery-news.de/2026/11/26/basf-startet-lieferung-von-kathodenmaterial-an-catl-aus-schwarzheide/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batteriekomponenten]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40399</guid>
+
+					<description><![CDATA[<p>BASF hat mit der Lieferung hochleistungsfähiger Kathodenmaterialien (CAM) aus seinem Produktionsstandort in Schwarzheide an CATL begonnen, wie der Chemiekonzern am 23. November mitteilte. Laut BASF beliefert das Unternehmen CATL parallel [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/26/basf-startet-lieferung-von-kathodenmaterial-an-catl-aus-schwarzheide/">BASF startet Lieferung von Kathodenmaterial an CATL aus Schwarzheide</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>BASF hat mit der Lieferung hochleistungsfähiger Kathodenmaterialien (CAM) aus seinem Produktionsstandort in Schwarzheide an CATL begonnen, wie der Chemiekonzern am 23. November mitteilte. Laut BASF beliefert das Unternehmen CATL parallel auch in China aus seinem Batteriematerialien-Standort in Changsha.</p>
+
+
+
+<p><strong>Auf CATL zugeschnittenes Produkt</strong></p>
+
+
+
+<p>Nach Angaben von BASF haben die Teams beider Unternehmen gemeinsam ein auf die Anforderungen von CATL zugeschnittenes CAM-Produkt entwickelt und in Deutschland in die Produktion überführt. Die Lieferungen basieren demnach auf einer globalen Rahmenvereinbarung für Kathodenmaterialien, die BASF und CATL im Juli 2025 unterzeichnet hatten. Daniel Schönfelder, Leiter des Batteriematerialien-Geschäfts von BASF, bezeichnete die ersten Lieferungen als Ergebnis enger Zusammenarbeit in Entwicklung, Qualifizierung, Produktion und Lieferkette sowie als Basis für die künftige Kooperation. BASF zufolge ist Schwarzheide das einzige Werk für hochleistungsfähige Kathodenmaterialien in Deutschland. Weder die Kathodenchemie noch Mengen, Laufzeit oder die belieferten CATL-Werke in Europa wurden genannt.</p>
+
+
+
+<p><strong>Fokus auf Kathodenmaterialien</strong></p>
+
+
+
+<p>Die Lieferungen fallen in eine Phase, in der BASF sein Batteriegeschäft auf Kathodenmaterialien konzentriert, die nach Unternehmensangaben das größte Wertschöpfungspotenzial bieten.</p>
+
+
+
+<p>In einer separaten Mitteilung gab BASF bekannt, dass der Recycler cylib sein Batterierecycling-Geschäft einschließlich der Schwarzmasseanlage in Schwarzheide übernimmt.</p>
+
+
+
+<p><em>Quellen:</em><br><a href="https://www.basf.com/global/de/media/news-releases/2026/11/p-26-191">https://www.basf.com/global/de/media/news-releases/2026/11/p-26-191</a><br><a href="https://www.basf.com/global/en/media/news-releases/2026/11/p-26-192" target="_blank" rel="noreferrer noopener">https://www.basf.com/global/en/media/news-releases/2026/11/p-26-192</a></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/11/26/basf-startet-lieferung-von-kathodenmaterial-an-catl-aus-schwarzheide/">BASF startet Lieferung von Kathodenmaterial an CATL aus Schwarzheide</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>
