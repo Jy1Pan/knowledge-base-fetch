@@ -1,0 +1,820 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>pv magazine Australia</title>
+	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.pv-magazine-australia.com/</link>
+	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
+	<lastBuildDate>Wed, 09 Dec 2026 01:35:11 +0000</lastBuildDate>
+	<language>en-AU</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.8.13</generator>
+
+<image>
+	<url>https://www.pv-magazine-australia.com/wp-content/uploads/2024/12/cropped-fav-australia-32x32.png</url>
+	<title>pv magazine Australia</title>
+	<link>https://www.pv-magazine-australia.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>AEMO explores demand-side opportunities for energy planning</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/09/aemo-explores-demand-side-opportunities-for-energy-planning/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/09/aemo-explores-demand-side-opportunities-for-energy-planning/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 04:25:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[electric vehicles]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19061</guid>
+
+					<description><![CDATA[The Australian Energy Market Operator is seeking input on its inaugural assessment of how energy demand is evolving as households, businesses and industry continue to change the way they generate, store and use electricity.]]></description>
+										<content:encoded><![CDATA[
+<p>The Australian Energy Market Operator (AEMO) has released its first draft <a href="https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/demand-side-statement-of-opportunities">demand-side statement of opportunities</a> (DSOO), seeking feedback on opportunities to deliver more efficient energy use as consumers invest in solar and batteries, electrify, and change when and how they use electricity.</p>
+
+
+
+<p>The report highlights the way Australian households, businesses and industry use, generate and store energy is changing. On the supply side, coal-fired generation is being replaced by renewable generation, supported by storage, and new transmission.</p>
+
+
+
+<p>On the demand side, consumers are increasingly switching from fossil fuels to electricity, while the growing uptake of rooftop solar, batteries and electric vehicles (EVs) is changing both the amount and timing of electricity supplied through the grid. At the same time, new sources of demand, including data centres and electric vehicles (EVs), are increasing electricity consumption.</p>
+
+
+
+<p>AEMO said these changes mean that how much electricity consumers use, and when they use it, is becoming increasingly important to how the power system is planned and operated, including the generation, storage and network infrastructure required.</p>
+
+
+
+<p>“Improving efficiency can reduce the amount of electricity that needs to be supplied, while greater flexibility can improve when electricity is consumed or supplied,” it says in the report.</p>
+
+
+
+<p>“Together, these actions can reduce pressure on generation, storage and network infrastructure and lower the level of future electricity system investment required to meet consumers&#8217; needs.”</p>
+
+
+
+<p>The DSOO examines nine demand-side opportunities across rooftop solar, batteries, EVs, energy efficiency upgrades, and industrial demand response, and estimates their potential scale and explores what they could mean for the wider energy system.</p>
+
+
+
+<p>“The scenarios allow us to test different plausible futures and understand the risks, opportunities and planning needs that could emerge under different conditions,” AEMO’s executive general manager of system design, Nicola Falcon, said.</p>
+
+
+
+<p>“We’re seeking feedback to test and refine the scenarios, inputs and assumptions and ensure they capture the risks as well as opportunities ahead.”</p>
+
+
+
+<p>The scale of the opportunity is striking. Data shows about 3.2 million Australian homes, or 38% of suitable dwellings, already have rooftop solar, growing by about 200,000 systems a year.</p>
+
+
+
+<p>Residential and small commercial PV met 28 TWh of underlying electricity consumption in 2025-26, 14% of the National Electricity Market (NEM total), and is projected to increase to double the electricity supplied by 2035 (19% of total share) and more than triple by 2050 (24% of total share).</p>
+
+
+
+<p>Residential solar is forecast to reach 6.7 million systems by 2050, equivalent to 59% of houses and semi-detached dwellings, towards an assumed market penetration of 65%. For small-scale commercial PV, installations are forecast to increase from about 190,000 currently to 577,000 by 2050.</p>
+
+
+
+<p>Consumer battery capacity installed by households and businesses is also on the rise, projected to reach 19 GW / 53 GWh by 2035 and 33 GW / 95 GWh by 2050. Analysis shows households with solar plus a battery imported about 74% less electricity from the grid during the evening peak than solar-only homes.</p>
+
+
+
+<p>The rollout of passenger EVs is also accelerating with the vehicles now accounting for 26% of new sales. EVs are forecast to account for approximately 25% of the passenger fleet by 2035 and about 52% of the fleet by 2050.</p>
+
+
+
+<p>While the increase in EVs will increase overall electricity consumption, the emergence of vehicle-to-everything technology could provide significant grid flexibility.</p>
+
+
+
+<p>“Vehicles that can discharge their stored energy to support their household’s energy service demand, or to export to the broader power system, can convert a transportation asset into one that has much greater benefits to grid flexibility,” AEMO said.</p>
+
+
+
+<p>Data centres could also become an increasingly significant source of flexibility as their electricity consumption grows, although AEMO cautioned that extent of flexibility realised will depend on its commercial viability and compatibility with industrial operating requirements.</p>
+
+
+
+<p>Falcon said the energy transition is creating opportunities to improve demand-side outcomes, but how much of this potential is realised will depend on how the transition unfolds.</p>
+
+
+
+<p>“The scale and value of the opportunities will depend on factors including costs and benefits, consumer choices, available technologies and policy and market settings,” she said, adding that stakeholder feedback will be important to refining the draft DSOO, helping AEMO to test the analysis, identify barriers and build the evidence base for demand-side opportunities.</p>
+
+
+
+<p>Stakeholders can provide feedback on the draft report at <a href="mailto:forecasting.planning@aemo.com.au">forecasting.planning@aemo.com.au</a> before 6pm (AEDT) on 4 February 2027.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/09/aemo-explores-demand-side-opportunities-for-energy-planning/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Ampyr reaches energisation milestone with landmark Australian battery project</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/09/ampyr-reaches-energisation-milestone-with-landmark-australian-battery-project/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/09/ampyr-reaches-energisation-milestone-with-landmark-australian-battery-project/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 02:58:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19054</guid>
+
+					<description><![CDATA[Ampyr Australia, the local arm of Singapore-based investor and asset manager AGP, has successfully energised its 300 MW / 600 MWh stage one Bulabul battery project in central west New South Wales.]]></description>
+										<content:encoded><![CDATA[
+<p>Ampyr Australia announced that the first stage of its $340 million (USD 223.5 million)&nbsp;<a href="https://www.pv-magazine-australia.com/2025/07/08/ampyr-hits-financial-close-on-600-mwh-wellington-battery-first-stage/">Bulabul battery</a> energy storage project has been energised on Australia’s main grid, meaning it can now start preparations for the commissioning process and the journey to full output.</p>
+
+
+
+<p>“We&#8217;re pleased to announce that Bulabul 1 in Wellington has been successfully energised and connected to Transgrid&#8217;s network,” the developer said. “We look forward to progressing through the next stages of commissioning, with commercial operations targeted for Q2 2027.”</p>
+
+
+
+<p>The Bulabul Stage 1 battery energy storage system (BESS), built near the town of Wellington in central west New South Wales (NSW), features United States-based Fluence Energy’s Gridstack energy storage product totalling 300 MW and 600 MWh. &nbsp;</p>
+
+
+
+<p>The BESS, formerly known as the <a href="https://www.pv-magazine-australia.com/2025/08/07/first-nations-corporation-secures-5-equity-stake-in-340-million-big-battery/">Wellington battery</a> and located next to BJEI Australia’s existing Wellington and Wellington North solar farms,&nbsp;is the first stage of a multi-phase project. It is expected to be followed by a 100 MW / 400 MWh second stage.</p>
+
+
+
+<p>Ampyr said once operational, the battery, which is backed by 15-year storage <a href="https://www.pv-magazine-australia.com/2025/11/27/ampyr-inks-300-million-long-term-agreement-for-bulabul-bess/">capacity swap agreement</a> of up to 120 MW with Denmark-headquartered global energy trading company InCommodoties, will play “an important role in strengthening the reliability of NSW&#8217;s electricity system and supporting the greater integration of renewable energy into the grid.”</p>
+
+
+
+<p>The developer said the energisation of the system is a significant achievement, with Bulabul 1 being the company’s first utility-scale battery project to reach this stage of delivery.</p>
+
+
+
+<p>“Reaching this milestone is the culmination of extensive planning, technical expertise, hard work and collaboration,” Ampyr said, adding that since commencing construction in August 2025, the project has continued to progress “on time and on budget.”</p>
+
+
+
+<p>Ampyr is aiming to deliver 6 GWh of operational battery energy storage to the Australian grid by 2030. Its projects include the 270 MW / 2,160 MWh Northern Battery in South Australia, the 350 MW / 1,428 MWh <a href="https://www.pv-magazine-australia.com/2026/06/24/fifteen-big-batteries-secure-cis-contracts-in-latest-tender-round/">Grahams battery</a> project being developed in Queensland, and the 375 MW / 1,522 MWh Wimpole project planned for Victoria. The company is also rolling a series of sub 5 MW batteries across the NSW network.</p>
+
+
+
+<p>The energisation of the Balabul 1 BESS is just one of several major milestones for battery projects in Australia.</p>
+
+
+
+<p>Acen recently announced that its 200 MW / 400 MWh New England battery storage system deployed at the 400 MW New England Solar project is now <a href="https://www.pv-magazine-australia.com/2026/12/04/acens-400-mwh-new-england-rez-battery-enters-full-operation/">operating at full capacity</a> after completing its mandated grid testing.</p>
+
+
+
+<p>The 250 MW / 500 MWh <a href="https://www.pv-magazine-australia.com/2025/03/24/equis-reaches-financial-close-and-starts-build-of-500-mwh-calala-bess/">Calala battery</a>, also being built in the New England region, has entered the National Electricity Market&#8217;s grid management system, meaning the project can now begin testing and move through various “hold points” and gradually ramp up production towards its full capacity.&nbsp;</p>
+
+
+
+<p>The 350 MW / 1,400 MWh <a href="https://www.pv-magazine-australia.com/2025/07/07/banpu-buys-into-energyaustralia-battery-project/">Wooreen BESS</a> in Victoria, the 204 MW / 408 MWh <a href="https://www.pv-magazine-australia.com/2025/12/08/vena-building-new-battery-as-part-of-solar-and-storage-precinct/">Tailem Bend 3 battery</a> in South Australia, and the 100 MW / 400 MWh <a href="https://www.pv-magazine-australia.com/2025/06/17/atmos-names-genus-to-lead-merredin-battery-build/">Merredin BESS</a> in Western Australia are also in early testing.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/09/ampyr-reaches-energisation-milestone-with-landmark-australian-battery-project/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Steel manufacturer unveils plans for 500 MW green hydrogen system in NSW</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/09/steel-manufacturer-unveils-plans-for-500-mw-green-hydrogen-system-in-nsw/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/09/steel-manufacturer-unveils-plans-for-500-mw-green-hydrogen-system-in-nsw/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 01:11:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Hydrogen]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19056</guid>
+
+					<description><![CDATA[Greensteel Australia has unveiled plans to develop up to 500 MW green hydrogen production plant to power a new all-electric steel mill to be built in the New South Wales Riverina region.]]></description>
+										<content:encoded><![CDATA[
+<p>Sydney-based Greensteel Australia has announced plans to develop a $3 billion (USD 1.97 billion) green hydrogen-based steelmaking precinct in southwest New South Wales. The project includes the development of a $400 million renewables-powered hydrogen production system with a capacity of up to 500 MW.</p>
+
+
+
+<p>Greensteel Chief Executive Officer Romany Ibrahim said green hydrogen has an important role to play in cutting industrial emissions from iron and steel manufacturing,</p>
+
+
+
+<p>“Most of steel’s emissions come from turning iron ore into iron with coal,” he said. “At Wagga Wagga, hydrogen will do that job instead, and electric furnaces will turn the iron into steel.”</p>
+
+
+
+<p>The Wagga Wagga project is the second stage of Greensteel’s plan to manufacture more of Australia’s steel at home. It follows <a href="https://www.pv-magazine-australia.com/2026/11/25/envision-strikes-renewable-hydrogen-agreement-to-power-green-steel/">Stage 1</a> at Mayfield in the NSW Hunter Valley, where Greensteel is investing $500 million in an all-electric mill to make rebar and wire rod, with production expected to start in early 2028.</p>
+
+
+
+<p>That project, being progressed in collaboration with Chinese renewable energy giant Envision Energy, includes the development of a 400 MW green hydrogen system and integrated renewable energy supply.</p>
+
+
+
+<p>The Wagga Wagga precinct, to be located adjacent to the Main South rail line between Sydney and Melbourne, will turn iron ore into steel using hydrogen and electric furnaces, producing about 650,000 tonnes a year of rail and structural steel. The first steel is targeted for early 2029, subject to approvals.</p>
+
+
+
+<p>Ibrahim said the integrated green steel precinct is about jobs, sovereign capability and the steel Australia needs to build.</p>
+
+
+
+<p>“Australia exports more iron ore than any other country, then buys much of its steel back,” he said. “We’re building the capability to make that steel here, stage by stage.”</p>
+
+
+
+<p>The project is expected to create more than 1,100 construction jobs and up to 900 ongoing jobs in the Riverina,</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/09/steel-manufacturer-unveils-plans-for-500-mw-green-hydrogen-system-in-nsw/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>How Australia could avoid up to $30 billion in new energy infrastructure</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/09/how-australia-could-avoid-up-to-30-billion-in-new-energy-infrastructure/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/09/how-australia-could-avoid-up-to-30-billion-in-new-energy-infrastructure/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:39:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Residential]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19053</guid>
+
+					<description><![CDATA[COP31 didn't deliver a headline climate agreement, but it showed where the world is heading: 90 countries backed a pledge to electrify faster, and lift electricity's share of final energy consumption to 35% by 2035.]]></description>
+										<content:encoded><![CDATA[
+<p>The breadth of support is significant. <a href="https://www.electrifynow.world/">Electrification</a> promises lower energy costs, reduced emissions, and more resilient energy systems that are less susceptible to outside shocks. That’s a rare win for governments, businesses and consumers alike, as they grapple with cost-of-living pressures and geopolitical uncertainty.</p>
+
+
+
+<p>As co-chair of the Sustainable Business COP (SB COP) Working Group on Transitioning Energy, Industry, and Transport, I saw this momentum firsthand: more than 400 electrification case studies were submitted to the <a href="https://atlas.sbcop.com/" target="_blank" rel="noreferrer noopener">SB COP awards</a>. As the entries showed, many businesses are already making significant savings, like IKEA Australia and Janus Electric through fleet electrification. This success is leading to more investment.</p>
+
+
+
+<p>This scale also showed the opportunity for multi-lateral and business-led cooperation on practical solutions, even when broader political consensus fails. I was encouraged by the question I heard most often in Antalya: “what can we do to make this happen?”. My answer: much of the energy technology needed to achieve climate goals already exists.</p>
+
+
+
+<p>Investors are responding. Global <a href="https://assets.bbhub.io/professional/sites/44/NEO_2026_Executive_Summary.pdf" target="_blank" rel="noreferrer noopener">energy transition investment</a> reached US$2.3 trillion last year. And electricity’s share of final energy consumption has already risen from 19% in 2015 to 23% today. But to hit 35% by 2035, it needs to happen four times faster.</p>
+
+
+
+<h3 class="wp-block-heading">The pace of change</h3>
+
+
+
+<p>If we want more countries to accelerate electrification, especially emerging economies facing rising energy demand and limited capital, we need to show that it can strengthen economies while reducing emissions. This year’s geopolitical events have helped make that case, showing how local, electrified networks can lower costs, and increase sovereignty and resilience.</p>
+
+
+
+<p>For Australia, this means showing that a system with high levels of renewable generation can deliver reliable, affordable electricity while supporting industrial growth and rising demand from AI and data centres.&nbsp; Australia’s emerging data centre standards are a positive foundation to build on, including obligations to ‘bring your own power’ and invest in renewables, storage, and transmission infrastructure alongside large loads.</p>
+
+
+
+<p>The prize for getting this right is large. <a href="https://www.sapowernetworks.com.au/data/318266/-energy-masters-project-south-australians-to-benefit-from-smart-and-flexible-homes/" target="_blank" rel="noreferrer noopener">ARENA estimates</a> managing demand flexibly could avoid $20-30 billion of generation and network investment in Australia. Our widespread adoption of rooftop solar and home batteries gives us a head start. By integrating storage,&nbsp;electric vehicles, smart buildings, and industrial facilities into a more flexible system, we can show how these technologies reduce system costs and make better use of existing infrastructure.</p>
+
+
+
+<p>Equally important is how efficiently households and businesses use electricity, which influences how much new infrastructure we need to build. Emerging technology like home energy management systems are giving consumers more tools to control and automate how and when energy is used. <a href="https://www.saenergymasters.com.au/" target="_blank" rel="noreferrer noopener">SA Power Network’s ‘Energy Masters’</a> project is a world-leading example exploring how this can be done at grid level.</p>
+
+
+
+<h3 class="wp-block-heading">Businesses must take greater responsibility for the energy system</h3>
+
+
+
+<p>Right now, the world is struggling to build infrastructure fast enough: the <a href="https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions/executive-summary" target="_blank" rel="noreferrer noopener">IEA</a> estimates 3,000 GW of renewable energy is waiting to connect to grids. But we don’t have to wait for new lines to make progress. AI, software, and smart devices can help existing grids do more today</p>
+
+
+
+<p>As an engineer and business leader, I see enormous potential for large energy users to become part of the solution. New industrial facilities and data centres should be planned alongside the electricity supply and network capacity they require. Major energy users should help shape how infrastructure costs are shared, and explore how on-site or near-site generation, storage, and flexible demand can support the wider system.</p>
+
+
+
+<p>Businesses also need to prioritise energy efficiency. Early in my career, my team and I developed a solution to find energy waste in mining. No one was interested. Today, everyone is. The cheapest unit of energy is the one avoided, and identifying waste and improving operational performance through digital technology and automation reduces the cost of electrifying what remains.</p>
+
+
+
+<p>Policies like this year’s solar rebate for businesses will help Australia show that industrial growth, electrification, and energy efficiency can be pursued together. Next, governments and businesses must sustain cooperation through practical work on infrastructure planning, regulation, and access to finance.</p>
+
+
+
+<p>Governments set the direction, but business delivers. COP31 showed both the business community and the technology are ready to do more.</p>
+
+
+
+<p><em>Author: Colette Munro, Pacific Zone President, <a href="https://www.se.com/au/en/">Schneider Electric</a></em></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/09/how-australia-could-avoid-up-to-30-billion-in-new-energy-infrastructure/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>BIPV façades are being certified fire-safe using tests they were never designed for, IEA-PVPS warns</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/09/bipv-facades-are-being-certified-fire-safe-using-tests-they-were-never-designed-for-iea-pvps-warns/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/09/bipv-facades-are-being-certified-fire-safe-using-tests-they-were-never-designed-for-iea-pvps-warns/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 22:11:37 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19059</guid>
+
+					<description><![CDATA[A new IEA PVPS Task 15 report reveals significant gaps in BIPV façade fire safety regulations, with existing standards failing to address live electrical components, internal ignition sources and cavity fire propagation. The report calls for dedicated BIPV testing protocols and risk-based regulatory frameworks that reflect real-world operating conditions, system-level fire behaviour and firefighter safety.]]></description>
+										<content:encoded><![CDATA[
+<p>Anew IEA PVPS Task 15 report lays out, in no uncertain terms, a regulatory blind spot that has gone largely unaddressed as building-integrated photovoltaic (BIPV) façades move from demonstration projects into mainstream construction: almost nowhere in the world is there a fire-safety test, standard or code provision built specifically for BIPV. Instead, the “<a href="https://iea-pvps.org/key-topics/t15-fire-safety-requirements-cladding-systems/">Critical Review of International Fire Safety Requirements of Building-Integrated Photovoltaic Cladding Systems</a>” finds that regulators in Australia, Austria, Canada, Japan, Norway, Singapore, South Korea, Spain, Switzerland and the United States are, almost without exception, running BIPV through fire-testing frameworks built decades ago for conventional, non-electrified cladding materials and treating the result as sufficient.</p>
+
+
+
+<p>The report, compiled through a structured survey of national experts and a comparative review of codes and test methods, argues that the industry is being evaluated against a checklist that was never built to capture what makes a PV module behave differently from an inert cladding panel in a fire — namely, that it is electrically active, and that it ignites and burns in ways standard tests don’t anticipate.</p>
+
+
+
+<h3 class="wp-block-heading"><a></a><strong>The module itself is the first problem</strong></h3>
+
+
+
+<p>The report starts at the material level. Both of the two dominant module architectures — glass-glass (G/G) and glass-backsheet (G/B) — contain combustible layers. G/G modules use EVA or polyolefin elastomer encapsulant sandwiched between two glass sheets; G/B modules add a polymer backsheet, typically PET-based, that begins melting at 240–260 C and pyrolyses above 350 C. The report notes that once the glass in either configuration cracks or fails under thermal stress — which it can do at 400–550 C — the combustible interlayer is exposed and available to burn, and that flame spread rates of 28–47 mm/s have been measured in ventilated-cavity tests once a module’s glass fails. Toxic smoke is a secondary but real concern: recent small-scale tests on PET-laminated PV detected hydrogen fluoride, hydrogen cyanide and volatile organic compounds.</p>
+
+
+
+<p>None of this is unique to BIPV in principle, since conventional combustible cladding materials carry similar risks. What the report flags as the actual gap is that the standard material tests used to classify these risks (the EN 13501-1 Euroclass system via the Single Burning Item test, cone calorimeter tests, ISO 11925-2 ignitability tests) were sized and designed for flat, inert construction materials. The SBI test’s standard sample size, for instance, is smaller than a typical PV panel, forcing manufacturers to cut down real products to fit and there’s no standard protocol for where to place a module’s junction box or cabling during the test, even though those components are part of what’s actually being installed on a real building.</p>
+
+
+
+<h3 class="wp-block-heading"><a></a><strong>Burning behaviour changes when the module is switched on</strong></h3>
+
+
+
+<p>The report’s single clearest finding is one that applies at every level of the regulatory stack: none of the 10 countries surveyed has a fire test or code provision that evaluates a PV module’s reaction to fire, resistance to fire spread, or responsiveness to firefighting water while the module is electrically active and under normal operating load. Every existing test is conducted on a de-energised sample.</p>
+
+
+
+<p>That matters because BIPV modules in service are heated by solar exposure and carry live DC current, and the report cites evidence that this changes burning behaviour, accelerating ignition and flame spread in ways de-energised testing doesn’t capture. It also creates a firefighting hazard that current codes simply don’t engage with: PV arrays can produce DC voltages of 600–1,500V, and studies cited in the report found that water streams directed at energised modules at 1,000V can still produce unsafe current at a distance of six metres. Rapid-shutdown systems — which cut DC output during an emergency — are mandatory in some countries and are described as reducing this risk, but the report notes they also introduce new failure points of their own, and no country has yet built water-responsiveness testing for live modules into its compliance framework.</p>
+
+
+
+<h3 class="wp-block-heading"><a></a><strong>The cavity is the scenario everyone is missing</strong></h3>
+
+
+
+<p>If there’s one fire scenario the report treats as the system’s most consequential blind spot, it’s fire spreading through the ventilated air cavity that sits behind nearly all BIPV rainscreen façades — the same cavity that, by design, provides the airflow needed to cool modules and manage moisture. The report is explicit that no country currently has regulations addressing fire propagation through this cavity specifically in the context of BIPV, despite the “chimney effect” being a well-understood accelerant for vertical fire spread in combustible façades generally. Real-world fire data cited in the report puts this in perspective: roof-mounted PV systems have been involved in fires that spread across areas as large as 183,000 square feet — orders of magnitude beyond what standard small-scale material tests are designed to represent, and in the worst documented case, fire penetrated the roof structure entirely and destroyed the building.</p>
+
+
+
+<p>The report also highlights a specific, almost paradoxical compliance gap here: internal fire scenarios — where the PV module itself is the ignition source, through a hotspot, arc fault, bypass diode failure or ground fault — are not addressed by any current building-level fire provision anywhere in the ten countries surveyed. Electrical safety standards like IEC 61730-2 do test for these faults at the component level, but nothing connects that electrical testing to a building-code requirement about what happens if that fault starts a fire inside the cavity. The report singles this out, alongside cavity fire spread, as one of the two most significant gaps in the entire regulatory landscape.</p>
+
+
+
+<h3 class="wp-block-heading"><a></a><strong>Some jurisdictions are already reacting, but in sharply different ways</strong></h3>
+
+
+
+<p>A handful of countries are not waiting for international harmonisation. Singapore has taken the most aggressive unilateral step: it requires BIPV materials to meet a Fire Growth Rate Index (FIGRA) of 70 W/s or lower, a threshold strict enough that it disqualifies glass-backsheet modules outright and allows for only glass-glass construction. Japan and Singapore both restrict the use of combustible cladding near window openings specifically, recognising the “window flame” scenario — fire breaking out of a room and igniting the façade above — as the most dangerous external ignition pathway for any combustible cladding system, BIPV included.</p>
+
+
+
+<p>Switzerland has arguably gone furthest toward an actual BIPV-specific regulatory logic, albeit through an interim industry guidance document rather than binding code: the Swissolar/SwissEnergy framework layers system-level considerations — façade configuration, building height, constructional fire-protection measures — on top of material classification, explicitly acknowledging that material class alone cannot determine whether a BIPV façade is acceptable, particularly on medium- and high-rise buildings. The report frames this as a notable shift from prescriptive, material-based compliance toward a performance- and risk-based model, and suggests it as a template other jurisdictions could adapt while dedicated BIPV test methods are developed.</p>
+
+
+
+<h3 class="wp-block-heading"><a></a><strong>What the report is actually asking for</strong></h3>
+
+
+
+<p>The authors stop short of proposing specific new test protocols, but they’re specific about where effort should go: test methods and pass/fail criteria that account for modules in an energised, heated state; protocols that specify junction box and cable placement within material-level samples; system-level fire-propagation tests that represent actual BIPV cavity geometries rather than generic wall assemblies; and regulatory engagement with fire suppression and firefighter safety around live electrical components — an area the report says has essentially no provisions anywhere surveyed.</p>
+
+
+
+<p>The report frames this less as an emergency and more as an overdue maturation. Existing façade fire codes, it argues, provide “a robust foundation upon which targeted improvements can be built” — but the longer BIPV-specific testing lags behind deployment, the more projects are being certified safe using evidence that doesn’t actually speak to the failure modes that make BIPV different from the cladding materials the rules were written for.</p>
+
+
+
+<p><em>Author: Ignacio Landivar</em></p>
+
+
+
+<p><em>This article is part of a monthly column by the IEA PVPS program. It was contributed by IEA PVPS Task 15 – Enabling Framework for the Development of BIPV.</em></p>
+
+
+
+<p><em>The third phase of Task 15, to extend the activities for four years, started in 2024. Participating in Task 15 can be one way of influencing BIPV standardisation without the formal membership of a standardisation committee. In case you are a potential participant of Phase 3 of Task 15, please contact the Phase 2 Task Co-Managers Francesco Frontini (for contributions relating to the topics of “Challenges and opportunities of BIPV in a de-carbonized and circular economy”, “BIPV in the digital environment”, “BIPV products, projects and demos: innovation and long-term behavior” and “BIPV training, dissemination and stakeholders’ collaboration”; and Helen Rose Wilson (for contributions relating to the topic of “BIPV characterisation &amp; performance: pre-normative international research”</em>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/09/bipv-facades-are-being-certified-fire-safe-using-tests-they-were-never-designed-for-iea-pvps-warns/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Xpansiv completes acquisition of Formbay</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/08/xpansiv-completes-acquisition-of-formbay/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/08/xpansiv-completes-acquisition-of-formbay/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 04:13:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19043</guid>
+
+					<description><![CDATA[Australian AI-enabled renewable energy certificate and compliance technology platform Formbay has been formally acquired by United States-based energy trading firm Xpansiv.]]></description>
+										<content:encoded><![CDATA[
+<p>Xpansiv announced it has completed its acquisition of Formbay, which operates one of Australia’s largest asset-verification and compliance platforms for renewable energy certificates that are central to the rollout of rooftop solar, batteries and energy efficiency programs.</p>
+
+
+
+<p>Sydney-headquartered Formbay said its AI-enabled systems support approximately 25% of Australia’s Small-scale Technology Certificates (STCs), creating about 100,000 certificates a day, and managing about $1 billion (USD 660 million) of certificate transactions last year. The company said it works with nearly 30,000 registered solar retailers and installers, handling about 33% of residential solar installations nationally.</p>
+
+
+
+<p>Xpansiv, which operates a network of registries spanning 60 countries and representing about 4% of total global electricity generation and 7% of renewable energy, said its acquisition of Formbay would serve as a platform for further expansion in Australia.</p>
+
+
+
+<p>“Formbay brings proven AI capabilities and deep experience in Australia’s distributed energy market to Xpansiv’s global platform,” Xpansiv Chief Executive Officer (CEO) John Melby said.</p>
+
+
+
+<p>“Together, we will apply advanced automation to strengthen renewable energy certificate creation, asset verification, and compliance, while continuing to invest in the services Formbay provides to its Australian customers.”</p>
+
+
+
+<p>Formbay founder and CEO Dan Sullivan said Xpansiv’s arrival will create opportunities to streamline workflows, strengthen technology, and expand product and service offerings.</p>
+
+
+
+<p>“It was important to find a partner who understood the business we had built, the industry we operate in, and the responsibility we have to our customers. We found that partner in Xpansiv,&#8221; he said.</p>
+
+
+
+<p>“Now we can start building the next chapter of Formbay, continuing to invest in our technology, supporting our Australian clients, installers and industry partners, and finding ways to make these markets work better for everyone involved.”</p>
+
+
+
+<p>Sullivan said Formbay customers and partners will&nbsp;benefit from Xpansiv’s comprehensive platform, which includes registries for renewable energy certificates, online marketplaces, market execution services, wholesale power solutions, and market data for energy and environmental commodity markets.</p>
+
+
+
+<p>“What excites me most is we can expand into new markets while continuing to grow alongside the industry and customers who have been part of our journey for more than a decade,” he said.</p>
+
+
+
+<p>The transaction is Xpansiv’s thirteenth acquisition since 2017 and extends the company’s capabilities across renewable energy certificate creation, asset verification, compliance and multi-party workflows.</p>
+
+
+
+<p>“This acquisition is an important step in our strategy of uniting key energy and environmental market infrastructure in a single global platform,” Melby said.</p>
+
+
+
+<p>Xpansiv’s proprietary registries support more than 300 GW of renewable capacity globally. Approximately 28% of global renewable energy certificates are managed on the company’s proprietary and sponsored registry network.&nbsp;</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/xpansiv-completes-acquisition-of-formbay/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Canadian Solar unveils rooftop module series with 24.5% efficiency</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 03:02:00 +0000</pubDate>
+				<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Modules]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19044</guid>
+
+					<description><![CDATA[Canadian Solar has unveiled a new TOPCon solar modules series designed for rooftop applications across Australia. They feature up to 490 W output and 24.5% module efficiency.]]></description>
+										<content:encoded><![CDATA[
+<p>Chinese-Canadian PV manufacturer Canadian Solar has announced a next-generation&nbsp;TOPCon&nbsp;module range that targets Australia’s residential and commercial and industrial (C&amp;I) rooftop applications, with a focus on power density.</p>
+
+
+
+<p>The CS6.3-48TD series comprises five versions with power outputs ranging from 470 W to 490 W and power conversion efficiencies ranging from 23.5% to 24.5%.</p>
+
+
+
+<p>The dual-glass modules comprise 192 multi-cut cells arranged in a 6 x 16 configuration, a design that Canadian Solar said help delivers more power per square metre.</p>
+
+
+
+<p>All versions of the panel measure 1,762 mm x 1,134 mm x 30 mm and weigh 21.6 kg. They feature two layers of 1.6 mm heat-strengthened glass, an anodised aluminium frame, and an IP68-rated junction box.</p>
+
+
+
+<p>The open-circuit voltage ranges from 36.1 V to 36.9 V and the short-circuit current is between 16.13 A and 16.36 A.</p>
+
+
+
+<p>The panels have a maximum system voltage of 1,500 V and a temperature coefficient of -0.26% per C, a feature Canadian Solar said allows for increased energy yield in hot climates. The temperature coefficients for the open-circuit voltage and short-circuit current are -0.22% per C and 0.045% per C, respectively.</p>
+
+
+
+<p>The new modules come with a 25-year product warranty and a 30-year linear power output guarantee. The modules are guaranteed to retain 99% of their nominal power output after the first year and 88.85% after 30 years, corresponding to an annual degradation rate of 0.35% after the first year.</p>
+
+
+
+<p>Canadian Solar said the new modules are expected to be available in Australia in Q1 2027, subject to Clean Energy Council (CEC) approval and confirmed shipment schedules.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>CSIRO confirms renewables provide path to cheapest electricity grid</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/08/csiro-confirms-renewables-provide-path-to-cheapest-electricity-grid/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/08/csiro-confirms-renewables-provide-path-to-cheapest-electricity-grid/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 01:03:02 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Residential]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19046</guid>
+
+					<description><![CDATA[Solar and onshore wind remain the cheapest electricity generation mix for Australia and a power system dominated by renewables offers the lowest-cost path for generation for the 2050 grid, according to a new CSIRO report.]]></description>
+										<content:encoded><![CDATA[
+<p>Australia’s lowest-cost electricity supply in 2050 is achieved with about 70% large-scale renewable generation, rising to about 80% renewables when rooftop solar is included, according to the CSIRO’s latest draft report on generation costs.</p>
+
+
+
+<p>The <a href="https://www.csiro.au/en/research/technology-space/energy/electricity-transition/gencost">GenCost draft report</a> for 2026-27, written with the Australian Energy Market Operator (AEMO), assesses current and projected costs of electricity generation, and models the cost implications of different electricity-system configurations out to 2050.</p>
+
+
+
+<p>CSIRO Chief Energy Economist and lead author of the draft report, Paul Graham, said the report demonstrates once again the cheapest source of new electricity generation is solar and onshore wind, backed by storage and firming.</p>
+
+
+
+<p>The report shows that renewable generation and storage costs continue to fall. Over the past year, battery costs fell by 5% and large-scale solar costs fell by 3%.</p>
+
+
+
+<p>&#8220;The analysis shows renewable energy continues to provide the lowest-cost pathway for supplying electricity across a wide range of future scenarios,” Graham said.</p>
+
+
+
+<p>&#8220;Importantly, the report also finds that modest increases in renewable generation beyond the least-cost electricity mix can deliver additional emissions reductions at relatively low cost, helping reduce the overall cost of achieving a net zero economy.&#8221;</p>
+
+
+
+<p>The draft report finds that solar and onshore wind remain the primary large-scale generation technologies capable of being deployed by 2030, supported by existing flexible gas and coal together with new battery, pumped hydro and transmission capacity.</p>
+
+
+
+<p>The analysis also shows the least-cost electricity system by 2050 is dominated by solar and wind generation. Under the GenCost modelling assumptions, the lowest cost supply of electricity occurs at a 70% large-scale renewable share, rising to 80% when rooftop solar is included.</p>
+
+
+
+<p>“Any lower shares of renewables results in higher generation costs,” the report says, noting that in every pairing the renewable equivalent beats the fossil one.</p>
+
+
+
+<p>“For every majority level of fossil fuel generation modelled, an equivalent share of renewables was found to be lower cost,” it says.</p>
+
+
+
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="762" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-1024x762.png" alt="" class="wp-image-152787" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-1024x762.png 1024w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-300x223.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-768x571.png 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-1536x1143.png 1536w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-2048x1524.png 2048w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-260x193.png 260w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<p>The CSIRO said that delivering the lowest-cost electricity system in 2050 will require Australia&#8217;s solar and wind generation capacity to grow to about 2.6 times the current level of 24.1 GW. Achieving net zero emissions across the economy efficiently in 2050 would require approximately four times current solar and wind capacity.</p>
+
+
+
+<p>&#8220;Freeze renewables capacity at 2026 levels and generation costs in 2050 rise 8%,&#8221; the report says.</p>
+
+
+
+<p>While the draft report shows solar and wind dominate Australia’s cheapest electricity mix, the modelling indicates coal and gas could play a supporting role for renewables.</p>
+
+
+
+<p>The CSIRO stressed that “this is not sufficient evidence, however, to support the building of new baseload coal or gas.”</p>
+
+
+
+<p>The 2026-27 GenCost draft report is now open for consultation to 4 February 2027.</p>
+
+
+
+<p>CSIRO Director of Energy Dietmar Tourbier said that feedback will shape the final report due mid-2027.</p>
+
+
+
+<p>“Consultation is central to the GenCost process and the team values constructive feedback,” he said. “Stakeholder perspectives help strengthen the analysis and ensure the final report reflects the best available evidence for decision makers across the energy sector.”</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/csiro-confirms-renewables-provide-path-to-cheapest-electricity-grid/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>PowerPlus points finger at cheap imports for administration call</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/08/powerplus-points-finger-at-cheap-imports-for-administration-call/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/08/powerplus-points-finger-at-cheap-imports-for-administration-call/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 00:06:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19042</guid>
+
+					<description><![CDATA[Australian battery manufacturer PowerPlus Energy has been placed into voluntary administration with parent company PPK Group blaming the federal government’s Cheaper Home Battery rebate for flooding the market with cheap imports.]]></description>
+										<content:encoded><![CDATA[
+<p>Brisbane-headquartered investor PPK Group has confirmed that its battery manufacturer PowerPlus Energy (PPE) has been placed into voluntary administration after sales fell more than 55% due in part to a “surge of imported low-cost products.”</p>
+
+
+
+<p>In a statement, PPK said PowerPlus&#8217;s directors had taken the “difficult but unavoidable step” after a search of more than nine months for a merger, acquisition or a sale of the entire business proved unsuccessful and talks with the Melbourne-based manufacturer’s main secured lender broke down.</p>
+
+
+
+<p>Once those talks broke down, PPK said it could not fund the business further “with any real confidence that the funds would eventually be repaid in full,” leaving the PowerPlus board with “no practical alternative” but to place the company into voluntary administration.</p>
+
+
+
+<p>PPK, which took a 51% stake in PowerPlus in 2023 and lifted its holding to 75.4% earlier this year, blamed <a href="https://www.pv-magazine-australia.com/2025/12/15/bowen-commits-extra-5-billion-to-home-battery-subsidy/">changes</a> to the federal government’s Cheaper Home Batteries Program rebate scheme, that took effect in May this year, as the main cause of the problems.</p>
+
+
+
+<p>&#8220;In particular, the absence of support in the revised program for local manufacturers led to a further surge of imported low-cost products,&#8221; the company said.</p>
+
+
+
+<p>&#8220;As a result, PPE’s monthly sales since June 2026 have deteriorated by over 55%&nbsp;year-on-year.”</p>
+
+
+
+<p>&#8220;This sales weakness has continued through to November in the run-up to the ordinarily challenging Christmas trading months, with no significant improvement forecast until well into 2027.&#8221;</p>
+
+
+
+<p>PPK said when combined with the broader macroeconomic conditions and decrease in consumer sentiment, these market conditions have led to significant challenges which have impacted the entire local battery manufacturing sector.</p>
+
+
+
+<p>The collapse comes despite what PPK describes as a “comparatively strong FY26” in which PowerPlus returned a small operating profit.</p>
+
+
+
+<p>In April, PowerPlus secured a <a href="https://www.pv-magazine-australia.com/2026/04/22/powerplus-to-triple-battery-production-capability-with-arena-grant/">$2.3 million grant</a> from the Australian Renewable Energy Agency (ARENA) to semi-automate its battery module production line, part of a $6.7 million upgrade of its Melbourne facility aimed at tripling annual manufacturing capacity to 150 MWh.</p>
+
+
+
+<p>PowerPlus acknowledged that its decision will have a significant impact on its customers but noted that there are a number of parties that may look to provide ongoing support for some of <a href="https://www.pv-magazine-australia.com/2025/04/30/powerplus-presents-hybrid-inverter-and-battery-solution/">the company’s products</a> to “preserve the sovereign capability for battery module manufacturing.”</p>
+
+
+
+<p>PowerPlus is the latest local battery maker to fall over, with PPK noting a number of its competitors have gone into administration or liquidation, including Brisbane-headquartered RedEarth Energy Storage.</p>
+
+
+
+<p>RedEarth entered <a href="https://www.pv-magazine-australia.com/2026/10/06/administrators-seek-buyer-for-brisbane-based-battery-maker/">voluntary administration</a> in October citing “damaging levels” of competition from cheaper imported batteries.</p>
+
+
+
+<p>Queensland-based <a href="https://www.pv-magazine-australia.com/2024/09/25/65-million-boost-for-queensland-long-duration-battery-manufacturing-plant/">Energy Storage Industries</a> entered creditors&#8217; voluntary liquidation late last month, a week after United States-based partner <a href="https://pv-magazine-usa.com/2026/11/17/ess-tech-inc-shuts-down-ceases-operations-files-for-bankruptcy/">ESS Tech</a> ceased operations and filed for bankruptcy.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/powerplus-points-finger-at-cheap-imports-for-administration-call/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>All solar cell efficiencies at a glance – updated</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/08/all-solar-cell-efficiencies-at-a-glance-updated-5/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/08/all-solar-cell-efficiencies-at-a-glance-updated-5/#respond</comments>
+		
+		<dc:creator><![CDATA[Emiliano Bellini]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 22:53:00 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[cells & modules]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19038</guid>
+
+					<description><![CDATA[The research group led by Professor Martin Green has published Version 69 of the solar cell efficiency tables. There are 21 new results reported in the new version.]]></description>
+										<content:encoded><![CDATA[
+<p>The international research group led by Professor Martin Green from the <a href="https://www.pv-magazine.com/2018/06/11/australian-solar-researcher-martin-green-awarded-global-energy-prize/">University of New South Wales</a> (UNSW) has published <a href="https://www.sciencedirect.com/science/article/pii/S254243512600437X">Version 69</a> of the “<a href="https://www.sciencedirect.com/science/article/pii/S254243512600437X">Solar Cell Efficiency Tables</a>” in <em>Joule</em>.</p>
+
+
+
+<p>The scientists said they have added 21 new results to the new tables since <a href="https://www.pv-magazine.com/2026/06/08/all-solar-cell-efficiencies-at-a-glance-updated-7/">June</a>.</p>
+
+
+
+<p>“One major new result in the most recent Version 69 is <a href="https://www.pv-magazine.com/2026/09/24/longi-sets-28-29-world-record-for-single-junction-silicon-solar-cell-efficiency/?utm_source=chatgpt.com">28.3% efficiency for a large 140 cm² silicon solar cell from Longi</a>, extending the company’s four-year domination of this high-efficiency cell category,” Green told <strong>pv magazine</strong>. “The cell has both positive (p-type) and negative (n-type) polarity contacts on the rear surface of the cell, avoiding the shading loss from having one polarity contact on the front surface. One notable feature is the use of high-temperature tunnel oxide passivated contact (TOPCon) technology for the n-type contact, while using a lower-temperature heterojunction (HJT) approach for the p-type contact. For a similar back-contact cell with TOPCon used for both polarity contacts, another record of 27.3% was reported for a cell again made by Longi, with 26.9% reported for a cell fabricated by Runergy New Energy Technology with a p-type top contact formed by boron diffusion and the rear n-type contact using TOPCon. Both these cells were measured on the most demanding total area basis, as opposed to the designated area basis used for the 28.3% cell.”</p>
+
+
+
+<p>“Exploiting the company’s high-efficiency cell capability, Longi also had 26.6% efficiency confirmed for a large 1.9 m² silicon solar module, with progress to above 27% to be reported in the next version of these tables,” Green went on to say.</p>
+
+
+
+<p>“In the emerging perovskite cell area, an efficiency of <a href="https://www.pv-magazine.com/2026/07/15/longi-sets-new-world-record-with-35-5-efficient-perovskite-silicon-tandem-cell/?utm_source=chatgpt.com">35.5% is reported for a 1 cm² perovskite/silicon stacked multijunction solar cell also fabricated by Longi</a>,” he added. “Longi’s capability in this area was again exploited at the module level with 31.6% efficiency reported for a 1,650 cm² multijunction cell module. For perovskite by itself, an efficiency of 24.35% is reported for a smaller 720 cm² submodule fabricated by <a href="https://www.pv-magazine.com/2025/12/05/chinese-pv-industry-brief-aiko-skyworth-pv-plan-5-gw-back-contact-solar-module-factory-in-guangxi/">Skyworth Solar</a>, with 29.6% reported for a 1,070 cm² module using a perovskite/perovskite cell stack fabricated by Nanjing University in conjunction with <a href="https://www.pv-magazine.com/2026/08/17/chinese-scientists-achieve-record-breaking-24-0-efficieny-for-meter-scale-perovskite-solar-modules/">Renshine Solar</a>. These results demonstrate that the challenge with perovskite cells lies no longer in improving efficiency but in improving operational lifetimes.</p>
+
+
+
+<p>“Another notable result is confirmation of a landmark 20.1% efficiency for a small 0.1 cm² organic cell. Good progress is also reported across a range of inorganic sulfide and selenide cells. Notable are 15.5% efficiency reported for a transparent 0.5 cm² wide-bandgap Cu(Ga,In)S₂ (CIGS) cell fabricated by the University of Luxembourg suitable for use in tandem cells and 16.2% efficiency for a 1 cm² CIGS/silicon cell stack fabricated again by Longi, the first such result reported in the tables,” Green said.</p>
+
+
+
+<p>Among the other notable results in crystalline silicon photovoltaics, Maxwell achieved an efficiency of 26.8% for a p-type heterojunction solar cell.</p>
+
+
+
+<p>In thin-film photovoltaics, the Chinese Academy of Sciences (CAS), which <a href="https://www.pv-magazine.com/2026/02/27/chinese-academy-of-sciences-achieves-world-record-efficiency-of-15-45-for-kesterite-solar-cell/?utm_source=chatgpt.com">earlier this year reported a record efficiency of 15.45% for a kesterite solar cell</a>, achieved efficiencies of 14.8% and 14.0% for a kesterite cell and minimodule, respectively. The Hong Kong University of Science and Technology (Guangzhou) reported 13.2% efficiency for a pure-sulfide CZTS cell and 13.6% for a smaller CZTS device developed in collaboration with the University of New South Wales (UNSW).</p>
+
+
+
+<p>In organic photovoltaics, ChasingLight Technology reached 16.1% efficiency for a submodule. The record organic cell highlighted by Green was developed by China’s National Center for Nanoscience and Technology in collaboration with HyperPV.</p>
+
+
+
+<p>In high-bandgap photovoltaics, the Hong Kong University of Science and Technology (Guangzhou) achieved 13.0% efficiency for a silver-alloyed CZTS solar cell with a bandgap of 1.70 eV.</p>
+
+
+
+<p>In tandem photovoltaics, the Korea Institute of Energy Research (KIER) achieved <a href="https://www.pv-magazine.com/2026/09/02/korean-researchers-achieve-world-record-26-7-efficiency-for-sub-1-cm%C2%B2-perovskite-cigs-tandem-solar-cell/?utm_source=chatgpt.com">26.7% efficiency for a small-area perovskite-CIGS tandem solar cell</a>.</p>
+
+
+
+<p>At the module level, Runergy and Maxeon achieved efficiencies of 25.9% and 25.5% for TOPCon and back-contact solar modules, respectively.</p>
+
+
+
+<p><a href="https://www.pv-magazine.com/2026/06/08/all-solar-cell-efficiencies-at-a-glance-updated-7/?utm_source=chatgpt.com">Version 68</a> reported 21 new results. Notable achievements include record efficiencies of <a href="https://www.pv-magazine.com/2026/04/28/longi-announces-world-record-efficiency-of-28-13-for-silicon-solar-cell/?utm_source=chatgpt.com">28.1% for a large-area crystalline silicon solar cell and 26.4% for a silicon module</a>, both developed by Longi. Single-junction perovskite solar cells reached 28.0% efficiency, courtesy of researchers at Hainan University, while Longi’s perovskite-silicon tandem cells and modules achieved efficiencies of up to 35.2% and 31.4%, respectively.</p>
+
+
+
+<p><a href="https://www.pv-magazine.com/2025/12/19/all-solar-cell-efficiencies-at-a-glance-delayed/">Version 67</a> presented 17 new efficiency results.One of the most representative was a 27.9%-efficient interdigitated-back-contact (IBC) device developed by Longi, which received validation by Germany’s Institute für Solarenergieforschung (ISFH).</p>
+
+
+
+<p>In <a href="https://www.pv-magazine.com/2025/05/27/all-solar-cell-efficiencies-at-a-glance-updated-5/?utm_source=dlvr.it&amp;utm_medium=linkedin">Version 66</a> of the tables, the team presented 21 new results, including the then <a href="https://www.pv-magazine.com/2025/04/14/longi-claims-worlds-highest-efficiency-for-silicon-solar-cells/">record efficiency of 27.81% achieved by Chinese manufacturer Longi</a> for its hybrid interdigitated back contact (HIBC) crystalline silicon solar cell.</p>
+
+
+
+<p>In&nbsp;<a href="https://www.pv-magazine.com/2024/11/21/all-solar-cell-efficiencies-at-a-glance-updated-4/">Version 65</a>, the researchers added 17 new results.</p>
+
+
+
+<p>The group has seen major improvements in all cell categories since 1993, when the tables were first published. It ncludes scientists from the&nbsp;<a href="https://www.pv-magazine.com/2019/03/27/european-researchers-seek-standard-to-assess-short-circuit-current-temperature-of-pv-devices/">European Commission Joint Research Centre</a>, Germany’s&nbsp;<a href="https://www.pv-magazine.com/2021/06/29/fraunhofer-ise-unveils-68-9-efficient-iii-v-solar-cell-for-laser-energy-transmission-systems/">Fraunhofer Institute for Solar Energy Systems</a>&nbsp;and the&nbsp;<a href="https://www.pv-magazine.com/2018/02/07/germanys-isfh-announces-26-1-efficiency-for-p-type-crystalline-cells/">Institute for Solar Energy Research</a>&nbsp;(ISFH), Japan’s&nbsp;<a href="https://www.pv-magazine.com/2020/10/06/improving-outdoor-i-v-curve-measurements-with-pv-module-irradiance-sensors/">National Institute of Advanced Industrial Science and Technology</a>, and the US&nbsp;<a href="https://www.pv-magazine.com/2020/10/30/nrels-performance-ratio-method-applied-to-thousands-of-pv-systems/">National Renewable Energy Laboratory</a>.</p>
+
+
+
+<p><strong><a href="https://www.pv-magazine.com/">From pv magazine Global</a></strong></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/all-solar-cell-efficiencies-at-a-glance-updated-5/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
