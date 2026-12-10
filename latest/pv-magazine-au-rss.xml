@@ -12,7 +12,7 @@
 	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.pv-magazine-australia.com/</link>
 	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
-	<lastBuildDate>Wed, 09 Dec 2026 01:35:11 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 06:46:09 +0000</lastBuildDate>
 	<language>en-AU</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,453 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>RMIT researchers report bismuth semiconductor materials  breakthrough</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 06:46:07 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[Highlights]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19085</guid>
+
+					<description><![CDATA[Researchers from RMIT University Melbourne have made a breakthrough experimenting with a new class of advanced semiconductors known as chalcohalides, by controlling its two-dimensional crystal structures using water-based chemistry.]]></description>
+										<content:encoded><![CDATA[
+<p>Scientists and engineers from <a href="https://www.pv-magazine-australia.com/press-releases/new-research-hub-to-advance-renewable-energy-and-resource-recovery/" target="_blank" rel="noreferrer noopener">RMIT University</a> Melbourne have made a breakthrough experimenting with chalcohalides, a new class of advanced semiconductors, by controlling its two-dimensional crystal structure using water-based chemistry.</p>
+
+
+
+<p>Their findings, published in <em><a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.74729" target="_blank" rel="noreferrer noopener">Advanced Materials</a></em> titled ‘Directing Near-Perfect (001) Orientation in Wafer-Scale BiOI Thin Films via Halide-Mediated van der Waals Stacking’, reveals a simple, scalable method to produce semiconductor films with precise crystal alignment over large areas.</p>
+
+
+
+<p>Using water-based chemistry, the researchers produced near-perfectly aligned films of bismuth oxyiodide on 10 cm-wide circular wafers without needing costly, high-temperature vacuum processes often used to manufacture advanced semiconductor materials.</p>
+
+
+
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="614" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Bismuth_surface_1220x732-1024x614.jpg" alt="" class="wp-image-153014" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Bismuth_surface_1220x732-1024x614.jpg 1024w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Bismuth_surface_1220x732-300x180.jpg 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Bismuth_surface_1220x732-768x461.jpg 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Bismuth_surface_1220x732-260x156.jpg 260w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Bismuth_surface_1220x732.jpg 1220w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">Comparison of bismuth oxyhalides natural multidirectional sheet growth (left) with crystals aligned flat using new method (right) | <i>Image: RMIT</i></figcaption></figure>
+
+
+
+<p>Corresponding author Dr Joel van Embden from RMIT’s School of Science said the study reveals, for the first time, the chemical mechanism controlling how these crystals orient themselves.&nbsp;</p>
+
+
+
+<p>“We discovered that halide ions regulate the interactions between the 2D crystal layers, allowing us to direct how the crystals assemble,” van Embden said.</p>
+
+
+
+<p>“By controlling the concentration of these ions during film formation, we achieved near-perfect crystal alignment across an entire wafer.”&nbsp;</p>
+
+
+
+<p>van Embden said the challenge was analogous to creating order in a structure built from millions of tiny sheets, each pointing in a different direction.&nbsp;</p>
+
+
+
+<p>“By discovering how to precisely align these sheets, we can now exert much greater control over the properties of the resulting material,” van Embden said.&nbsp;</p>
+
+
+
+<p>“This one discovery opens the door to unlocking the full potential of an entire family of advanced 2D bismuth-based materials.”</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="614" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/JoelvanEmbdenLab-1024x614.jpg" alt="" class="wp-image-153016" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/JoelvanEmbdenLab-1024x614.jpg 1024w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/JoelvanEmbdenLab-300x180.jpg 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/JoelvanEmbdenLab-768x461.jpg 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/JoelvanEmbdenLab-260x156.jpg 260w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/JoelvanEmbdenLab.jpg 1220w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">Corresponding author Dr Joel van Embden from RMIT’s School of Science. | <i>Image: RMIT</i></figcaption></figure>
+
+
+
+<p><strong>Benefits of crystal alignment control</strong></p>
+
+
+
+<p>The team tested the films in light-sensing devices called photodetectors. </p>
+
+
+
+<p>Compared with devices made from randomly oriented films, the new prototypes exhibited improved operational stability, fewer electronic defects and a much stronger distinction between light and dark signals – approaching 100,000 to one – alongside low background noise and fast responses.</p>
+
+
+
+<p>Lead author Gabriel Aygur said the breakthrough paves the way for a new generation of high-performance semiconductor materials.</p>
+
+
+
+<p>“Our discovery breaks long-held assumptions about how these crystals assemble,” Aygur said.</p>
+
+
+
+<p>He said understanding the underlying chemical mechanism represents a fundamental advance in bismuth semiconductor materials manufacturing. </p>
+
+
+
+<p>“We can now control crystal orientation in 2D bismuth materials, enabling the reliable and scalable production of precisely aligned semiconductor films.”</p>
+
+
+
+<p>He also said the significance of the discovery extends far beyond bismuth oxyiodide itself.&nbsp;</p>
+
+
+
+<p>“Crystal orientation can determine how efficiently a material converts sunlight or electricity into useful chemical products,” he said.&nbsp;</p>
+
+
+
+<p>“This opens new opportunities for developing more efficient materials for <a href="https://www.pv-magazine-australia.com/2026/12/09/steel-manufacturer-unveils-plans-for-500-mw-green-hydrogen-system-in-nsw/" target="_blank" rel="noreferrer noopener">hydrogen production</a> from water and the conversion of carbon dioxide into valuable chemicals and <a href="https://www.pv-magazine-australia.com/press-releases/new-apac-benchmark-report-highlights-renewable-fuels-opportunity-to-strengthen-australias-fuel-security/" target="_blank" rel="noreferrer noopener">sustainable fuels</a>.”</p>
+
+
+
+<p><strong>Topotactic conversion</strong></p>
+
+
+
+<p>These layered semiconductors can also undergo chemical transformations through a process known as topotactic conversion, which allows crystal orientation to be retained during transformation.&nbsp;</p>
+
+
+
+<p>This opens up the possibility of using these highly aligned semiconductor films as starting materials to create an entirely new range of functional materials with controlled crystal orientation.</p>
+
+
+
+<p><strong>Moving forward</strong></p>
+
+
+
+<p>The researchers are now looking to extend their approach to other semiconductor materials, including bismuth oxyhalides and related chalcohalides, and investigate how precise control over crystal orientation can enhance their electronic and catalytic properties, particularly those relevant to renewable energy and the production of high-value chemicals and fuels.&nbsp;</p>
+
+
+
+<p>Ultimately, the team aims to establish a versatile manufacturing platform for producing entire families of highly aligned semiconductor materials using simple, low-cost and scalable chemistry.</p>
+
+
+
+<p>“The real power of this discovery lies in its versatility,” van Embden said.&nbsp;</p>
+
+
+
+<p>“We are not simply developing one better semiconductor; we are establishing a new way to engineer an entire generation of advanced bismuth-based semiconductor materials.”&nbsp;</p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Technical issues, severe weather are solar&#8217;s new generation of risk: Allianz</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/10/technical-issues-severe-weather-are-solars-new-generation-of-risk-allianz/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/10/technical-issues-severe-weather-are-solars-new-generation-of-risk-allianz/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 05:42:51 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19082</guid>
+
+					<description><![CDATA[Global insurance giant Allianz has warned the rapid growth of clean energy technology is driving bigger exposures and new complex insurance risks, pointing to frequent technical issues and severe weather losses impacting solar projects.]]></description>
+										<content:encoded><![CDATA[
+<p>Germany-headquartered global insurance giant Allianz has warned the rapid growth of clean energy technology is driving bigger exposures and new complex<a href="https://www.pv-magazine-australia.com/2026/04/21/insurance-premiums-trending-down-despite-severe-weather-threat-for-solar/" target="_blank" rel="noreferrer noopener"> insurance </a>risks, highlighting frequent technical issues and severe weather losses having the greatest impact on solar projects.</p>
+
+
+
+<p>Allianz Commercial analysis shows natural catastrophes generate fewer than four in 10 solar claims, but almost 80% of their total value, with <a href="https://www.pv-magazine-australia.com/2026/10/26/array-teams-with-australias-aeeris-to-address-hail-risk-for-large-scale-solar/" target="_blank" rel="noreferrer noopener">hailstorms</a> the biggest loss driver.</p>
+
+
+
+<p>The company said an average solar power insurance industry claim costs $4.7 million (USD 3.1 million).</p>
+
+
+
+<p>“Non-natural catastrophe events account for most claims by number (62%), driven by shortcomings in planning, design and workmanship, including equipment specification errors and installation faults,” Allianz said.</p>
+
+
+
+<p>Allianz Commercial Asia Pacific Regional Head of Natural Resources and Construction Trent Cannings said Asia is playing an important role in the growth of renewable energy, and operating <a href="https://www.pv-magazine-australia.com/2026/04/20/cyclones-and-unseasonal-polar-winds-shape-australias-solar-resource-in-march/" target="_blank" rel="noreferrer noopener">conditions vary</a> considerably across the region.</p>
+
+
+
+<p>“Many projects are exposed to typhoons, earthquakes and flooding – East Asia, for example, faces rising exposure to extreme rainfall which can impact offshore wind and battery storage facilities in coastal areas,” Cannings said.</p>
+
+
+
+<p>“Localisation requirements in markets such as Taiwan, Japan, and South Korea are also driving greater reliance on local suppliers. These risks are interconnected and we are committed to working in partnership with clients from the outset and at every stage of a project to manage these exposures together and build long-term resilience.&#8221;</p>
+
+
+
+<p>Allianz Commercial Power, Natural Resources Global Product Leader Ahad Khalid added that insurers are moving from passive risk transfer to active project enablement, from development-stage assessment of hazards, equipment and contracts through construction and commissioning to operational claims and performance analysis.</p>
+
+
+
+<p>&#8220;Businesses can gain a competitive advantage from building resilience. Those that integrate risk management, climate risk adaptation and insurance expertise early in project development will be better positioned to reduce losses, recover faster and secure investment and insurance capacity,” Khalid said.</p>
+
+
+
+<p>The company said solar, together with wind, are the main drivers of the new risks, accounting for 99% of the increase in global power generation in 2025.</p>
+
+
+
+<p>GWh-scale battery projects, and expansion into remote environments are also found by the company’s research to be introducing complex operational, climate, and supply chain exposures.</p>
+
+
+
+<p>“Risks range from hailstorms in deserts to subsea cable failures to the lethal potential of a thermal <a href="https://www.pv-magazine-australia.com/2026/04/13/why-system-level-fire-testing-is-becoming-the-new-benchmark-for-grid-scale-bess-safety/" target="_blank" rel="noreferrer noopener">runaway fire</a> in battery energy storage systems,” the company said.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/10/technical-issues-severe-weather-are-solars-new-generation-of-risk-allianz/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Spanish developer secures LTESA with NSW government for 1.2 GWh Goonumbla BESS</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/10/spanish-developer-secures-ltesa-with-nsw-government-for-1-2-gwh-goonumbla-bess/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/10/spanish-developer-secures-ltesa-with-nsw-government-for-1-2-gwh-goonumbla-bess/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 03:22:40 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19076</guid>
+
+					<description><![CDATA[FRV Australia is one of five BESS project developers awarded an LTESA through the NSW Electricity Infrastructure Roadmap Tender 9 for its long duration storage 140 MW / 1.2 GWh Goonumbla BESS.]]></description>
+										<content:encoded><![CDATA[
+<p>Australian arm of Spanish clean energy developer Fotowatio Renewable Ventures, <a href="https://www.pv-magazine-australia.com/2026/09/30/frv-notches-australian-first-with-commissioning-of-100-mw-battery/" target="_blank" rel="noreferrer noopener">FRV Australia</a>, co-owned by Abdul Latif Jameel Energy and OMERS Infrastructure, is one of five battery energy storage system (BESS) project developers awarded a long-term energy service agreement (LTESA) through the New South Wales (NSW) Electricity Infrastructure Roadmap Tender 9.</p>
+
+
+
+<p>The company&#8217;s successful bid for its 140 MW / 1.2 GWh Goonumbla BESS paves the way forward for the minimum of 8-hours storage facility, which will be located beside FRV&#8217;s existing 83.7 MWdc <a href="https://www.pv-magazine-australia.com/2020/08/06/frvs-goonumbla-solar-farm-fully-operational-despite-market-challenges/" target="_blank" rel="noreferrer noopener">Goonumbla Solar Farm</a>, approximately 375 kilometres west of Sydney and 10 kilometres west of Parkes.</p>
+
+
+
+<p>It is FRV&#8217;s second LTESA awarded through the NSW Roadmap tender process in 2026, with the first successful tender announced in February for its 377 MW / 2.3 GWh Armidale East BESS.</p>
+
+
+
+<p>FRV Australia Chief Executive Officer Michael Steiner said securing a second LTESA is another milestone for the company.</p>
+
+
+
+<p>&#8220;It&#8217;s a strong step forward in our ambition to help shape the next generation of energy infrastructure in NSW,&#8221; Steiner said.</p>
+
+
+
+<p>&#8220;Goonumbla BESS builds on the success of Armidale East BESS and strengthens our contribution to the state’s long-duration storage capability. Together, these projects form part of the infrastructure that will contribute to NSW’s clean energy transition for the next decades.&#8221;</p>
+
+
+
+<p><strong>NSW Roadmap Tender 9</strong></p>
+
+
+
+<p>AusEnergy Services Limited (ASL) formerly AEMO Services Limited, announced the outcome of what it described as the &#8220;oversubscribed&#8221; NSW Roadmap Tender 9 on 10 December 2026, for long duration projects with a cumulative maximum capacity of 1,288 MW and a combined storage capacity of 12,302 MWh.</p>
+
+
+
+<p>Other successful proponents for Tender 9 include:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Valent Energy for its 150 MW / 1,425 MWh, 9.5-hour storage Armidale BESS</li>
+
+
+
+<li><a href="https://www.pv-magazine-australia.com/2026/08/13/bw-ess-acquires-250-mw-1000-mwh-battery-storage-project-in-the-riverina/" target="_blank" rel="noreferrer noopener">BW ESS</a> Australia for its 233 MW / 2,400 MWh, 10.3-hour Bannaby 02 BESS</li>
+
+
+
+<li>Edify Energy for its 250 MW / 2,625 MWh, 10.5-hour Bells Mountain LDES system</li>
+
+
+
+<li>Eku Energy Projects (Australia) for its 130 MW / 1,318 MWh, 10.1-hour Wongalea BESS</li>
+</ul>
+
+
+
+<p>A sixth proponent, EDF / Energy Australia was successful for its 385 MW / 3,254 MWh, 8.5-hour Lake Lyell <a href="https://www.pv-magazine-australia.com/2025/01/31/pumped-hydro-energy-storage-potential-equates-to-2-trillion-ev-batteries-study/" target="_blank" rel="noreferrer noopener">pumped hydro</a> energy system (PHES).</p>
+
+
+
+<p>The next LDS tender is expected to open in early Q2 2027, seeking 12 GWh of long duration storage.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="688" height="508" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114733.png" alt="" class="wp-image-153006" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114733.png 688w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114733-300x222.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114733-260x192.png 260w" sizes="auto, (max-width: 688px) 100vw, 688px" /></figure>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/10/spanish-developer-secures-ltesa-with-nsw-government-for-1-2-gwh-goonumbla-bess/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Edify Energy awarded 3.7 GWh of bids across two NSW Roadmap tenders</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/10/edify-energy-awarded-3-7-gwh-of-bids-across-two-nsw-roadmap-tenders/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/10/edify-energy-awarded-3-7-gwh-of-bids-across-two-nsw-roadmap-tenders/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 01:11:30 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19071</guid>
+
+					<description><![CDATA[Edify Energy has been awarded four long-term energy service agreements through the NSW Roadmap's record breaking 7.1 GW generation Tender 8, and long duration storage Tender 9, equating to 540 MW / 3,785 MWh of new capacity from Edify.]]></description>
+										<content:encoded><![CDATA[
+<p>Sydney-headquartered utility scale renewables developer <a href="https://www.pv-magazine-australia.com/2026/11/19/edf-australia-acquires-grid-forming-holloway-bess-in-new-england-rez/" target="_blank" rel="noreferrer noopener">Edify Energy</a> has been awarded four long-term energy service agreements (LTESAs) through the NSW Electricity Infrastructure Roadmap&#8217;s record breaking 7.1 GW generation Tender 8, and long duration storage Tender 9 equating to 540 MW / 3,785 MWh of new capacity from Edify.</p>
+
+
+
+<p>Successful projects in <a href="https://www.pv-magazine-australia.com/2026/05/20/nsw-opens-tenders-for-2-5-gw-of-solar-and-wind-alongside-12-5-gwh-of-storage/" target="_blank" rel="noreferrer noopener">Tender 8</a> include Edify&#8217;s 120 MW / 480 MWh Burroway, 90 MW / 360 MWh Brewongle and 80 MW / 320 MWh Peninsula solar power stations.</p>
+
+
+
+<p>The company&#8217;s 250 MW / 2,625 MWh Bells Mountain battery energy storage system (BESS) received a Roadmap Tender 9 <a href="https://www.pv-magazine.com/2026/12/02/solar-and-battery-hybrid-projects-prominent-in-latest-cis-tender-2/" target="_blank" rel="noreferrer noopener">long duration</a> LTESA, and will deliver 10.5 hours of storage duration.</p>
+
+
+
+<p>Edify Chief Executive Officer Ben Warne said the LTESA program has provided a substantial boost to the energy transition.</p>
+
+
+
+<p>&#8220;With these agreements supporting investment, protecting consumers by ensuring lower cost and reliable energy and creating enduring regional economic benefits for communities,&#8221; Warne said.</p>
+
+
+
+<p><strong>NSW Roadmap Tender 8 Generation</strong></p>
+
+
+
+<p>Tender 8 is the largest single-state energy tender in Australia, exceeding its indicative capacity of 2.5 GW by almost three times, with 7.1 GW of NSW renewable generation projects for LTESAs awarded, and a record 5.8 GW of wind, across 16 projects.</p>
+
+
+
+<p>There are seven hybrid projects, including four awarded generation LTESAs and three hybrid generation, which contribute an additional 4.9 GWh of storage capacity. </p>
+
+
+
+<p>Eight of the projects hold renewable energy zone (REZ) access rights, five in the Central West Orana REZ and three in the South West REZ, several more are included in a REZ but will connect to existing infrastructure.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="772" height="555" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-111048.png" alt="" class="wp-image-153002" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-111048.png 772w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-111048-300x216.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-111048-768x552.png 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-111048-260x187.png 260w" sizes="auto, (max-width: 772px) 100vw, 772px" /></figure>
+
+
+
+<p><strong>Tender 9</strong></p>
+
+
+
+<p>Six projects, including 5 lithium-ion BESS and 1 pumped hydro project have been awarded 1. 3 GW / 12.3 GWh of long duration storage projects through the NSW Roadmap long duration storage infrastructure Tender 9.</p>
+
+
+
+<p>The 12.3 GWh of storage capacity is just above the indicative tender size of 12 GWh with the projects expecting to contribute around 32% of the 2030 LDS minimum objective of 2 GW and 16 GWh, and contribute a further 29% toward the ASL Development Pathway target of 42 GWh of LDS by 2034.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="706" height="283" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114743.png" alt="" class="wp-image-153005" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114743.png 706w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114743-300x120.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-114743-260x104.png 260w" sizes="auto, (max-width: 706px) 100vw, 706px" /></figure>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/10/edify-energy-awarded-3-7-gwh-of-bids-across-two-nsw-roadmap-tenders/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>South Korean utility rewards households for using power in solar hours</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/10/south-korean-utility-rewards-households-for-using-power-in-solar-hours/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/10/south-korean-utility-rewards-households-for-using-power-in-solar-hours/#respond</comments>
+		
+		<dc:creator><![CDATA[Brian Publicover]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 21:56:09 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19069</guid>
+
+					<description><![CDATA[Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island’s power prices during renewable surpluses.]]></description>
+										<content:encoded><![CDATA[
+<p>South Korean utility Kepco said about 110,000 households joined its first cashback pilot for smart appliances, linking more than 171,000 connected appliances to a scheme that paid them to run machines during hours of high solar output.</p>
+
+
+
+<p>The pilot, run with Samsung Electronics and LG Electronics, covered 21 weekend days and public holidays in September and October. Participants earned $0.11 (USD 7 cents) / kWh for running washing machines, dryers, dishwashers and clothes-care machines between 11 a.m. (KST) and 2 p.m. </p>
+
+
+
+<p>The state-owned company said spring and fall weekend middays combine low demand with high solar generation, which can leave surplus power on the grid.</p>
+
+
+
+<p>Consumption by the target appliances during those hours totaled 340 MWh. Kepco said that is roughly equal to the output of 54 solar plants of 100 kW each running at rated capacity during the pilot hours. </p>
+
+
+
+<p>That works out to about 3 kWh per household over the full pilot. The utility reported total appliance consumption in the window rather than load shifted from other hours against a baseline.</p>
+
+
+
+<p>Kepco said it plans to run the pilot in spring as well as fall in 2027 and is reviewing an increase in the KRW 100/kWh rate to attract more participants. It also said it will work with Samsung and LG to make the service easier to use and to strengthen its systems.</p>
+
+
+
+<p>The results follow Kepco’s 1 December 2026 launch of a surplus-hour tariff on Jeju, the South Korean island with the country’s highest share of renewables. Under the program, called the Tamna Electricity Forecast, Kepco issues a day-ahead alert when it expects a renewable surplus. </p>
+
+
+
+<p>It sets discount hours between 10 a.m. and 4 p.m. based on the hourly system marginal price (SMP) that market operator Korea Power Exchange (KPX) publishes the previous evening. Registered customers get 50% off the energy charge for electricity used in those hours. Kepco has not published enrollment figures, the number of discount hours triggered so far, or the SMP level that triggers them.</p>
+
+
+
+<p>Renewables supply 65% of Jeju’s generation, compared with 11% on the mainland, and Kepco said midday solar output on the island already exceeds demand at times. Eligible customers include households on seasonal and time-of-use tariffs, electric vehicle (EV) charging customers that consume their own power, and general and industrial self-consumption customers with energy storage systems. Commercial EV charging operators can join from March 2027, after upgrading their systems.</p>
+
+
+
+<p>Kepco CEO Kim Dong-cheol said that as renewables expand, when electricity is used has become as important as how much is used. He said the program would lower customers’ bills while making more efficient use of renewable power.</p>
+
+
+
+<p>The tariff is part of a wider effort to use Jeju as a test bed for power market reform. In February, the South Korea Ministry of Climate, Energy and Environment said a <a href="https://www.pv-magazine.com/2026/02/23/south-korea-to-invest-223-million-in-next-generation-distributed-grid/" target="_blank" rel="noreferrer noopener">demand bidding system would start on Jeju</a>. </p>
+
+
+
+<p>The system would steer consumption toward uses such as power-to-heat and EV charging when renewable generation pushes prices down. LG Electronics is already <a href="https://www.pv-magazine.com/2026/09/16/lg-tests-heat-pumps-with-p2h-hot-water-system-in-apartment-building/" target="_blank" rel="noreferrer noopener">testing a power-to-heat hot-water system</a> at an apartment building on the island, using surplus or low-cost renewable electricity to charge a shared hot-water tank.</p>
+
+
+
+<p>South Korea is also adding storage to absorb surplus output. KPX’s 2026 central contract market tender for <a href="https://www.ess-news.com/2026/09/23/south-korea-tenders-6-6-gwh-of-six-hour-storage-under-15-year-contracts/" target="_blank" rel="noreferrer noopener">six-hour battery storage</a> includes 80 MW for Jeju, and the ministry’s <a href="https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/">2027 budget</a> adds new money for transmission-side batteries. Curtailment is not limited to the island. In 2025, the government <a href="https://www.pv-magazine.com/2025/04/28/south-korea-cancels-347-mw-of-projects-fines-solar-operators/" target="_blank" rel="noreferrer noopener">fined eight solar operators</a> in South Jeolla province for failing to comply with output curtailment orders.</p>
+
+
+
+<p>Source: From <a href="https://www.pv-magazine.com/" target="_blank" rel="noreferrer noopener">pv magazine Global</a></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/10/south-korean-utility-rewards-households-for-using-power-in-solar-hours/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>AEMO explores demand-side opportunities for energy planning</title>
 		<link>https://www.pv-magazine-australia.com/2026/12/09/aemo-explores-demand-side-opportunities-for-energy-planning/</link>
 					<comments>https://www.pv-magazine-australia.com/2026/12/09/aemo-explores-demand-side-opportunities-for-energy-planning/#respond</comments>
@@ -430,388 +877,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/09/bipv-facades-are-being-certified-fire-safe-using-tests-they-were-never-designed-for-iea-pvps-warns/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Xpansiv completes acquisition of Formbay</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/08/xpansiv-completes-acquisition-of-formbay/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/08/xpansiv-completes-acquisition-of-formbay/#respond</comments>
-		
-		<dc:creator><![CDATA[David Carroll]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 04:13:00 +0000</pubDate>
-				<category><![CDATA[Applications & Installations]]></category>
-		<category><![CDATA[Batteries]]></category>
-		<category><![CDATA[Commercial & industrial]]></category>
-		<category><![CDATA[Modules]]></category>
-		<category><![CDATA[Residential]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19043</guid>
-
-					<description><![CDATA[Australian AI-enabled renewable energy certificate and compliance technology platform Formbay has been formally acquired by United States-based energy trading firm Xpansiv.]]></description>
-										<content:encoded><![CDATA[
-<p>Xpansiv announced it has completed its acquisition of Formbay, which operates one of Australia’s largest asset-verification and compliance platforms for renewable energy certificates that are central to the rollout of rooftop solar, batteries and energy efficiency programs.</p>
-
-
-
-<p>Sydney-headquartered Formbay said its AI-enabled systems support approximately 25% of Australia’s Small-scale Technology Certificates (STCs), creating about 100,000 certificates a day, and managing about $1 billion (USD 660 million) of certificate transactions last year. The company said it works with nearly 30,000 registered solar retailers and installers, handling about 33% of residential solar installations nationally.</p>
-
-
-
-<p>Xpansiv, which operates a network of registries spanning 60 countries and representing about 4% of total global electricity generation and 7% of renewable energy, said its acquisition of Formbay would serve as a platform for further expansion in Australia.</p>
-
-
-
-<p>“Formbay brings proven AI capabilities and deep experience in Australia’s distributed energy market to Xpansiv’s global platform,” Xpansiv Chief Executive Officer (CEO) John Melby said.</p>
-
-
-
-<p>“Together, we will apply advanced automation to strengthen renewable energy certificate creation, asset verification, and compliance, while continuing to invest in the services Formbay provides to its Australian customers.”</p>
-
-
-
-<p>Formbay founder and CEO Dan Sullivan said Xpansiv’s arrival will create opportunities to streamline workflows, strengthen technology, and expand product and service offerings.</p>
-
-
-
-<p>“It was important to find a partner who understood the business we had built, the industry we operate in, and the responsibility we have to our customers. We found that partner in Xpansiv,&#8221; he said.</p>
-
-
-
-<p>“Now we can start building the next chapter of Formbay, continuing to invest in our technology, supporting our Australian clients, installers and industry partners, and finding ways to make these markets work better for everyone involved.”</p>
-
-
-
-<p>Sullivan said Formbay customers and partners will&nbsp;benefit from Xpansiv’s comprehensive platform, which includes registries for renewable energy certificates, online marketplaces, market execution services, wholesale power solutions, and market data for energy and environmental commodity markets.</p>
-
-
-
-<p>“What excites me most is we can expand into new markets while continuing to grow alongside the industry and customers who have been part of our journey for more than a decade,” he said.</p>
-
-
-
-<p>The transaction is Xpansiv’s thirteenth acquisition since 2017 and extends the company’s capabilities across renewable energy certificate creation, asset verification, compliance and multi-party workflows.</p>
-
-
-
-<p>“This acquisition is an important step in our strategy of uniting key energy and environmental market infrastructure in a single global platform,” Melby said.</p>
-
-
-
-<p>Xpansiv’s proprietary registries support more than 300 GW of renewable capacity globally. Approximately 28% of global renewable energy certificates are managed on the company’s proprietary and sponsored registry network.&nbsp;</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/xpansiv-completes-acquisition-of-formbay/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Canadian Solar unveils rooftop module series with 24.5% efficiency</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/#respond</comments>
-		
-		<dc:creator><![CDATA[David Carroll]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 03:02:00 +0000</pubDate>
-				<category><![CDATA[Technology & Products]]></category>
-		<category><![CDATA[Modules]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19044</guid>
-
-					<description><![CDATA[Canadian Solar has unveiled a new TOPCon solar modules series designed for rooftop applications across Australia. They feature up to 490 W output and 24.5% module efficiency.]]></description>
-										<content:encoded><![CDATA[
-<p>Chinese-Canadian PV manufacturer Canadian Solar has announced a next-generation&nbsp;TOPCon&nbsp;module range that targets Australia’s residential and commercial and industrial (C&amp;I) rooftop applications, with a focus on power density.</p>
-
-
-
-<p>The CS6.3-48TD series comprises five versions with power outputs ranging from 470 W to 490 W and power conversion efficiencies ranging from 23.5% to 24.5%.</p>
-
-
-
-<p>The dual-glass modules comprise 192 multi-cut cells arranged in a 6 x 16 configuration, a design that Canadian Solar said help delivers more power per square metre.</p>
-
-
-
-<p>All versions of the panel measure 1,762 mm x 1,134 mm x 30 mm and weigh 21.6 kg. They feature two layers of 1.6 mm heat-strengthened glass, an anodised aluminium frame, and an IP68-rated junction box.</p>
-
-
-
-<p>The open-circuit voltage ranges from 36.1 V to 36.9 V and the short-circuit current is between 16.13 A and 16.36 A.</p>
-
-
-
-<p>The panels have a maximum system voltage of 1,500 V and a temperature coefficient of -0.26% per C, a feature Canadian Solar said allows for increased energy yield in hot climates. The temperature coefficients for the open-circuit voltage and short-circuit current are -0.22% per C and 0.045% per C, respectively.</p>
-
-
-
-<p>The new modules come with a 25-year product warranty and a 30-year linear power output guarantee. The modules are guaranteed to retain 99% of their nominal power output after the first year and 88.85% after 30 years, corresponding to an annual degradation rate of 0.35% after the first year.</p>
-
-
-
-<p>Canadian Solar said the new modules are expected to be available in Australia in Q1 2027, subject to Clean Energy Council (CEC) approval and confirmed shipment schedules.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>CSIRO confirms renewables provide path to cheapest electricity grid</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/08/csiro-confirms-renewables-provide-path-to-cheapest-electricity-grid/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/08/csiro-confirms-renewables-provide-path-to-cheapest-electricity-grid/#respond</comments>
-		
-		<dc:creator><![CDATA[David Carroll]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 01:03:02 +0000</pubDate>
-				<category><![CDATA[Markets & Policy]]></category>
-		<category><![CDATA[Research & Development]]></category>
-		<category><![CDATA[Batteries]]></category>
-		<category><![CDATA[Commercial & industrial]]></category>
-		<category><![CDATA[Residential]]></category>
-		<category><![CDATA[Utility-scale]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19046</guid>
-
-					<description><![CDATA[Solar and onshore wind remain the cheapest electricity generation mix for Australia and a power system dominated by renewables offers the lowest-cost path for generation for the 2050 grid, according to a new CSIRO report.]]></description>
-										<content:encoded><![CDATA[
-<p>Australia’s lowest-cost electricity supply in 2050 is achieved with about 70% large-scale renewable generation, rising to about 80% renewables when rooftop solar is included, according to the CSIRO’s latest draft report on generation costs.</p>
-
-
-
-<p>The <a href="https://www.csiro.au/en/research/technology-space/energy/electricity-transition/gencost">GenCost draft report</a> for 2026-27, written with the Australian Energy Market Operator (AEMO), assesses current and projected costs of electricity generation, and models the cost implications of different electricity-system configurations out to 2050.</p>
-
-
-
-<p>CSIRO Chief Energy Economist and lead author of the draft report, Paul Graham, said the report demonstrates once again the cheapest source of new electricity generation is solar and onshore wind, backed by storage and firming.</p>
-
-
-
-<p>The report shows that renewable generation and storage costs continue to fall. Over the past year, battery costs fell by 5% and large-scale solar costs fell by 3%.</p>
-
-
-
-<p>&#8220;The analysis shows renewable energy continues to provide the lowest-cost pathway for supplying electricity across a wide range of future scenarios,” Graham said.</p>
-
-
-
-<p>&#8220;Importantly, the report also finds that modest increases in renewable generation beyond the least-cost electricity mix can deliver additional emissions reductions at relatively low cost, helping reduce the overall cost of achieving a net zero economy.&#8221;</p>
-
-
-
-<p>The draft report finds that solar and onshore wind remain the primary large-scale generation technologies capable of being deployed by 2030, supported by existing flexible gas and coal together with new battery, pumped hydro and transmission capacity.</p>
-
-
-
-<p>The analysis also shows the least-cost electricity system by 2050 is dominated by solar and wind generation. Under the GenCost modelling assumptions, the lowest cost supply of electricity occurs at a 70% large-scale renewable share, rising to 80% when rooftop solar is included.</p>
-
-
-
-<p>“Any lower shares of renewables results in higher generation costs,” the report says, noting that in every pairing the renewable equivalent beats the fossil one.</p>
-
-
-
-<p>“For every majority level of fossil fuel generation modelled, an equivalent share of renewables was found to be lower cost,” it says.</p>
-
-
-
-<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="762" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-1024x762.png" alt="" class="wp-image-152787" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-1024x762.png 1024w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-300x223.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-768x571.png 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-1536x1143.png 1536w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-2048x1524.png 2048w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/2050-solar-and-wind-chart-1-260x193.png 260w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
-
-
-
-<p>The CSIRO said that delivering the lowest-cost electricity system in 2050 will require Australia&#8217;s solar and wind generation capacity to grow to about 2.6 times the current level of 24.1 GW. Achieving net zero emissions across the economy efficiently in 2050 would require approximately four times current solar and wind capacity.</p>
-
-
-
-<p>&#8220;Freeze renewables capacity at 2026 levels and generation costs in 2050 rise 8%,&#8221; the report says.</p>
-
-
-
-<p>While the draft report shows solar and wind dominate Australia’s cheapest electricity mix, the modelling indicates coal and gas could play a supporting role for renewables.</p>
-
-
-
-<p>The CSIRO stressed that “this is not sufficient evidence, however, to support the building of new baseload coal or gas.”</p>
-
-
-
-<p>The 2026-27 GenCost draft report is now open for consultation to 4 February 2027.</p>
-
-
-
-<p>CSIRO Director of Energy Dietmar Tourbier said that feedback will shape the final report due mid-2027.</p>
-
-
-
-<p>“Consultation is central to the GenCost process and the team values constructive feedback,” he said. “Stakeholder perspectives help strengthen the analysis and ensure the final report reflects the best available evidence for decision makers across the energy sector.”</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/csiro-confirms-renewables-provide-path-to-cheapest-electricity-grid/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>PowerPlus points finger at cheap imports for administration call</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/08/powerplus-points-finger-at-cheap-imports-for-administration-call/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/08/powerplus-points-finger-at-cheap-imports-for-administration-call/#respond</comments>
-		
-		<dc:creator><![CDATA[David Carroll]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 00:06:00 +0000</pubDate>
-				<category><![CDATA[Markets & Policy]]></category>
-		<category><![CDATA[Technology & Products]]></category>
-		<category><![CDATA[Batteries]]></category>
-		<category><![CDATA[Energy Storage]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19042</guid>
-
-					<description><![CDATA[Australian battery manufacturer PowerPlus Energy has been placed into voluntary administration with parent company PPK Group blaming the federal government’s Cheaper Home Battery rebate for flooding the market with cheap imports.]]></description>
-										<content:encoded><![CDATA[
-<p>Brisbane-headquartered investor PPK Group has confirmed that its battery manufacturer PowerPlus Energy (PPE) has been placed into voluntary administration after sales fell more than 55% due in part to a “surge of imported low-cost products.”</p>
-
-
-
-<p>In a statement, PPK said PowerPlus&#8217;s directors had taken the “difficult but unavoidable step” after a search of more than nine months for a merger, acquisition or a sale of the entire business proved unsuccessful and talks with the Melbourne-based manufacturer’s main secured lender broke down.</p>
-
-
-
-<p>Once those talks broke down, PPK said it could not fund the business further “with any real confidence that the funds would eventually be repaid in full,” leaving the PowerPlus board with “no practical alternative” but to place the company into voluntary administration.</p>
-
-
-
-<p>PPK, which took a 51% stake in PowerPlus in 2023 and lifted its holding to 75.4% earlier this year, blamed <a href="https://www.pv-magazine-australia.com/2025/12/15/bowen-commits-extra-5-billion-to-home-battery-subsidy/">changes</a> to the federal government’s Cheaper Home Batteries Program rebate scheme, that took effect in May this year, as the main cause of the problems.</p>
-
-
-
-<p>&#8220;In particular, the absence of support in the revised program for local manufacturers led to a further surge of imported low-cost products,&#8221; the company said.</p>
-
-
-
-<p>&#8220;As a result, PPE’s monthly sales since June 2026 have deteriorated by over 55%&nbsp;year-on-year.”</p>
-
-
-
-<p>&#8220;This sales weakness has continued through to November in the run-up to the ordinarily challenging Christmas trading months, with no significant improvement forecast until well into 2027.&#8221;</p>
-
-
-
-<p>PPK said when combined with the broader macroeconomic conditions and decrease in consumer sentiment, these market conditions have led to significant challenges which have impacted the entire local battery manufacturing sector.</p>
-
-
-
-<p>The collapse comes despite what PPK describes as a “comparatively strong FY26” in which PowerPlus returned a small operating profit.</p>
-
-
-
-<p>In April, PowerPlus secured a <a href="https://www.pv-magazine-australia.com/2026/04/22/powerplus-to-triple-battery-production-capability-with-arena-grant/">$2.3 million grant</a> from the Australian Renewable Energy Agency (ARENA) to semi-automate its battery module production line, part of a $6.7 million upgrade of its Melbourne facility aimed at tripling annual manufacturing capacity to 150 MWh.</p>
-
-
-
-<p>PowerPlus acknowledged that its decision will have a significant impact on its customers but noted that there are a number of parties that may look to provide ongoing support for some of <a href="https://www.pv-magazine-australia.com/2025/04/30/powerplus-presents-hybrid-inverter-and-battery-solution/">the company’s products</a> to “preserve the sovereign capability for battery module manufacturing.”</p>
-
-
-
-<p>PowerPlus is the latest local battery maker to fall over, with PPK noting a number of its competitors have gone into administration or liquidation, including Brisbane-headquartered RedEarth Energy Storage.</p>
-
-
-
-<p>RedEarth entered <a href="https://www.pv-magazine-australia.com/2026/10/06/administrators-seek-buyer-for-brisbane-based-battery-maker/">voluntary administration</a> in October citing “damaging levels” of competition from cheaper imported batteries.</p>
-
-
-
-<p>Queensland-based <a href="https://www.pv-magazine-australia.com/2024/09/25/65-million-boost-for-queensland-long-duration-battery-manufacturing-plant/">Energy Storage Industries</a> entered creditors&#8217; voluntary liquidation late last month, a week after United States-based partner <a href="https://pv-magazine-usa.com/2026/11/17/ess-tech-inc-shuts-down-ceases-operations-files-for-bankruptcy/">ESS Tech</a> ceased operations and filed for bankruptcy.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/powerplus-points-finger-at-cheap-imports-for-administration-call/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>All solar cell efficiencies at a glance – updated</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/08/all-solar-cell-efficiencies-at-a-glance-updated-5/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/08/all-solar-cell-efficiencies-at-a-glance-updated-5/#respond</comments>
-		
-		<dc:creator><![CDATA[Emiliano Bellini]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 22:53:00 +0000</pubDate>
-				<category><![CDATA[Research & Development]]></category>
-		<category><![CDATA[cells & modules]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19038</guid>
-
-					<description><![CDATA[The research group led by Professor Martin Green has published Version 69 of the solar cell efficiency tables. There are 21 new results reported in the new version.]]></description>
-										<content:encoded><![CDATA[
-<p>The international research group led by Professor Martin Green from the <a href="https://www.pv-magazine.com/2018/06/11/australian-solar-researcher-martin-green-awarded-global-energy-prize/">University of New South Wales</a> (UNSW) has published <a href="https://www.sciencedirect.com/science/article/pii/S254243512600437X">Version 69</a> of the “<a href="https://www.sciencedirect.com/science/article/pii/S254243512600437X">Solar Cell Efficiency Tables</a>” in <em>Joule</em>.</p>
-
-
-
-<p>The scientists said they have added 21 new results to the new tables since <a href="https://www.pv-magazine.com/2026/06/08/all-solar-cell-efficiencies-at-a-glance-updated-7/">June</a>.</p>
-
-
-
-<p>“One major new result in the most recent Version 69 is <a href="https://www.pv-magazine.com/2026/09/24/longi-sets-28-29-world-record-for-single-junction-silicon-solar-cell-efficiency/?utm_source=chatgpt.com">28.3% efficiency for a large 140 cm² silicon solar cell from Longi</a>, extending the company’s four-year domination of this high-efficiency cell category,” Green told <strong>pv magazine</strong>. “The cell has both positive (p-type) and negative (n-type) polarity contacts on the rear surface of the cell, avoiding the shading loss from having one polarity contact on the front surface. One notable feature is the use of high-temperature tunnel oxide passivated contact (TOPCon) technology for the n-type contact, while using a lower-temperature heterojunction (HJT) approach for the p-type contact. For a similar back-contact cell with TOPCon used for both polarity contacts, another record of 27.3% was reported for a cell again made by Longi, with 26.9% reported for a cell fabricated by Runergy New Energy Technology with a p-type top contact formed by boron diffusion and the rear n-type contact using TOPCon. Both these cells were measured on the most demanding total area basis, as opposed to the designated area basis used for the 28.3% cell.”</p>
-
-
-
-<p>“Exploiting the company’s high-efficiency cell capability, Longi also had 26.6% efficiency confirmed for a large 1.9 m² silicon solar module, with progress to above 27% to be reported in the next version of these tables,” Green went on to say.</p>
-
-
-
-<p>“In the emerging perovskite cell area, an efficiency of <a href="https://www.pv-magazine.com/2026/07/15/longi-sets-new-world-record-with-35-5-efficient-perovskite-silicon-tandem-cell/?utm_source=chatgpt.com">35.5% is reported for a 1 cm² perovskite/silicon stacked multijunction solar cell also fabricated by Longi</a>,” he added. “Longi’s capability in this area was again exploited at the module level with 31.6% efficiency reported for a 1,650 cm² multijunction cell module. For perovskite by itself, an efficiency of 24.35% is reported for a smaller 720 cm² submodule fabricated by <a href="https://www.pv-magazine.com/2025/12/05/chinese-pv-industry-brief-aiko-skyworth-pv-plan-5-gw-back-contact-solar-module-factory-in-guangxi/">Skyworth Solar</a>, with 29.6% reported for a 1,070 cm² module using a perovskite/perovskite cell stack fabricated by Nanjing University in conjunction with <a href="https://www.pv-magazine.com/2026/08/17/chinese-scientists-achieve-record-breaking-24-0-efficieny-for-meter-scale-perovskite-solar-modules/">Renshine Solar</a>. These results demonstrate that the challenge with perovskite cells lies no longer in improving efficiency but in improving operational lifetimes.</p>
-
-
-
-<p>“Another notable result is confirmation of a landmark 20.1% efficiency for a small 0.1 cm² organic cell. Good progress is also reported across a range of inorganic sulfide and selenide cells. Notable are 15.5% efficiency reported for a transparent 0.5 cm² wide-bandgap Cu(Ga,In)S₂ (CIGS) cell fabricated by the University of Luxembourg suitable for use in tandem cells and 16.2% efficiency for a 1 cm² CIGS/silicon cell stack fabricated again by Longi, the first such result reported in the tables,” Green said.</p>
-
-
-
-<p>Among the other notable results in crystalline silicon photovoltaics, Maxwell achieved an efficiency of 26.8% for a p-type heterojunction solar cell.</p>
-
-
-
-<p>In thin-film photovoltaics, the Chinese Academy of Sciences (CAS), which <a href="https://www.pv-magazine.com/2026/02/27/chinese-academy-of-sciences-achieves-world-record-efficiency-of-15-45-for-kesterite-solar-cell/?utm_source=chatgpt.com">earlier this year reported a record efficiency of 15.45% for a kesterite solar cell</a>, achieved efficiencies of 14.8% and 14.0% for a kesterite cell and minimodule, respectively. The Hong Kong University of Science and Technology (Guangzhou) reported 13.2% efficiency for a pure-sulfide CZTS cell and 13.6% for a smaller CZTS device developed in collaboration with the University of New South Wales (UNSW).</p>
-
-
-
-<p>In organic photovoltaics, ChasingLight Technology reached 16.1% efficiency for a submodule. The record organic cell highlighted by Green was developed by China’s National Center for Nanoscience and Technology in collaboration with HyperPV.</p>
-
-
-
-<p>In high-bandgap photovoltaics, the Hong Kong University of Science and Technology (Guangzhou) achieved 13.0% efficiency for a silver-alloyed CZTS solar cell with a bandgap of 1.70 eV.</p>
-
-
-
-<p>In tandem photovoltaics, the Korea Institute of Energy Research (KIER) achieved <a href="https://www.pv-magazine.com/2026/09/02/korean-researchers-achieve-world-record-26-7-efficiency-for-sub-1-cm%C2%B2-perovskite-cigs-tandem-solar-cell/?utm_source=chatgpt.com">26.7% efficiency for a small-area perovskite-CIGS tandem solar cell</a>.</p>
-
-
-
-<p>At the module level, Runergy and Maxeon achieved efficiencies of 25.9% and 25.5% for TOPCon and back-contact solar modules, respectively.</p>
-
-
-
-<p><a href="https://www.pv-magazine.com/2026/06/08/all-solar-cell-efficiencies-at-a-glance-updated-7/?utm_source=chatgpt.com">Version 68</a> reported 21 new results. Notable achievements include record efficiencies of <a href="https://www.pv-magazine.com/2026/04/28/longi-announces-world-record-efficiency-of-28-13-for-silicon-solar-cell/?utm_source=chatgpt.com">28.1% for a large-area crystalline silicon solar cell and 26.4% for a silicon module</a>, both developed by Longi. Single-junction perovskite solar cells reached 28.0% efficiency, courtesy of researchers at Hainan University, while Longi’s perovskite-silicon tandem cells and modules achieved efficiencies of up to 35.2% and 31.4%, respectively.</p>
-
-
-
-<p><a href="https://www.pv-magazine.com/2025/12/19/all-solar-cell-efficiencies-at-a-glance-delayed/">Version 67</a> presented 17 new efficiency results.One of the most representative was a 27.9%-efficient interdigitated-back-contact (IBC) device developed by Longi, which received validation by Germany’s Institute für Solarenergieforschung (ISFH).</p>
-
-
-
-<p>In <a href="https://www.pv-magazine.com/2025/05/27/all-solar-cell-efficiencies-at-a-glance-updated-5/?utm_source=dlvr.it&amp;utm_medium=linkedin">Version 66</a> of the tables, the team presented 21 new results, including the then <a href="https://www.pv-magazine.com/2025/04/14/longi-claims-worlds-highest-efficiency-for-silicon-solar-cells/">record efficiency of 27.81% achieved by Chinese manufacturer Longi</a> for its hybrid interdigitated back contact (HIBC) crystalline silicon solar cell.</p>
-
-
-
-<p>In&nbsp;<a href="https://www.pv-magazine.com/2024/11/21/all-solar-cell-efficiencies-at-a-glance-updated-4/">Version 65</a>, the researchers added 17 new results.</p>
-
-
-
-<p>The group has seen major improvements in all cell categories since 1993, when the tables were first published. It ncludes scientists from the&nbsp;<a href="https://www.pv-magazine.com/2019/03/27/european-researchers-seek-standard-to-assess-short-circuit-current-temperature-of-pv-devices/">European Commission Joint Research Centre</a>, Germany’s&nbsp;<a href="https://www.pv-magazine.com/2021/06/29/fraunhofer-ise-unveils-68-9-efficient-iii-v-solar-cell-for-laser-energy-transmission-systems/">Fraunhofer Institute for Solar Energy Systems</a>&nbsp;and the&nbsp;<a href="https://www.pv-magazine.com/2018/02/07/germanys-isfh-announces-26-1-efficiency-for-p-type-crystalline-cells/">Institute for Solar Energy Research</a>&nbsp;(ISFH), Japan’s&nbsp;<a href="https://www.pv-magazine.com/2020/10/06/improving-outdoor-i-v-curve-measurements-with-pv-module-irradiance-sensors/">National Institute of Advanced Industrial Science and Technology</a>, and the US&nbsp;<a href="https://www.pv-magazine.com/2020/10/30/nrels-performance-ratio-method-applied-to-thousands-of-pv-systems/">National Renewable Energy Laboratory</a>.</p>
-
-
-
-<p><strong><a href="https://www.pv-magazine.com/">From pv magazine Global</a></strong></p>
-
-
-
-<p></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/08/all-solar-cell-efficiencies-at-a-glance-updated-5/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
