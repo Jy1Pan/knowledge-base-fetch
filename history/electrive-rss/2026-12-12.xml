@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/" >
+
+<channel>
+	<title>electrive.com</title>
+	<atom:link href="https://www.electrive.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.electrive.com</link>
+	<description>the industry&#039;s leading emobility media</description>
+	<lastBuildDate>Fri, 11 Dec 2026 15:25:19 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.electrive.com/media/2023/09/cropped-electrive-reduced-logo-800x800px-180x180.png</url>
+	<title>electrive.com</title>
+	<link>https://www.electrive.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Ionity introduces Plug &#038; Charge Direct in Austria</title>
+		<link>https://www.electrive.com/2026/12/12/ionity-introduces-plug-charge-direct-in-austria/</link>
+					<comments>https://www.electrive.com/2026/12/12/ionity-introduces-plug-charge-direct-in-austria/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[Infrastructure]]></category>
+		<category><![CDATA[Austria]]></category>
+		<category><![CDATA[BMW]]></category>
+		<category><![CDATA[CCS]]></category>
+		<category><![CDATA[CHAdeMO]]></category>
+		<category><![CDATA[Charging Stations]]></category>
+		<category><![CDATA[HPC]]></category>
+		<category><![CDATA[Hubject]]></category>
+		<category><![CDATA[IONITY]]></category>
+		<category><![CDATA[Plug And Charge]]></category>
+		<category><![CDATA[Type 2]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328730</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202612-ionity-plug-and-charge-osterreich-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Ionity führt Plug&amp;Charge Direct in Österreich ein" style="margin-bottom: 15px;" decoding="async" fetchpriority="high" loading="eager" title="202612 ionity plug and charge osterreich"></div>Hubject, Ionity, and the BMW Group have launched a pilot project for Plug&Charge Direct in Austria. Drivers of compatible BMW and Mini electric cars can charge at around 250 fast-charging points from Ionity and pay automatically via credit card.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/12/ionity-introduces-plug-charge-direct-in-austria/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>ORNL and BorgWarner develop brushless, magnet-free electric motor</title>
+		<link>https://www.electrive.com/2026/12/12/ornl-and-borgwarner-develop-brushless-magnet-free-electric-motor/</link>
+					<comments>https://www.electrive.com/2026/12/12/ornl-and-borgwarner-develop-brushless-magnet-free-electric-motor/#respond</comments>
+		
+		<dc:creator><![CDATA[Florian Treiss]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[BorgWarner]]></category>
+		<category><![CDATA[Drives]]></category>
+		<category><![CDATA[EESM]]></category>
+		<category><![CDATA[North America]]></category>
+		<category><![CDATA[Oak Ridge National Laboratory]]></category>
+		<category><![CDATA[USA]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328718</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/ornl-borgwarner-antrieb-elektromotor-magnetfrei-eesm-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Ornl borgwarner antrieb elektromotor magnetfrei eesm" style="margin-bottom: 15px;" decoding="async" loading="eager" title="ornl borgwarner antrieb elektromotor magnetfrei eesm"></div>The Oak Ridge National Laboratory and BorgWarner have developed an electric motor that operates without permanent magnets or mechanical brushes. The technology could reduce dependence on rare earth materials while eliminating a weakness of conventional externally excited synchronous motors (EESM). However, the underlying principle is not new: BMW and Renault already use electrically excited synchronous machines.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/12/ornl-and-borgwarner-develop-brushless-magnet-free-electric-motor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>VW plant in Dresden to develop its own chips for software-defined vehicles</title>
+		<link>https://www.electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles/</link>
+					<comments>https://www.electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[Dresden]]></category>
+		<category><![CDATA[Germany]]></category>
+		<category><![CDATA[Semiconductor]]></category>
+		<category><![CDATA[System on Chips]]></category>
+		<category><![CDATA[Volkswagen]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328816</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/volkswagen-chips-entwicklung-lambda-51-2026-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Volkswagen chips entwicklung lambda" style="margin-bottom: 15px;" decoding="async" loading="eager" title="volkswagen chips entwicklung lambda 51 2026"></div>The Volkswagen Group wants to develop its own family of System-on-Chips for software-defined vehicles together with international technology partners. The research and development of the chips, called Lambda 51°, will be located at the Gläserne Manufaktur in Dresden.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>India: Switch Mobility secures an order for 593 electric buses</title>
+		<link>https://www.electrive.com/2026/12/11/india-switch-mobility-secures-an-order-for-593-electric-buses/</link>
+					<comments>https://www.electrive.com/2026/12/11/india-switch-mobility-secures-an-order-for-593-electric-buses/#respond</comments>
+		
+		<dc:creator><![CDATA[Sagar Parikh]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 15:30:00 +0000</pubDate>
+				<category><![CDATA[Commercial Vehicles]]></category>
+		<category><![CDATA[Electric buses]]></category>
+		<category><![CDATA[India]]></category>
+		<category><![CDATA[Switch Mobility]]></category>
+		<category><![CDATA[Switch Mobility EiV9]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328810</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/auto-2026-01-49-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Auto" style="margin-bottom: 15px;" decoding="async" loading="eager" title="auto 2026 01 49"></div>Indian conglomerate Hinduja Group-owned electric commercial vehicle manufacturer Switch Mobility has secured a new order for 593 electric buses from Hyderabad, Telangana-based Sai Green Projects. The latter will deploy the buses under the Ministry of Housing and Urban Affairs (MoHUA)'s PM E-Bus Sewa Scheme.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/india-switch-mobility-secures-an-order-for-593-electric-buses/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Subaru to offer UK EV buyers up to 10 years of warranty cover</title>
+		<link>https://www.electrive.com/2026/12/11/subaru-to-offer-uk-ev-buyers-up-to-10-years-of-warranty-cover/</link>
+					<comments>https://www.electrive.com/2026/12/11/subaru-to-offer-uk-ev-buyers-up-to-10-years-of-warranty-cover/#respond</comments>
+		
+		<dc:creator><![CDATA[Ciarán Daly]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[E-Outback]]></category>
+		<category><![CDATA[Subaru]]></category>
+		<category><![CDATA[UK]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328805</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/auto-2026-01-48-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Auto" style="margin-bottom: 15px;" decoding="async" loading="eager" title="auto 2026 01 48"></div>UK buyers of Subaru's forthcoming electric cars will soon be able to extend their warranty protection for up to ten years thanks to a new scheme launching alongside the E-Outback in January 2027. The programme, called Safe10, is based on a service-activated warranty rather than a fixed period of cover included with every new vehicle. ]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/subaru-to-offer-uk-ev-buyers-up-to-10-years-of-warranty-cover/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>VW UK cuts ID.7 prices by up to £5,750, swerving added EV taxes</title>
+		<link>https://www.electrive.com/2026/12/11/vw-uk-cuts-id-7-prices-by-up-to-5750-swerving-added-ev-taxes/</link>
+					<comments>https://www.electrive.com/2026/12/11/vw-uk-cuts-id-7-prices-by-up-to-5750-swerving-added-ev-taxes/#respond</comments>
+		
+		<dc:creator><![CDATA[Ciarán Daly]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 14:30:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[ID.7]]></category>
+		<category><![CDATA[UK]]></category>
+		<category><![CDATA[Volkswagen]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328797</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/auto-2026-01-47-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Auto" style="margin-bottom: 15px;" decoding="async" loading="eager" title="auto 2026 01 47"></div>Volkswagen has slashed prices across its ID.7 and ID.7 Tourer ranges by up to £5,750, thus bringing four of the six variants below the UK's £50,000 Expensive Car Supplement (ECS) threshold for electric cars. It means that qualifying buyers could potentially avoid £2,200 in additional vehicle tax over five years. ]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/vw-uk-cuts-id-7-prices-by-up-to-5750-swerving-added-ev-taxes/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Iveco delivers 30 new battery-electric trucks to Spanish logistics firm Ferquiastur</title>
+		<link>https://www.electrive.com/2026/12/11/iveco-delivers-30-new-battery-electric-trucks-to-spanish-logistics-firm-ferquiastur/</link>
+					<comments>https://www.electrive.com/2026/12/11/iveco-delivers-30-new-battery-electric-trucks-to-spanish-logistics-firm-ferquiastur/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Fleet]]></category>
+		<category><![CDATA[Electric trucks]]></category>
+		<category><![CDATA[Iveco]]></category>
+		<category><![CDATA[Iveco S-eWay]]></category>
+		<category><![CDATA[Spain]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328722</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/iveco-s-eway-electric-heavy-duty-truck-2026-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Iveco s eway electric heavy duty truck" style="margin-bottom: 15px;" decoding="async" loading="eager" title="iveco s eway electric heavy duty truck 2026"></div>Spanish transport company Ferquiastur is expanding its fleet with 30 Iveco S-eWay heavy-duty trucks. Ten vehicles have already been delivered, with the remaining twenty soon set to follow in the coming months.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/iveco-delivers-30-new-battery-electric-trucks-to-spanish-logistics-firm-ferquiastur/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Researchers increase energy density of solid-state lithium-sulphur batteries</title>
+		<link>https://www.electrive.com/2026/12/11/researchers-increase-energy-density-of-solid-state-lithium-sulphur-batteries/</link>
+					<comments>https://www.electrive.com/2026/12/11/researchers-increase-energy-density-of-solid-state-lithium-sulphur-batteries/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 13:29:12 +0000</pubDate>
+				<category><![CDATA[Battery]]></category>
+		<category><![CDATA[battery cells]]></category>
+		<category><![CDATA[Battery research]]></category>
+		<category><![CDATA[Cathode]]></category>
+		<category><![CDATA[cobalt]]></category>
+		<category><![CDATA[Lithium-sulfur]]></category>
+		<category><![CDATA[Nickel]]></category>
+		<category><![CDATA[Solid-state]]></category>
+		<category><![CDATA[Stanford-University]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328714</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202612-stanford-university-battery-lithiumsulfur-lab-shot-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Stanford-Forscher optimieren die Kathode von Lithium-Schwefel-Feststoffbatterien. Energiedichten von 500 Wh/kg könnten möglich sein." style="margin-bottom: 15px;" decoding="async" loading="eager" title="202612 stanford university battery lithiumsulfur lab shot"></div>A research team from Stanford University and the SLAC National Accelerator Laboratory has increased the usable energy of an experimental lithium-sulphur solid-state battery by around 25 per cent versus to comparable research approaches.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/researchers-increase-energy-density-of-solid-state-lithium-sulphur-batteries/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>GM to use brake heat for EV cabin heating</title>
+		<link>https://www.electrive.com/2026/12/11/gm-to-use-brake-heat-for-ev-cabin-heating/</link>
+					<comments>https://www.electrive.com/2026/12/11/gm-to-use-brake-heat-for-ev-cabin-heating/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 12:15:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[Drives]]></category>
+		<category><![CDATA[General Motors]]></category>
+		<category><![CDATA[Patent]]></category>
+		<category><![CDATA[Range Forecast]]></category>
+		<category><![CDATA[Regeneration]]></category>
+		<category><![CDATA[thermal management]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328720</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202612-gm-patentanmeldung-reichweitenverlust-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Bremswärme wird in den Fahrzeuginnenraum geleitet." style="margin-bottom: 15px;" decoding="async" loading="eager" title="202612 gm patentanmeldung reichweitenverlust"></div>General Motors has filed a patent for a process that uses the waste heat from mechanical brakes to heat the interiors of electric cars. The US automaker aims to reduce the electricity demand of the cabin heater at low outside temperatures.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/gm-to-use-brake-heat-for-ev-cabin-heating/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Electric motorcycle manufacturer LiveWire files for bankruptcy</title>
+		<link>https://www.electrive.com/2026/12/11/electric-motorcycle-manufacturer-livewire-files-for-bankruptcy/</link>
+					<comments>https://www.electrive.com/2026/12/11/electric-motorcycle-manufacturer-livewire-files-for-bankruptcy/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate>
+				<category><![CDATA[Two-Wheeler]]></category>
+		<category><![CDATA[Data]]></category>
+		<category><![CDATA[Electric motorcycles]]></category>
+		<category><![CDATA[Harley-Davidson]]></category>
+		<category><![CDATA[insolvency]]></category>
+		<category><![CDATA[LiveWire]]></category>
+		<category><![CDATA[North America]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328709</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202512-livewire-e-motorrad-harley-davidson-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="LiveWire beantragt Gläubigerschutz nach Chapter 11. Harley-Davidson will Teile des Elektromotorradherstellers übernehmen." style="margin-bottom: 15px;" decoding="async" loading="eager" title="202512 livewire e motorrad harley davidson"></div>LiveWire, the electric motorcycle manufacturer spun off from Harley-Davidson, has filed for Chapter 11 bankruptcy protection in the US. Business operations are to continue for the time being while the company seeks to sell nearly all of its assets.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/electric-motorcycle-manufacturer-livewire-files-for-bankruptcy/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>China: record 2 million BEVs and PHEVs sold in a single month</title>
+		<link>https://www.electrive.com/2026/12/11/china-record-2-million-bevs-and-phevs-sold-in-a-single-month/</link>
+					<comments>https://www.electrive.com/2026/12/11/china-record-2-million-bevs-and-phevs-sold-in-a-single-month/#comments</comments>
+		
+		<dc:creator><![CDATA[Florian Treiss]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[Data]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[CAAM]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[PHEV]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328715</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/09/li-auto-li-i9-china-2026-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Li auto li i9 china" style="margin-bottom: 15px;" decoding="async" loading="eager" title="li auto li i9 china 2026"></div>Sales of New Energy Vehicles (NEVs) - i.e., electric cars and plug-in hybrids - manufactured in China reached a new record in November. For the first time, sales exceeded 2 million units in a single month. This was once again supported by a strong export business.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/11/china-record-2-million-bevs-and-phevs-sold-in-a-single-month/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Vietnam: TMT Group and Grab partner to deploy 5,000 electric taxis</title>
+		<link>https://www.electrive.com/2026/12/10/vietnam-tmt-group-and-grab-partner-to-deploy-5000-electric-taxis/</link>
+					<comments>https://www.electrive.com/2026/12/10/vietnam-tmt-group-and-grab-partner-to-deploy-5000-electric-taxis/#respond</comments>
+		
+		<dc:creator><![CDATA[Sagar Parikh]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 19:30:00 +0000</pubDate>
+				<category><![CDATA[Commercial Vehicles]]></category>
+		<category><![CDATA[Asia]]></category>
+		<category><![CDATA[Grab]]></category>
+		<category><![CDATA[Taxis]]></category>
+		<category><![CDATA[TMT Group]]></category>
+		<category><![CDATA[Vietnam]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328692</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/auto-2026-01-46-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Auto" style="margin-bottom: 15px;" decoding="async" loading="eager" title="auto 2026 01 46"></div>Vietnamese company TMT Group has partnered with Grab to deploy 5,000 electric taxis on the latter's ride-hailing platform in the country. The two companies plan to offer incentives and provide technical support to encourage Grab drivers to switch to EVs.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/vietnam-tmt-group-and-grab-partner-to-deploy-5000-electric-taxis/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>BYD brings Flash Charging to Norway</title>
+		<link>https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/</link>
+					<comments>https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 19:00:00 +0000</pubDate>
+				<category><![CDATA[Infrastructure]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[BYD]]></category>
+		<category><![CDATA[Charging Stations]]></category>
+		<category><![CDATA[Kople]]></category>
+		<category><![CDATA[Norway]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328561</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/byd-flash-charger-2026-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Byd flash charger" style="margin-bottom: 15px;" decoding="async" loading="eager" title="byd flash charger 2026"></div>BYD is bringing its Flash Charging fast-charging technology with up to 1,500 kW of charging power to Norway through a partnership with charging infrastructure operator Kople. The first site, located on the E6, is already under installation, and commissioning is expected within a few weeks.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Honda appoints youngest CEO in over 50 years</title>
+		<link>https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/</link>
+					<comments>https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:30:00 +0000</pubDate>
+				<category><![CDATA[People]]></category>
+		<category><![CDATA[career]]></category>
+		<category><![CDATA[Honda]]></category>
+		<category><![CDATA[Mahito Shikama]]></category>
+		<category><![CDATA[Toshihiro Mibe]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328651</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/honda-symbolbild-2026-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Honda symbolbild" style="margin-bottom: 15px;" decoding="async" loading="eager" title="honda symbolbild 2026"></div>Honda appoints 49-year-old Mahito Shikama as its new president, succeeding current CEO Toshihiro Mibe. The leadership change will take place in April 2027. Previously, the company had to manage significant losses and challenging market conditions.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Eve Energy unveils 100C battery cell for motorsports</title>
+		<link>https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/</link>
+					<comments>https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/#comments</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+				<category><![CDATA[Battery]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[battery cells]]></category>
+		<category><![CDATA[EVE Energy]]></category>
+		<category><![CDATA[Motorsports]]></category>
+		<category><![CDATA[Solid-state]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328595</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202612-eve-energy-e-motorsport-batterie-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Eve Energy hat eine Batteriezelle für den Motorsport vorgestellt, die Lade- und Entladeraten von mehr als 100C erreichen soll." style="margin-bottom: 15px;" decoding="async" loading="eager" title="202612 eve energy e motorsport batterie"></div>Chinese battery manufacturer Eve Energy has unveiled a battery cell specifically developed for motorsport, which is said to enable charge and discharge rates of over 100C. Theoretically, this would allow the cell to be fully charged in just 36 seconds.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>BMW shares insights into Gen6 battery development</title>
+		<link>https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/</link>
+					<comments>https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 17:30:00 +0000</pubDate>
+				<category><![CDATA[Battery]]></category>
+		<category><![CDATA[Assembly]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[battery cells]]></category>
+		<category><![CDATA[Battery production]]></category>
+		<category><![CDATA[BMW]]></category>
+		<category><![CDATA[cobalt]]></category>
+		<category><![CDATA[Lithium]]></category>
+		<category><![CDATA[Manganese]]></category>
+		<category><![CDATA[Munich]]></category>
+		<category><![CDATA[Nickel]]></category>
+		<category><![CDATA[NMC]]></category>
+		<category><![CDATA[Solid-state]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328559</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202612-bmw-gen6-batterie-fertigung-munchen-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="BMW gibt Einblicke in die Entwicklung seiner Gen6-Hochvoltbatterien mit Rundzellen und einer Energiedichte von bis zu 765 Wh/l." style="margin-bottom: 15px;" decoding="async" loading="eager" title="202612 bmw gen6 batterie fertigung munchen"></div>BMW has released new details about the development of its sixth-generation high-voltage batteries. The in-house developed round cells achieve a volumetric energy density of up to 765 Wh/l, depending on the cell format.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Subaru E-Outback test drive: from tarmac to trails</title>
+		<link>https://www.electrive.com/2026/12/10/subaru-e-outback-test-drive-from-tarmac-to-trails/</link>
+					<comments>https://www.electrive.com/2026/12/10/subaru-e-outback-test-drive-from-tarmac-to-trails/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[Outback]]></category>
+		<category><![CDATA[Review]]></category>
+		<category><![CDATA[Subaru]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=324345</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/10/subaru-e-outback-2026-gelaende-07-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Subaru e outback gelaende" style="margin-bottom: 15px;" decoding="async" loading="eager" title="subaru e outback 2026 gelaende 07"></div>The Subaru e-Outback has a clear mission: to remain true to the brand's roots, despite swapping its boxer engine for an electric powertrain and sharing much of its underpinnings with Toyota. The development team not only looked to the future with the e-Outback but also to the past, ensuring the virtues of yesteryear were not lost from sight. All-wheel drive is a must here, but is the e-Outback more than just a crossover with a Subaru badge?]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/subaru-e-outback-test-drive-from-tarmac-to-trails/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>German government aims to simplify autonomous driving for regular operations</title>
+		<link>https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/</link>
+					<comments>https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
+				<category><![CDATA[Autonomous Driving]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[autonomous driving]]></category>
+		<category><![CDATA[BMV]]></category>
+		<category><![CDATA[Draft Law]]></category>
+		<category><![CDATA[Federal Government]]></category>
+		<category><![CDATA[KBA]]></category>
+		<category><![CDATA[Steffen Bilger]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328547</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202612-bmv-autonomes-fahren-level-4-400x267.png" class="attachment-medium size-medium wp-post-image" alt="Das Bundesverkehrsministerium plant einen begleiteten Regelbetrieb für autonome Fahrzeuge und einfachere Genehmigungsverfahren." style="margin-bottom: 15px;" decoding="async" loading="eager" title="202612 bmv autonomes fahren level 4"></div>The German Federal Ministry of Transport has presented key points for reforming the legal framework for autonomous driving. With a new operational level, autonomous vehicles could be commercially deployed even before meeting the technical requirements for fully driverless operation.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Rivian unveils D2 robotaxi for Uber</title>
+		<link>https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/</link>
+					<comments>https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 16:00:56 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[Autonomous Driving]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[California]]></category>
+		<category><![CDATA[Palo Alto]]></category>
+		<category><![CDATA[Rivian Automotive]]></category>
+		<category><![CDATA[Robotaxi]]></category>
+		<category><![CDATA[Uber]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328587</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/202612-rivian-uber-robotaxi-400x267.png" class="attachment-medium size-medium wp-post-image" alt="Rivian stellt mit dem D2 ein auf dem R2 basierendes Robotaxi vor, das ab 2028 exklusiv für Uber eingesetzt werden soll." style="margin-bottom: 15px;" decoding="async" loading="eager" title="202612 rivian uber robotaxi"></div>US electric vehicle manufacturer Rivian has unveiled the D2, an electric vehicle specifically designed for autonomous ride-hailing services. Based on the R2 SUV, the robotaxi features an integrated LiDAR sensor, automatically closing doors, and an interior tailored for commercial use.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Cyberattack on LG Energy Solution raises questions about centralised plant control</title>
+		<link>https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/</link>
+					<comments>https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Battery]]></category>
+		<category><![CDATA[Battery production]]></category>
+		<category><![CDATA[Data Security]]></category>
+		<category><![CDATA[LG Energy Solution]]></category>
+		<category><![CDATA[South Korea]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328556</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/01/lges-plant-nanjing-china-400x267.jpeg" class="attachment-medium size-medium wp-post-image" alt="Lges plant nanjing china" style="margin-bottom: 15px;" decoding="async" loading="eager" title="lges plant nanjing china"></div>LG Energy Solution (LGES) has resumed operations at almost all of its plants following a cyberattack. The incident has now sparked a security debate, as centralised control models like those used by LGES create globally uniform standards but also increase the risk of widespread outages.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>EU states postpone decision on relaxing combustion engine phase-out</title>
+		<link>https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/</link>
+					<comments>https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/#respond</comments>
+		
+		<dc:creator><![CDATA[Florian Treiss]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 14:30:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[CO2]]></category>
+		<category><![CDATA[Combustion Ban]]></category>
+		<category><![CDATA[EU]]></category>
+		<category><![CDATA[EU Commission]]></category>
+		<category><![CDATA[German Environmental Aid]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Jürgen Resch]]></category>
+		<category><![CDATA[Made in Europe]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328604</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/auspuff-verbrenner-co2-symbolbild-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Auspuff verbrenner co2 symbolbild" style="margin-bottom: 15px;" decoding="async" loading="eager" title="auspuff verbrenner co2 symbolbild"></div>On Wednesday, EU member states once again failed to agree on a common position regarding the planned relaxation of the so-called combustion engine ban. The Irish EU Council Presidency will make another attempt to reach an agreement on December 16.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Audi Q4 successor: dispute over commitments for Zwickau and Neckarsulm</title>
+		<link>https://www.electrive.com/2026/12/10/audi-q4-successor-dispute-over-commitments-for-zwickau-and-neckarsulm/</link>
+					<comments>https://www.electrive.com/2026/12/10/audi-q4-successor-dispute-over-commitments-for-zwickau-and-neckarsulm/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[Audi]]></category>
+		<category><![CDATA[Neckarsulm]]></category>
+		<category><![CDATA[Q4 e-tron]]></category>
+		<category><![CDATA[Volkswagen]]></category>
+		<category><![CDATA[Zwickau]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328533</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2023/09/audi-q4-e-tron-produktion-production-zwickau-min-e1697099714738-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Audi q4 e tron produktion production zwickau min e" style="margin-bottom: 15px;" decoding="async" loading="eager" title="audi q4 e tron produktion production zwickau min e1697099714738"></div>IG Metall Zwickau has strongly criticised a decision made by the Audi AG supervisory board. The workers' representatives accuse the supervisory board of having promised future production of the Audi Q4 successor model to both the VW plant in Zwickau and the Audi site in Neckarsulm.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/audi-q4-successor-dispute-over-commitments-for-zwickau-and-neckarsulm/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Solaris secures order for 26 electric buses from Los Angeles</title>
+		<link>https://www.electrive.com/2026/12/10/solaris-secures-order-for-26-electric-buses-from-los-angeles/</link>
+					<comments>https://www.electrive.com/2026/12/10/solaris-secures-order-for-26-electric-buses-from-los-angeles/#respond</comments>
+		
+		<dc:creator><![CDATA[Florian Treiss]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 12:30:00 +0000</pubDate>
+				<category><![CDATA[Commercial Vehicles]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[CAF]]></category>
+		<category><![CDATA[Electric buses]]></category>
+		<category><![CDATA[Los Angeles]]></category>
+		<category><![CDATA[Metro LA]]></category>
+		<category><![CDATA[North America]]></category>
+		<category><![CDATA[Public Transport]]></category>
+		<category><![CDATA[Solaris]]></category>
+		<category><![CDATA[Urbino 40 Electric]]></category>
+		<category><![CDATA[USA]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328549</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/solaris-urbino-40-electric-messestand-apta-chicago-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Solaris urbino electric messestand apta chicago" style="margin-bottom: 15px;" decoding="async" loading="eager" title="solaris urbino 40 electric messestand apta chicago"></div>Polish bus manufacturer Solaris is further expanding its presence in North America. Another US metropolis, Los Angeles, has now opted for the company's electric buses. The Los Angeles County Metropolitan Transportation Authority (LA Metro) has ordered 26 units of the Solaris Urbino 40 electric.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/solaris-secures-order-for-26-electric-buses-from-los-angeles/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Must the electric truck wait for grid expansion?</title>
+		<link>https://www.electrive.com/2026/12/10/must-the-electric-truck-wait-for-grid-expansion/</link>
+					<comments>https://www.electrive.com/2026/12/10/must-the-electric-truck-wait-for-grid-expansion/#respond</comments>
+		
+		<dc:creator><![CDATA[Jasmin Apitzsch-Krause]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Infrastructure]]></category>
+		<category><![CDATA[Charging Stations]]></category>
+		<category><![CDATA[Data]]></category>
+		<category><![CDATA[DC]]></category>
+		<category><![CDATA[Electric trucks]]></category>
+		<category><![CDATA[EU]]></category>
+		<category><![CDATA[MCS]]></category>
+		<category><![CDATA[Milence]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328489</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/04/milence-ladepark-kassel-e-lkw-peter-schwierz-2026-3-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Milence ladepark kassel e lkw peter schwierz" style="margin-bottom: 15px;" decoding="async" loading="eager" title="milence ladepark kassel e lkw peter schwierz 2026 3"></div>While electric trucks are advancing rapidly in terms of technology, the expansion of the required power grids often takes years. But does every new charging park necessarily have to wait for additional grid capacity? A whitepaper by Milence shows the potential of existing power grids - and why the allocation practice for grid connections must also change.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/must-the-electric-truck-wait-for-grid-expansion/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>US House of Representatives votes for sweeping ban on Chinese cars</title>
+		<link>https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/</link>
+					<comments>https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/#respond</comments>
+		
+		<dc:creator><![CDATA[Florian Treiss]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[BAIC]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[Geely]]></category>
+		<category><![CDATA[Mercedes Benz]]></category>
+		<category><![CDATA[Polestar]]></category>
+		<category><![CDATA[USA]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328555</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2024/06/zeekr-001-produktion-production-china-2024-01-min-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Zeekr produktion production china min" style="margin-bottom: 15px;" decoding="async" loading="eager" title="zeekr 001 produktion production china 2024 01 min"></div>The US Congress aims to permanently exclude vehicles with ties to China, Russia, Iran and North Korea from the American market. A corresponding bill has passed the House of Representatives, potentially affecting Mercedes-Benz's US operations due to its major Chinese shareholders. However, Senate approval is still pending.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Daimler Truck concludes practical trials of GenH2 hydrogen truck</title>
+		<link>https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/</link>
+					<comments>https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/#comments</comments>
+		
+		<dc:creator><![CDATA[Florian Treiss]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 11:07:43 +0000</pubDate>
+				<category><![CDATA[Commercial Vehicles]]></category>
+		<category><![CDATA[Fuel Cell]]></category>
+		<category><![CDATA[Background]]></category>
+		<category><![CDATA[Daimler Truck]]></category>
+		<category><![CDATA[DHL]]></category>
+		<category><![CDATA[Electric trucks]]></category>
+		<category><![CDATA[FCEV]]></category>
+		<category><![CDATA[GenH2 Truck]]></category>
+		<category><![CDATA[Hornbach]]></category>
+		<category><![CDATA[Hydrogen]]></category>
+		<category><![CDATA[Linde]]></category>
+		<category><![CDATA[Reber Logistics]]></category>
+		<category><![CDATA[Rhenus]]></category>
+		<category><![CDATA[Teva]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328532</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/mercedes-benz-genh2-truck-daimler-truck-wasserstoff-lkw-brennstoffzelle-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Fünf Wasserstoff-Lkw vom Typ Mercedes-Benz GenH2 Truck" style="margin-bottom: 15px;" decoding="async" loading="eager" title="mercedes benz genh2 truck daimler truck wasserstoff lkw brennstoffzelle"></div>Daimler Truck has concluded customer trials of its hydrogen-powered Mercedes-Benz GenH2 Truck. While the manufacturer is drawing conclusions from the practical tests, it emphasises that this does not mark the end for hydrogen trucks. The NextGenH2 Truck, the second generation of the fuel cell-powered tractor unit, is already in the pipeline.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Fortescue expands electric fleet with a thousand electric utility vehicles</title>
+		<link>https://www.electrive.com/2026/12/09/fortescue-expands-electric-fleet-with-a-thousand-electric-utility-vehicles/</link>
+					<comments>https://www.electrive.com/2026/12/09/fortescue-expands-electric-fleet-with-a-thousand-electric-utility-vehicles/#comments</comments>
+		
+		<dc:creator><![CDATA[Carrie Hampel]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 17:30:00 +0000</pubDate>
+				<category><![CDATA[Fleet]]></category>
+		<category><![CDATA[Off-Highway]]></category>
+		<category><![CDATA[Electric buses]]></category>
+		<category><![CDATA[Electric Pickups]]></category>
+		<category><![CDATA[fortescue]]></category>
+		<category><![CDATA[Hilux]]></category>
+		<category><![CDATA[mining]]></category>
+		<category><![CDATA[Western Australia]]></category>
+		<category><![CDATA[Yutong]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328486</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/fortescue-hilux-ute-screenshot-1200x800px-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Fortescue hilux ute screenshot 1200x800px" style="margin-bottom: 15px;" decoding="async" loading="eager" title="fortescue hilux ute screenshot 1200x800px"></div>Australian mining magnate Fortescue has announced the purchase of 1000 Toyota Hilux electric vehicles for operations at its giant Pilbara iron ore mines in Western Australia. The mining giant has also trialed a Yutong electric bus for worker transport to the remote site and adapted the bus to its operations in the harsh outback environment.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/09/fortescue-expands-electric-fleet-with-a-thousand-electric-utility-vehicles/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Mercedes patents simulated backfires for EVs</title>
+		<link>https://www.electrive.com/2026/12/09/mercedes-patents-simulated-backfires-for-evs/</link>
+					<comments>https://www.electrive.com/2026/12/09/mercedes-patents-simulated-backfires-for-evs/#comments</comments>
+		
+		<dc:creator><![CDATA[Florian Treiss]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 16:45:35 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[AMG]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[Mercedes Benz]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328500</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/mercedes-amg-gt-4-tuerer-2026-04-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Mercedes amg gt tuerer" style="margin-bottom: 15px;" decoding="async" loading="eager" title="mercedes amg gt 4 tuerer 2026 04"></div>A bang from the exhaust, a brief flash of light, and a puff of smoke: Mercedes has patented a rather unusual idea to give electric cars certain combustion engine "emotions". This is likely to appeal especially to AMG customers.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/09/mercedes-patents-simulated-backfires-for-evs/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Spirii takes over charge management for H.Essers’ electric truck fleet</title>
+		<link>https://www.electrive.com/2026/12/09/spirii-takes-over-charge-management-for-h-essers-electric-truck-fleet/</link>
+					<comments>https://www.electrive.com/2026/12/09/spirii-takes-over-charge-management-for-h-essers-electric-truck-fleet/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 16:38:27 +0000</pubDate>
+				<category><![CDATA[Infrastructure]]></category>
+		<category><![CDATA[Belgium]]></category>
+		<category><![CDATA[Charging Stations]]></category>
+		<category><![CDATA[Denmark]]></category>
+		<category><![CDATA[Electric trucks]]></category>
+		<category><![CDATA[H.Essers]]></category>
+		<category><![CDATA[Spirii]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328496</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/h-essers-trucks-2026-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="H essers trucks" style="margin-bottom: 15px;" decoding="async" loading="eager" title="h essers trucks 2026"></div>German logistics service provider H.Essers is cooperating with French charging software provider Spirii to advance the setup and operation of charging infrastructure for electric trucks in Europe. The collaboration will initially improve the DC charging infrastructure at H.Essers' sites in Denmark and Belgium.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/09/spirii-takes-over-charge-management-for-h-essers-electric-truck-fleet/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>The electric AMG C 53 starts at € 81,991 with a range of up to 666 km</title>
+		<link>https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/</link>
+					<comments>https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/#respond</comments>
+		
+		<dc:creator><![CDATA[Victoria Zippmann]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+				<category><![CDATA[Automobile]]></category>
+		<category><![CDATA[AMG]]></category>
+		<category><![CDATA[AMG.EA]]></category>
+		<category><![CDATA[BEV]]></category>
+		<category><![CDATA[C-Class]]></category>
+		<category><![CDATA[Mercedes Benz]]></category>
+		<category><![CDATA[Mercedes-AMG C 53 4Matic Electric]]></category>
+		<guid isPermaLink="false">https://www.electrive.com/?p=328470</guid>
+
+					<description><![CDATA[<div><img width="400" height="267" src="https://www.electrive.com/media/2026/12/01-mercedes-amg-c-53-4matic-elektrisch-2026-400x267.jpg" class="attachment-medium size-medium wp-post-image" alt="Mercedes amg c 4matic elektrisch" style="margin-bottom: 15px;" decoding="async" loading="eager" title="01 mercedes amg c 53 4matic elektrisch 2026"></div>The new Mercedes-AMG C 53 4Matic drives purely electrically and is equipped with two electric motors that together deliver up to 500 kW with a WLTP range of up to 666 kilometers. With simulated gear shifts and an artificial six-cylinder sound, the sedan aims to bring the familiar AMG feel into the electric everyday experience.]]></description>
+		
+					<wfw:commentRss>https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
