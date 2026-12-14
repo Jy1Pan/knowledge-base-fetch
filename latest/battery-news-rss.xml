@@ -12,7 +12,7 @@
 	<atom:link href="https://battery-news.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://battery-news.de/</link>
 	<description>Die Newsbroker-Webseite zum Thema Lithium-Ionen-Batterien in Deutschland</description>
-	<lastBuildDate>Fri, 11 Dec 2026 08:26:33 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 16:12:38 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Verkor steigt mit Moduldeal für SIREA in stationäre Speicher ein</title>
+		<link>https://battery-news.de/2026/12/14/verkor-steigt-mit-moduldeal-fuer-sirea-in-stationaere-speicher-ein/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieproduktion]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40680</guid>
+
+					<description><![CDATA[<p>Der französische Batteriezellhersteller Verkor hat eine kommerzielle Vereinbarung mit SIREA geschlossen, einem französischen Entwickler und Hersteller von Energiemanagementsystemen und Batteriespeichersystemen. Das gaben die Unternehmen am 10. Dezember auf dem EnerGaïa [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/14/verkor-steigt-mit-moduldeal-fuer-sirea-in-stationaere-speicher-ein/">Verkor steigt mit Moduldeal für SIREA in stationäre Speicher ein</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Der französische Batteriezellhersteller Verkor hat eine kommerzielle Vereinbarung mit SIREA geschlossen, einem französischen Entwickler und Hersteller von Energiemanagementsystemen und Batteriespeichersystemen. Das gaben die Unternehmen am 10. Dezember auf dem EnerGaïa Forum bekannt. Im Rahmen der Vereinbarung liefert Verkor Batteriemodule, die SIREA in seine Speichersysteme integriert. Nach Angaben von Verkor ist der Deal ein erster Schritt zur Diversifizierung über die Elektromobilität hinaus.</p>
+
+
+
+<p><strong>Speicher für Unternehmen und Kommunen</strong></p>
+
+
+
+<p>SIREA entwickelt und baut Berichten zufolge die Speicher- und Steuerungssysteme für jeden Kunden individuell und übernimmt auch Inbetriebnahme und Überwachung. Die Systeme richten sich an Industrie- und Gewerbebetriebe sowie an Kommunen. Sie sollen Kunden helfen, selbst erzeugten Strom besser zu nutzen, Energiekosten zu kontrollieren und die Elektrifizierung voranzutreiben. Verkor-CEO Laurent Debrue bezeichnete stationäre Speicher als strategisches Wachstumsfeld für das Unternehmen. SIREA-Geschäftsführer Bruno Bouteille zufolge können Speicher Unternehmen, die ihre Fahrzeugflotten elektrifizieren, in manchen Fällen teure Netzanschlusserweiterungen ersparen. Mengen, Vertragswert und Lieferzeitplan nannten die Unternehmen nicht. Bereits 2023 hatte Verkor eine unverbindliche Partnerschaft mit Nidec über Zellen und Module für stationäre Speicher angekündigt.</p>
+
+
+
+<p><strong>Druck von Renault</strong></p>
+
+
+
+<p>Renault, mit 12 % an Verkor beteiligt, hatte im Juni 2026 erklärt, wegen Lieferverzögerungen für den Alpine A390 GT in Europa gefertigte Zellen des südkoreanischen Herstellers LG beziehen zu müssen, was zusätzliche Kosten verursacht habe. Der Autobauer forderte von Verkor einen glaubwürdigen Fahrplan.</p>
+
+
+
+<p><em>Quellen:</em><br><em><a href="https://verkor.com/en/verkor-and-sirea-sign-a-commercial-agreement/" target="_blank" rel="noreferrer noopener">https://verkor.com/en/verkor-and-sirea-sign-a-commercial-agreement/</a></em><br><em><a href="https://www.eenewseurope.com/fr/verkor-signe-avec-nidec-pour-des-systemes-de-stockage-stationnaires/" target="_blank" rel="noreferrer noopener">https://www.eenewseurope.com/fr/verkor-signe-avec-nidec-pour-des-systemes-de-stockage-stationnaires/</a></em></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/14/verkor-steigt-mit-moduldeal-fuer-sirea-in-stationaere-speicher-ein/">Verkor steigt mit Moduldeal für SIREA in stationäre Speicher ein</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Manugy schließt Seed-Runde ab und plant Serienbau modularer Zellfertigungsanlagen</title>
 		<link>https://battery-news.de/2026/12/11/manugy-schliesst-seed-runde-ab-und-plant-serienbau-modularer-zellfertigungsanlagen/</link>
 		
@@ -655,54 +695,6 @@
 
 <p></p>
 <p>Der Beitrag <a href="https://battery-news.de/2026/12/08/cyberangriff-stoppt-produktion-von-lg-energy-solution-in-allen-15-werken-weltweit/">Cyberangriff stoppt Produktion von LG Energy Solution in allen 15 Werken weltweit</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>BMW erhält Deutschen Nachhaltigkeitspreis für Batterie-Direktrecycling</title>
-		<link>https://battery-news.de/2026/12/07/bmw-erhaelt-deutschen-nachhaltigkeitspreis-fuer-batterie-direktrecycling/</link>
-		
-		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
-				<category><![CDATA[Batterierecycling]]></category>
-		<guid isPermaLink="false">https://battery-news.de/?p=40602</guid>
-
-					<description><![CDATA[<p>Die BMW Group ist für ihr Direktrecycling von Batteriezellmaterialien mit dem Deutschen Nachhaltigkeitspreis in der Kategorie „Produkte: Ressourcen“ ausgezeichnet worden, wie das Unternehmen am 3. Dezember mitteilte. Das Verfahren läuft [&#8230;]</p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/12/07/bmw-erhaelt-deutschen-nachhaltigkeitspreis-fuer-batterie-direktrecycling/">BMW erhält Deutschen Nachhaltigkeitspreis für Batterie-Direktrecycling</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p>Die BMW Group ist für ihr Direktrecycling von Batteriezellmaterialien mit dem Deutschen Nachhaltigkeitspreis in der Kategorie „Produkte: Ressourcen“ ausgezeichnet worden, wie das Unternehmen am 3. Dezember mitteilte. Das Verfahren läuft im Cell Recycling Competence Center (CRCC) im niederbayerischen Salching. Betrieben wird es von Encory, einem Joint Venture der BMW Group und der Interzero Group.</p>
-
-
-
-<p><strong>Mechanisch statt chemisch</strong></p>
-
-
-
-<p>Laut BMW zerlegt das Direktrecycling Produktionsreste und ganze Batteriezellen mit mechanischen Verfahren. Da die Materialien nicht vollständig in ihren chemischen Ursprungszustand zurückgeführt werden, entfällt die energieintensive chemische oder thermische Aufbereitung herkömmlicher Recyclingverfahren. Die zurückgewonnenen Materialien fließen direkt in die Pilotfertigung von Batteriezellen im Cell Manufacturing Competence Center in Parsdorf bei München zurück. Das geistige Eigentum verbleibt bei der BMW Group.</p>
-
-
-
-<p>Das CRCC hat im Dezember 2025 den Betrieb aufgenommen. Bei voller Auslastung soll es jährlich Zellmaterialien im mittleren zweistelligen Tonnenbereich recyceln, ein Pilotmaßstab im Vergleich zu industriellen Recyclinganlagen. Ob und wann das Verfahren in der Serienfertigung von Zellen zum Einsatz kommt, ließ BMW offen.</p>
-
-
-
-<p><strong>EU-Vorgaben erhöhen den Druck</strong></p>
-
-
-
-<p>Ab 2031 schreibt die EU-Batterieverordnung für neue E-Auto-Batterien Mindestanteile an recyceltem Material vor, darunter 16 % Kobalt, 6 % Lithium und 6 % Nickel. 2036 sollen diese Quoten weiter steigen.</p>
-
-
-
-<p><em>Quellen:<br><a href="https://www.elektroauto-news.net/news/bmw-nachhaltigkeitspreis-batterie-recycling" target="_blank" rel="noreferrer noopener">https://www.elektroauto-news.net/news/bmw-nachhaltigkeitspreis-batterie-recycling</a><br><a href="https://www.press.bmwgroup.com/deutschland/article/attachment/T0454438DE/641602" target="_blank" rel="noreferrer noopener">https://www.press.bmwgroup.com/deutschland/article/attachment/T0454438DE/641602</a></em><br></p>
-
-
-
-<p></p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/12/07/bmw-erhaelt-deutschen-nachhaltigkeitspreis-fuer-batterie-direktrecycling/">BMW erhält Deutschen Nachhaltigkeitspreis für Batterie-Direktrecycling</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
 ]]></content:encoded>
 					
 		
