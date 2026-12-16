@@ -12,7 +12,7 @@
 	<atom:link href="https://battery-news.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://battery-news.de/</link>
 	<description>Die Newsbroker-Webseite zum Thema Lithium-Ionen-Batterien in Deutschland</description>
-	<lastBuildDate>Mon, 14 Dec 2026 20:38:14 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 06:59:58 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,50 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Fraunhofer ISI: Rund 94 % der neuen E-Autos in Europa fahren mit koreanischen oder chinesischen Zellen</title>
+		<link>https://battery-news.de/2026/12/16/fraunhofer-isi-rund-94-der-neuen-e-autos-in-europa-fahren-mit-koreanischen-oder-chinesischen-zellen/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieproduktion]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40701</guid>
+
+					<description><![CDATA[<p>Fast alle Batteriezellen in neu zugelassenen Elektroautos in Europa stammen von asiatischen Herstellern. Das zeigt eine Analyse des Fraunhofer-Instituts für System- und Innovationsforschung ISI. Untersucht wurden 20 Marken aus neun [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/16/fraunhofer-isi-rund-94-der-neuen-e-autos-in-europa-fahren-mit-koreanischen-oder-chinesischen-zellen/">Fraunhofer ISI: Rund 94 % der neuen E-Autos in Europa fahren mit koreanischen oder chinesischen Zellen</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Fast alle Batteriezellen in neu zugelassenen Elektroautos in Europa stammen von asiatischen Herstellern. Das zeigt eine Analyse des Fraunhofer-Instituts für System- und Innovationsforschung ISI. Untersucht wurden 20 Marken aus neun Automobilkonzernen mit rund 1,8 Millionen Neuzulassungen batterieelektrischer Pkw im Jahr 2025, etwa 70 % des europäischen Marktes. Laut der Analyse nutzten 57 % dieser Fahrzeuge Zellen der südkoreanischen Hersteller LG Energy Solution, Samsung SDI und SK On, 37 % Zellen chinesischer Anbieter wie CATL, SVOLT und BYD. Auf japanische und europäische Hersteller entfielen jeweils knapp 2 %.</p>
+
+
+
+<h3 class="wp-block-heading">In Europa gefertigt, aber nicht von Europäern</h3>
+
+
+
+<p>Rund 58 % der untersuchten Fahrzeuge nutzten Berichten zufolge in Europa produzierte Zellen. Volkswagen und Ford setzten überwiegend auf koreanische Zellen, Stellantis, Volvo Cars und Mercedes-Benz überwiegend auf chinesische. Das Institut weist darauf hin, dass die Zuordnung von Zellwerken zu Modellen nicht immer eindeutig ist und die Anteile nicht nach Batteriegröße gewichtet sind. Zellen aus dem PowerCo-Werk in Salzgitter sind in den Daten für 2025 noch nicht enthalten. Der geplante EU Industrial Accelerator Act würde laut der Analyse wenig an der asiatischen Dominanz ändern, da er darauf abstellt, wo Zellen gefertigt werden, und nicht, wer sie herstellt.</p>
+
+
+
+<h3 class="wp-block-heading">Europäische Zellhersteller im Hochlauf</h3>
+
+
+
+<p>Europäische Produzenten befinden sich noch im Hochlauf: Renault, mit 12 % an Verkor beteiligt, hatte im Juni 2026 erklärt, wegen Verzögerungen Zellen von LG für den Alpine A390 GT beziehen zu müssen.</p>
+
+
+
+<p><em>Quellen:<br><a href="https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html" target="_blank" rel="noreferrer noopener">https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html</a><br><a href="https://electrive.com/2026/12/15/study-asian-manufacturers-dominate-europes-ev-battery-supply" target="_blank" rel="noreferrer noopener">https://electrive.com/2026/12/15/study-asian-manufacturers-dominate-europes-ev-battery-supply</a><br></em></p>
+
+
+
+<p></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/16/fraunhofer-isi-rund-94-der-neuen-e-autos-in-europa-fahren-mit-koreanischen-oder-chinesischen-zellen/">Fraunhofer ISI: Rund 94 % der neuen E-Autos in Europa fahren mit koreanischen oder chinesischen Zellen</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>USA leiten Section-232-Untersuchung zu Importen von Batterien, Zellen und Materialien ein</title>
 		<link>https://battery-news.de/2026/12/15/usa-leiten-section-232-untersuchung-zu-importen-von-batterien-zellen-und-materialien-ein/</link>
 		
@@ -631,70 +675,6 @@
 
 <p><em>Roy Marrache, School of Chemistry, Universität Tel Aviv. Kontakt: <a href="mailto:Roymarrache@mail.tau.ac.il" target="_blank" rel="noreferrer noopener">Roymarrache@mail.tau.ac.il</a></em></p>
 <p>Der Beitrag <a href="https://battery-news.de/2026/12/09/nanostrukturelle-sei-dotierung-koennte-lithium-metall-batterien-sicherer-und-langlebiger-machen/">Nanostrukturelle SEI-Dotierung könnte Lithium-Metall-Batterien sicherer und langlebiger machen</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Kathodentrocknung optimieren – Zellleistung sichern, Kosten im Griff behalten</title>
-		<link>https://battery-news.de/2026/12/08/kathodentrocknung-optimieren-zellleistung-sichern-kosten-im-griff-behalten/</link>
-		
-		<dc:creator><![CDATA[Redaktion]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
-				<category><![CDATA[Anzeige]]></category>
-		<guid isPermaLink="false">https://battery-news.de/?p=40620</guid>
-
-					<description><![CDATA[<p>Die Trocknung der Kathodenbeschichtung gehört zu den energieintensivsten und sensibelsten Schritten in der Batteriezellfertigung. Bereits geringe Restfeuchte in der Elektrode oder Verunreinigungen aus dem Lösemittel können die Funktionalität der Zellen [&#8230;]</p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/12/08/kathodentrocknung-optimieren-zellleistung-sichern-kosten-im-griff-behalten/">Kathodentrocknung optimieren – Zellleistung sichern, Kosten im Griff behalten</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p>Die Trocknung der Kathodenbeschichtung gehört zu den energieintensivsten und sensibelsten Schritten in der Batteriezellfertigung. Bereits geringe Restfeuchte in der Elektrode oder Verunreinigungen aus dem Lösemittel können die Funktionalität der Zellen spürbar beeinträchtigen. Die Folgen reichen von verringerter Kapazität und erhöhtem Innenwiderstand bis hin zu deutlichen Einbußen bei Qualität und Ertrag in der Zellfertigung.</p>
-
-
-
-<p>Gleichzeitig prägt die Trocknung die Struktur der Elektrodenschicht. Dicke und Porosität bestimmen, wie viel aktive Masse eingebracht werden kann und wie effizient der Ionen- und Elektronentransport abläuft. Inkonsistenzen im Trocknungsprofil schlagen sich später in Streuungen bei Kapazität, Innenwiderstand und Lebensdauer von Zellen und Modulen nieder. Wer hier keine stabile Prozessführung erreicht, erschwert die wirtschaftliche Skalierung seiner Linie.</p>
-
-
-
-<p>Ein zentraler Hebel ist daher die gezielte Automatisierung und Regelung des Trocknungsprozesses. Werden Feuchte- und Temperaturbedingungen kontinuierlich überwacht und aktiv gesteuert, lassen sich:</p>
-
-
-
-<p>· präzise und reproduzierbare Trocknungsgrade erreichen</p>
-
-
-
-<p>· Wärmenutzung und Energieeinsatz optimieren</p>
-
-
-
-<p>· Betriebskosten senken</p>
-
-
-
-<p>· Qualität, Durchsatz und Gesamtertrag der Produktion steigern</p>
-
-
-
-<p>Das E-Book „Batteriezellenleistung durch effiziente Kathodentrocknung“ von Vaisala zeigt, wie Hersteller ihre Kathodentrocknung robuster gestalten können – von der Auswahl geeigneter Messgrößen über die Integration in bestehende Linien bis hin zu Praxisbeispielen für eine stabile, effiziente Prozessführung.</p>
-
-
-
-<p>Steuern Sie die Kathodentrocknung gezielt. </p>
-
-
-
-<p>Laden Sie das E-Book jetzt herunter: </p>
-
-
-
-<p><a href="https://www.vaisala.com/de/ebook/ensure-battery-cell-performance-efficient-cathode-drying-ebook?utm_medium=other&amp;utm_source=batterynews&amp;utm_campaign=VIM-EMEA-DE-BATTERY-CathodeDrying-Trademedia-BatteryNewsDE_Webinar_Sept_2026"><em>Batteriezellenleistung durch effiziente Kathodentrocknung</em></a></p>
-
-
-
-<p></p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/12/08/kathodentrocknung-optimieren-zellleistung-sichern-kosten-im-griff-behalten/">Kathodentrocknung optimieren – Zellleistung sichern, Kosten im Griff behalten</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
 ]]></content:encoded>
 					
 		
