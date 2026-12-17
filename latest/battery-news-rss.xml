@@ -12,7 +12,7 @@
 	<atom:link href="https://battery-news.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://battery-news.de/</link>
 	<description>Die Newsbroker-Webseite zum Thema Lithium-Ionen-Batterien in Deutschland</description>
-	<lastBuildDate>Wed, 16 Dec 2026 06:59:58 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 09:01:46 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>BYD setzt Natrium-Ionen-Batterien in Hafen-AGV in Qingdao ein</title>
+		<link>https://battery-news.de/2026/12/17/byd-setzt-natrium-ionen-batterien-in-hafen-agv-in-qingdao-ein/</link>
+		
+		<dc:creator><![CDATA[Gift Orwa]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+				<category><![CDATA[Batterieentwicklung]]></category>
+		<guid isPermaLink="false">https://battery-news.de/?p=40706</guid>
+
+					<description><![CDATA[<p>BYD Energy Storage hat selbst entwickelte Natrium-Ionen-Batterien in ein fahrerloses Transportfahrzeug (Automated Guided Vehicle, AGV) am vollautomatisierten Containerterminal des Hafens Qingdao in der chinesischen Provinz Shandong eingebaut. Laut einer Mitteilung [&#8230;]</p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/17/byd-setzt-natrium-ionen-batterien-in-hafen-agv-in-qingdao-ein/">BYD setzt Natrium-Ionen-Batterien in Hafen-AGV in Qingdao ein</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>BYD Energy Storage hat selbst entwickelte Natrium-Ionen-Batterien in ein fahrerloses Transportfahrzeug (Automated Guided Vehicle, AGV) am vollautomatisierten Containerterminal des Hafens Qingdao in der chinesischen Provinz Shandong eingebaut. Laut einer Mitteilung des Unternehmens vom 11. Dezember ist das Fahrzeug bereits im realen Betrieb. BYD bezeichnet es als weltweit erstes Hafen-AGV mit Natrium-Ionen-Batterien.</p>
+
+
+
+<h3 class="wp-block-heading">Kälte und schnelles Nachladen</h3>
+
+
+
+<p>Hafen-AGVs laufen rund um die Uhr unter hoher Last und müssen zwischen Ladevorgängen schnell nachgeladen werden. Nach Angaben von BYD behalten die Natrium-Ionen-Batterien auch in den kalten Wintern an der nordchinesischen Küste eine hohe Kapazität und Entladeleistung. Hohe Lade- und Entladeraten sollen schnelles Nachladen zwischen den Umschlagvorgängen und damit einen 24-Stunden-Betrieb ermöglichen, eine längere Zyklenlebensdauer soll die Austauschintervalle verlängern und die Lebenszykluskosten senken. Zudem hat BYD Natrium-Ionen-Batterien in Energiespeichersystemen für die schienengeführten Portalkräne des Hafens installiert. Yin Xueqin, Leiterin des Geschäftsbereichs Energiespeicher und neue Batterien bei BYD, erklärte, das Projekt zeige, dass die Technologie in industriellen Anwendungen mit hoher Taktung machbar und wirtschaftlich sei. Kapazität, Energiedichte oder die Zahl der ausgestatteten Fahrzeuge nannte BYD nicht.</p>
+
+
+
+<h3 class="wp-block-heading">Brandtest für Natrium-Ionen-Speicher</h3>
+
+
+
+<p>Wenige Tage zuvor hatte BYD mitgeteilt, dass sein Natrium-Ionen-Speichersystem den großskaligen Brandtest UL 9540A bestanden habe. Laut dem Bericht griff das Feuer während eines 22-stündigen Tests nicht auf benachbarte Batterieschränke über. Das System nutzt polyanionische Natrium-Ionen-Zellen.</p>
+
+
+
+<p><em>Quellen:</em><br><em><a href="https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/" target="_blank" rel="noreferrer noopener">https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/</a><br><a href="https://battery-tech.net/battery-markets-news/byd-sodium-ion-qingdao-port-agv/" target="_blank" rel="noreferrer noopener">https://battery-tech.net/battery-markets-news/byd-sodium-ion-qingdao-port-agv/</a><br><a href="https://www.pv-magazine.com/2026/12/08/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/" target="_blank" rel="noreferrer noopener">https://www.pv-magazine.com/2026/12/08/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/</a></em></p>
+<p>Der Beitrag <a href="https://battery-news.de/2026/12/17/byd-setzt-natrium-ionen-batterien-in-hafen-agv-in-qingdao-ein/">BYD setzt Natrium-Ionen-Batterien in Hafen-AGV in Qingdao ein</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Fraunhofer ISI: Rund 94 % der neuen E-Autos in Europa fahren mit koreanischen oder chinesischen Zellen</title>
 		<link>https://battery-news.de/2026/12/16/fraunhofer-isi-rund-94-der-neuen-e-autos-in-europa-fahren-mit-koreanischen-oder-chinesischen-zellen/</link>
 		
@@ -597,84 +637,6 @@
 
 <p><em>Quellen:<br><a href="https://www.electrive.com/2026/12/08/byd-likely-to-build-new-battery-plant-in-brazil/" target="_blank" rel="noreferrer noopener">https://www.electrive.com/2026/12/08/byd-likely-to-build-new-battery-plant-in-brazil/</a><br><a href="https://www.ad-hoc-news.de/boerse/news/corporate-news/byd-company-stock-brazil-battery-plan-targets-usd-2-billion/70657633" target="_blank" rel="noreferrer noopener">https://www.ad-hoc-news.de/boerse/news/corporate-news/byd-company-stock-brazil-battery-plan-targets-usd-2-billion/70657633</a></em></p>
 <p>Der Beitrag <a href="https://battery-news.de/2026/12/09/byd-plant-berichten-zufolge-batterie-wertschoepfungskette-fuer-2-mrd-us-dollar-in-brasiliens-lithium-tal/">BYD plant Berichten zufolge Batterie-Wertschöpfungskette für 2 Mrd. US-Dollar in Brasiliens Lithium-Tal</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Nanostrukturelle SEI-Dotierung könnte Lithium-Metall-Batterien sicherer und langlebiger machen</title>
-		<link>https://battery-news.de/2026/12/09/nanostrukturelle-sei-dotierung-koennte-lithium-metall-batterien-sicherer-und-langlebiger-machen/</link>
-		
-		<dc:creator><![CDATA[Redaktion]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-				<category><![CDATA[Batterieentwicklung]]></category>
-		<guid isPermaLink="false">https://battery-news.de/?p=40638</guid>
-
-					<description><![CDATA[<p>Forschende berichten, dass geringe Mengen an Nanopartikeln in Standard-Elektrolyten Dendriten unterdrücken, den Verlust von „totem“ Lithium verringern und die Zyklenlebensdauer verlängern. Forschende der Universität Tel Aviv und des Weizmann-Instituts für [&#8230;]</p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/12/09/nanostrukturelle-sei-dotierung-koennte-lithium-metall-batterien-sicherer-und-langlebiger-machen/">Nanostrukturelle SEI-Dotierung könnte Lithium-Metall-Batterien sicherer und langlebiger machen</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p><em>Forschende berichten, dass geringe Mengen an Nanopartikeln in Standard-Elektrolyten Dendriten unterdrücken, den Verlust von „totem“ Lithium verringern und die Zyklenlebensdauer verlängern.</em></p>
-
-
-
-<p>Forschende der Universität Tel Aviv und des Weizmann-Instituts für Wissenschaften haben einen Ansatz vorgestellt, mit dem sich Lithium-Metall-Batterien stabilisieren lassen, ohne etablierte Fertigungsprozesse zu verändern. Laut ihrer frei zugänglichen Studie im Journal of Energy Storage können geringe Mengen an Nanopartikeln in Standard-Elektrolyten die Schutzschicht auf der Lithiumoberfläche stärken und die Lebensdauer der Batterie deutlich verlängern.</p>
-
-
-
-<h3 class="wp-block-heading">Warum Lithium-Metall wichtig ist</h3>
-
-
-
-<p>Herkömmliche Lithium-Ionen-Batterien nähern sich ihrer praktischen Energiegrenze. Lithium-Metall gilt als aussichtsreichstes Anodenmaterial für die nächste Generation: Seine theoretische spezifische Kapazität von 3.860 mAh/g ist mehr als zehnmal so hoch wie die von Graphit. Der praktische Einsatz wird jedoch seit Langem durch nadelförmige Lithiumdendriten gebremst, die Kurzschlüsse verursachen können, sowie durch die Bildung von elektrisch isoliertem „totem“ Lithium. Beides wird von der Solid Electrolyte Interphase (SEI) bestimmt, einer nanoskaligen Passivierungsschicht, die Prof. Emanuel Peled 1979 erstmals beschrieb.</p>
-
-
-
-<h3 class="wp-block-heading">Nanopartikel schaffen schnellere Wege für Lithium-Ionen</h3>
-
-
-
-<p>Die Forschenden gaben geringe Mengen inerter Metalloxid- oder Metallfluorid-Nanopartikel oder molekularer Salzadditive in herkömmliche Elektrolyte auf Carbonat- und Etherbasis. Während sich die SEI beim Zyklisieren bildet, erzeugen die eingebetteten Partikel zusätzliche Korngrenzen, die als schnellere Leitungswege für Lithium-Ionen dienen.</p>
-
-
-
-<p>Laut der Studie zeigten sich die Verbesserungen bei mehreren Zellchemien:</p>
-
-
-
-<ul class="wp-block-list">
-<li>In Lithium-Metall-Zellen mit NCA-Kathode verdoppelten Zinkoxid-Nanopartikel die Zyklenlebensdauer und verringerten das tote Lithium um rund 40 %.</li>
-
-
-
-<li>Mit Aluminiumfluorid-Nanopartikeln blieben Zellen mit NMC-Kathode frei von dendritbedingten Kurzschlüssen und behielten nach mehr als 300 Zyklen 85 % ihrer Kapazität.</li>
-
-
-
-<li>In anodenfreien Zellen verlängerten Kupferoxid- oder Silberoxid-Nanopartikel die Zyklenlebensdauer um mehr als das Dreifache.</li>
-
-
-
-<li>Selbst in herkömmlichen Lithium-Ionen-Zellen mit Graphitanode erhöhte die Kombination aus einem Cäsiumsalz und Aluminiumoxid-Nanopartikeln die Lebensdauer von 175 auf mehr als 400 Zyklen.</li>
-</ul>
-
-
-
-<p>Da das Verfahren keine neuen chemischen Prozessschritte erfordert, sehen die Forschenden darin einen Weg, günstige Standard-Elektrolyte in energiereichen Lithium-Metall-Zellen einzusetzen. Zellformate und Testbedingungen nennt die Zusammenfassung nicht. Offen bleibt daher, wie sich die Ergebnisse auf größere Zellen im kommerziellen Format übertragen lassen.</p>
-
-
-
-<p><em>Quelle:</em> Journal of Energy Storage, Vol. 183, 2027, 125532 (Open Access): <a href="https://doi.org/10.1016/j.est.2026.125532" target="_blank" rel="noreferrer noopener"><em>https://www.sciencedirect.com/science/article/pii/S2352152X26051960</em></a></p>
-
-
-
-<p><em>Auf Grundlage eines Beitrags von </em></p>
-
-
-
-<p><em>Roy Marrache, School of Chemistry, Universität Tel Aviv. Kontakt: <a href="mailto:Roymarrache@mail.tau.ac.il" target="_blank" rel="noreferrer noopener">Roymarrache@mail.tau.ac.il</a></em></p>
-<p>Der Beitrag <a href="https://battery-news.de/2026/12/09/nanostrukturelle-sei-dotierung-koennte-lithium-metall-batterien-sicherer-und-langlebiger-machen/">Nanostrukturelle SEI-Dotierung könnte Lithium-Metall-Batterien sicherer und langlebiger machen</a> erschien zuerst auf <a href="https://battery-news.de">Battery-News</a>.</p>
 ]]></content:encoded>
 					
 		
