@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>pv magazine Australia</title>
+	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.pv-magazine-australia.com/</link>
+	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
+	<lastBuildDate>Sun, 20 Dec 2026 22:47:28 +0000</lastBuildDate>
+	<language>en-AU</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.8.13</generator>
+
+<image>
+	<url>https://www.pv-magazine-australia.com/wp-content/uploads/2024/12/cropped-fav-australia-32x32.png</url>
+	<title>pv magazine Australia</title>
+	<link>https://www.pv-magazine-australia.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>New metric assesses pole-mounted solar performance based on footprint</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/#respond</comments>
+		
+		<dc:creator><![CDATA[Lior Kahana]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 23:23:00 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[Modules]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19231</guid>
+
+					<description><![CDATA[Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt.]]></description>
+										<content:encoded><![CDATA[
+<p>Aresearch team from Qatar’s <a href="https://www.pv-magazine.com/2026/05/01/20-month-field-tests-show-tracker-based-bifacial-pv-outpeforms-fixed-tilt-counterparts-with-13-5-higher-ouput-in-desert-enviroments/" target="_blank" rel="noreferrer noopener">Hamad Bin Khalifa University</a> has developed a new methodology for evaluating pole-mounted PV systems based on energy production per unit of horizontal footprint rather than installed capacity. Their new performance metric, called k_FP, was demonstrated across five configurations measured over a year.</p>
+
+
+
+<p>“PV configurations are almost always compared per installed watt (Wh/Wp). However, for pole-mounted systems the binding constraint is often the ground area the assembly occupies, and no existing metric captures it,” co-author Khaled A’amar told <strong>pv magazine</strong>.</p>
+
+
+
+<p>“Therefore, we introduce a footprint-normalised yield coefficient, k_FP, which links measured per-Wp yield to the installed power density of a single module assembly. It is derived from one full year of simultaneous outdoor measurements on five configurations at Qatar Environment and Energy Research Institute’s (QEERI’s) Outdoor Test Facility (OTF) in Doha.&#8221; </p>
+
+
+
+<p>&#8220;To our knowledge, this is the first experimental footprint-normalised comparison of a vertical photovoltaic tube (VPVT) with tilted and vertical flat-plate modules.”</p>
+
+
+
+<p>The researchers calculated the new metric by first determining the horizontal footprint of each PV configuration, defined as the horizontal projection of the module and its immediate mounting hardware. They then divided each configuration’s measured daily energy output by its footprint area and performed a linear regression, constrained to pass through the origin, against daily global horizontal irradiation. The resulting coefficient, k_FP, represents the energy generated per unit of footprint area for a given level of solar irradiation.</p>
+
+
+
+<p>To demonstrate this, the researchers tested two 425 W ultra-integrated back-contact (U-IBC) modules and two 370 W bifacial multi-busbar (MBB) modules, with one of each technology mounted vertically and the other at a 22-degree tilt angle. The fifth configuration was an octagonal VPVT supplied by Sunray Solutions, measuring 2,060 mm in height and 272 mm across opposite flat faces, with an expanded-flat rated power of 300 W and a vertical-service rating of 90 W.</p>
+
+
+
+<p>Electrical and meteorological measurements were recorded at one-minute intervals between August 2025 and August 2026, and regression analysis used 337 to 347 valid days per configuration after data quality screening. The researchers subsequently used the coefficient to calculate the footprint required to meet a representative daily electricity demand of 1 kWh under minimum, mean, and maximum irradiation conditions.</p>
+
+
+
+<p>“The most surprising result of our research is that the rankings invert,” A’amar said. “The tilted bifacial module has the highest yield per watt, but the VPVT delivers far more energy per square meter of footprint. For an off-grid critical load, the tube needs a footprint 9.6 times smaller than the 22° bifacial module and 11.4 times smaller than the 22° back-contact module. The VPVT’s yield per watt is 2.7 times lower, but its installed power density is about 26 times higher, so it comes out ahead.”</p>
+
+
+
+<p>According to the researcher, a second surprise is that the output per unit area of the vertical modules was almost independent of daily irradiation. </p>
+
+
+
+<p>“Higher summer irradiation is offset by the higher sun, which lowers the irradiance on a vertical plane,” he added.</p>
+
+
+
+<p>According to the results, the VPVT achieved a footprint-normalised yield coefficient of 1,749.4 Wh/m² per kWh/m² of irradiation, compared to 732.4–976.5 for the vertical flat-plate modules and 153.4–181.7 for their tilted counterparts. Under minimum irradiation conditions, supplying 1 kWh of electricity per day required footprints of 0.916 m², 1.641–2.188 m² and 8.822–10.450 m², respectively. The VPVT outperformed all configurations across all four seasons.</p>
+
+
+
+<p>The article “<a href="https://www.sciencedirect.com/science/article/pii/S0038092X26010005" target="_blank" rel="noreferrer noopener">Footprint-normalised energy yield of vertical and tilted photovoltaic configurations for pole-mounted systems</a>” appeared in <em>Solar Energy</em>.</p>
+
+
+
+<p><strong><a href="https://www.pv-magazine.com/">From pv magazine Global</a></strong></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>IPC provides tick of approval for solar and storage project</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 22:15:53 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19230</guid>
+
+					<description><![CDATA[Metis Energy’s plans to build a 200 MW solar farm and 300 MWh battery in northern New South Wales has received a major boost with the state’s Independent Planning Commission giving its tick of approval.]]></description>
+										<content:encoded><![CDATA[
+<p>The New South Wales (NSW) Independent Planning Commission (IPC) has approved development of the Bendemeer Solar Farm and battery project that is to include 200 MW of solar alongside a battery energy storage system (BESS) of up to 150 MW with two hours of storage capacity.</p>
+
+
+
+<p>The project, being developed by Singapore-based <a href="https://www.pv-magazine-australia.com/2024/04/02/metris-inks-power-purchase-deal-for-first-australian-solar-project/" target="_blank" rel="noreferrer noopener">Metis Energy</a> through subsidiary Athena Energy, near Tamworth in the NSW New England region, had been <a href="https://www.pv-magazine-australia.com/2026/11/17/community-opposition-sends-solar-and-storage-project-to-ipc-for-review/">referred to the IPC</a> for assessment after attracting at least 100 submissions objecting to its development.</p>
+
+
+
+<p>The solar and storage project, which has undergone considerable <a href="https://www.pv-magazine-australia.com/2025/04/23/community-response-triggers-redesign-of-solar-and-storage-project/">redesign</a> since it was initially announced, is part of the proposed $1.2 billion Bendemeer Renewable Energy Hub that could also include the development of a separately assessed&nbsp;360 MW wind farm.</p>
+
+
+
+<p>The Commission has, after a site visit and public hearing, now granted consent to the solar and BESS project subject to conditions including minimising clearing, establishing a vegetation buffer for screening, and developing a decommissioning plan to ensure the site is appropriately rehabilitated at the end of the project’s life.</p>
+
+
+
+<p>In its&nbsp;statement of reasons for the decision, the IPC said the project “demonstrates consistency with the state’s strategic planning framework by supporting the transition of the electricity sector from coal and gas-fired generation to low-emissions energy sources.”</p>
+
+
+
+<p>“The project would make a meaningful contribution to energy security and the transition to a cleaner energy system,” the IPC said.</p>
+
+
+
+<p>Partly sited within the proposed New England renewable energy zone and to connect to the grid via an existing 330 kV transmission line, the project will be built mostly on land cleared for sheep and cattle grazing. The IPC said the development would not result in any significant reduction in grazing, which is expected to continue within the development footprint, where practicable.</p>
+
+
+
+<p>The Bendemeer solar and battery project is one of 11 hybrids to be awarded <a href="https://www.pv-magazine-australia.com/2025/10/09/hybrid-developments-make-clean-sweep-of-capacity-investment-scheme-tender-4/">revenue underwriting agreements</a> in Tender 4 of the federal government’s Capacity Investment Scheme.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>First six months of FY27, CEFC invests $670 million into new renewables</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 05:54:55 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19209</guid>
+
+					<description><![CDATA[The Clean Energy Finance Corporation has committed $670 million to new utility-scale renewables projects in the first half of FY27, which includes solar-hybrid and stand-alone battery storage projects.]]></description>
+										<content:encoded><![CDATA[
+<p>The Clean Energy Finance Corporation (CEFC) has committed $670 million (USD 433 million) to new utility-scale renewables in the first half of FY27, which includes solar-hybrid and stand-alone battery storage projects.</p>
+
+
+
+<p>CEFC Head of Solar and Storage Nick Hawke said strong projects shouldn&#8217;t stall for lack of finance at a time when lending conditions for renewables remain challenging.</p>
+
+
+
+<p>&#8220;The CEFC is leaning in to help creditworthy renewables projects get to financial close,&#8221; Hawke said.</p>
+
+
+
+<p>The organisations most recent commitment of $200 million as part of a debt facility for the Netherlands-headquartered developer Yanara&#8217;s $1.1 billion solar-battery hybrid <a href="https://www.pv-magazine-australia.com/2026/07/23/mortlake-energy-hub-gets-share-of-developers-244-million-investment-win/" target="_blank" rel="noreferrer noopener">Mortlake</a> Energy Hub&#8217;s Stage 1 (MEH-1) was announced 16 December 2026.</p>
+
+
+
+<p>The 333 MW solar generation and 316 MW, 4.5-hour battery energy storage system (BESS) is located 200 kilometres west of Melbourne, Victoria.</p>
+
+
+
+<p>Yanara Chief Executive Officer Australia David Delmas said it was an important milestone in establishing a substantial, long-term presence in Australia.</p>
+
+
+
+<p>&#8220;With financing secured, our focus is firmly on execution and delivering an asset that will serve Victoria’s evolving energy needs for decades to come,&#8221; Delmas said.</p>
+
+
+
+<p>Two solar-hybrid projects and one stand-alone BESS across Queensland and New South Wales (NSW) amounting to more than 900 MW of new generation and 2 GWh of storage, are also included in the CEFC&#8217;s July to December 2026 investments.</p>
+
+
+
+<p>The CEFC also committed <a href="https://www.google.com/search?q=CEFC+pv+magazine+Asutralia&amp;sca_esv=d4b7f69b26c72e04&amp;rlz=1C1CHBF_en-GBAU1055AU1055&amp;sxsrf=AKL5yDhGQPT-HtRi9xN7lkYvs2bq85PL5w%3A1797572334623&amp;ei=7sYka8G-JePE4-EP6c2v0AQ&amp;biw=733&amp;bih=678&amp;uact=5&amp;oq=CEFC+pv+magazine+Asutralia&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiGkNFRkMgcHYgbWFnYXppbmUgQXN1dHJhbGlhMgUQIRigATIFECEYoAEyBRAhGKABMgUQIRigATIEECEYFUj7MVCwB1jQMXAJeAGQAQCYAesBoAHZJqoBBjAuOS4xNbgBA8gBAPgBAZgCIaACyijCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICChAAGIAEGIoFGEPCAgUQABiABMICCxAuGIAEGMcBGK8BwgIGEAAYFhgewgIIEAAYiQUYogTCAgUQABjvBcICBxAhGAoYoAGYAwCIBgGQBgySBwY5LjYuMTigB8ousgcGMC42LjE4uAf7J8IHCDAuOS4yMS4zyAeTAYAIAQ&amp;sclient=gws-wiz-serp" target="_blank" rel="noreferrer noopener">$100 million</a> to progress mid-range renewables projects through an Infradebt-managed program, the Distribution Connected Accelerator Program (DCAP) to drive development of the &#8216;missing middle&#8217; smaller-scale, distribution-connected projects.</p>
+
+
+
+<p>The DCAP is expected to finance the development of up to 16 hybrid solar, battery and <a href="https://www.pv-magazine.com/2026/10/28/retrofits-on-the-rise-down-under/" target="_blank" rel="noreferrer noopener">battery retrofit projects</a> and supports shovel-ready projects commencing construction in 2027.</p>
+
+
+
+<p>Infradebt is focussing on projects up to 5 MW but will consider larger projects.</p>
+
+
+
+<p>CEFC Chief Executive Officer Paul McCartney said where higher costs and tighter debt markets have left finance gaps, the CEFC works with sponsors alongside commercial lenders to help renewable projects reach financial close and start construction. </p>
+
+
+
+<p>&#8220;CEFC support for renewable energy projects is building a system that provides reliable, affordable power, strengthens energy security and supports a more competitive economy as we push the National Electricity Market beyond 50% renewable electricity supply,&#8221; McCartney said.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Data centre developers eye land prepped for failed utility-scale BESS projects</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/18/data-centre-developers-eye-land-prepped-for-failed-utility-scale-bess-projects/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/18/data-centre-developers-eye-land-prepped-for-failed-utility-scale-bess-projects/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 03:45:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19207</guid>
+
+					<description><![CDATA[Standalone utility-scale BESS sites unable to secure offtake agreements are being snapped up by data centre developers from Tasmania to Far North Queensland.]]></description>
+										<content:encoded><![CDATA[
+<p>Australian and New Zealand renewable energy land brokerage Rok Solid Director Daniel Moroko has told <strong>pv magazine</strong> standalone battery energy storage systems (BESS) unable to secure offtake agreements are being snapped up by <a href="https://www.pv-magazine-australia.com/2026/11/10/australias-data-centre-pipeline-provides-food-for-thought/" target="_blank" rel="noreferrer noopener">data centre</a> developers.</p>
+
+
+
+<p>Seeking access to power, data centre developers view standalone BESS sites, typically adjacent to substations and high-voltage (HV) lines, as viable locations.</p>
+
+
+
+<p>Moroko said 35-hectares of land allocated to El Arish BESS in Far North Queensland and Blyth in South Australia (SA) are both back on the market &#8220;after the battery developers moved on&#8221;, while a third near Port Augusta in SA no longer works as a standalone battery site, but is <a href="https://www.pv-magazine-australia.com/2026/12/17/european-energy-inks-new-deal-with-airtrunk-to-power-victorian-data-centre/" target="_blank" rel="noreferrer noopener">being looked at </a>for data centres.</p>
+
+
+
+<p>“A battery site and a data centre site want almost exactly the same dirt,” Moroko said. </p>
+
+
+
+<p>“Close to a big substation, flat, dry, away from neighbours, with no ecology or environmental problems. Developers spent years finding these sites for batteries. A data centre developer can pick one up with much of the groundwork done.”</p>
+
+
+
+<p>The two land types share the same profile, Moroko said, where they have grid access via nearby a utility-scale substation, with the potential to cut into the HV network, they offer low noise and visual impact due to distance from communities, land is flat and dry, and there are fewer approval hurdles due to low ecology and environmental risk.</p>
+
+
+
+<p>&#8220;The difference is revenue. A standalone battery needs an <a href="https://www.pv-magazine-australia.com/2026/07/01/greenpoint-presses-go-on-south-australian-battery-after-inking-ai-factories-offtake-deal/" target="_blank" rel="noreferrer noopener">offtake</a> or tolling agreement before it can be financed, and many projects have not been able to land one. A data centre developer brings its own demand, so the offtake problem goes away,&#8221; Moroko said.</p>
+
+
+
+<p>&#8220;Demand is not slowing. AEMO expects data centre electricity use to rise almost sevenfold in the next decade, and every new megawatt needs land next to a substation.&#8221;</p>
+
+
+
+<p>Moroko said for a landowner who has been sitting on a stalled battery option, a data centre can mean a serious uplift in what the land is worth.”</p>
+
+
+
+<p>“Battery developers spent five years finding the best dirt next to the high-voltage grid, then ran out of <a href="https://www.pv-magazine-australia.com/2026/07/03/winton-north-solar-and-battery-storage-project-achieves-financial-close/" target="_blank" rel="noreferrer noopener">buyers</a> for the power,” Moroko said. “Data centre developers have the opposite problem. They have the demand and the capital, but no land with a path to connection. The stalled battery site is the shortcut.&#8221;</p>
+
+
+
+<p>Queensland, Tasmania,  and South Australia do not have a dedicated data centre renewables mandate and actively opposes renewable only requirements.</p>
+
+
+
+<p>The NSW goverment has made it mandatory for data centres to secure new renewable energy to pwoer their operations and pay for the electricity network upgrades they need.</p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/18/data-centre-developers-eye-land-prepped-for-failed-utility-scale-bess-projects/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>South Korea extends agrivoltaic farmland permits from 8 to 23 years</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/18/south-korea-extends-agrivoltaic-farmland-permits-from-8-to-23-years/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/18/south-korea-extends-agrivoltaic-farmland-permits-from-8-to-23-years/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 01:45:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19206</guid>
+
+					<description><![CDATA[South Korea has amended its farmland regulations to facilitate the development of solar projects alongside agricultural activities. The new rules introduce longer authorisation periods, aiming to improve project economics and provide farmers with additional income opportunities.]]></description>
+										<content:encoded><![CDATA[
+<p>South Korea’s Ministry of Agriculture, Food and Rural Affairs (Mafra) has announced amendments to the Enforcement Decree of the Farmland Act that will allow <a href="https://www.pv-magazine-australia.com/2026/03/30/solar-sheep-grazing-delivers-margins-up-to-40-in-new-study/" target="_blank" rel="noreferrer noopener">agrivoltaic</a> solar power facilities to be installed on eligible farmland for up to 23 years.</p>
+
+
+
+<p>The revised decree was promulgated on 15 December 2026, with the provisions concerning agrivoltaic installations taking effect on 17 December.</p>
+
+
+
+<p>Under the new framework, farmers and other eligible operators will be able to obtain an initial five-year authorisation for the temporary use of farmland for agrivoltaic installations. The authorisation can subsequently be renewed up to six times, with each extension lasting three years, bringing the maximum permitted period to 23 years.</p>
+
+
+
+<p>The provisions apply to farmland meeting the requirements established under South Korea’s farmland legislation, including eligible land outside designated agricultural promotion zones.</p>
+
+
+
+<p>Under the previous regulatory framework, agrivoltaic installations on South Korean farmland were generally limited to a maximum operating period of eight years. According to the Mafra, the restriction made it difficult for project operators to recover their initial investments and secure stable electricity-generation revenues.</p>
+
+
+
+<p>The amendments form part of broader government efforts to improve rural living conditions and strengthen agricultural incomes.</p>
+
+
+
+<p>South Korea <a href="https://www.pv-magazine.com/2026/09/17/south-koreas-new-agrivoltaics-law-sets-30-year-permit-ceiling/" target="_blank" rel="noreferrer noopener">enacted its first dedicated agrivoltaics law</a> in September, establishing a maximum project authorisation period of 30 years, although the duration granted to individual projects remained subject to implementing regulations. The legislation followed the <a href="https://www.pv-magazine.com/2026/05/13/south-koreas-first-agrivoltaics-law-leaves-half-of-farmland-off-limits/" target="_blank" rel="noreferrer noopener">National Assembly’s approval of the bill</a> in May. Agricultural Promotion Zones, which account for approximately 47% of the country’s farmland, remain ineligible unless separately designated as renewable energy zones.</p>
+
+
+
+<p>South Korea is also <a href="https://www.pv-magazine.com/2026/09/04/south-korea-to-double-2027-budget-for-farm-solar-agrivoltaics/" target="_blank" rel="noreferrer noopener">expanding financial support for agrivoltaics</a>, with government funding for factory rooftop solar and agrivoltaic projects set to rise from KRW 900 billion ($650 million) in 2026 to KRW 1.8 trillion in 2027. Deployment remains limited, with 29 documented agrivoltaic projects totaling approximately 12.4 MW of planned or confirmed capacity as of August 2026. A <a href="https://www.pv-magazine.com/2026/08/06/south-korea-proceeds-with-largest-single-site-pv-project-to-date/" target="_blank" rel="noreferrer noopener">10 MW agrivoltaic installation</a> is also planned as part of the 400 MW Haenam solar complex, which is scheduled for completion in 2028.</p>
+
+
+
+<p>*</p>
+
+
+
+<p>From pv magazine <a href="https://www.pv-magazine.com/" target="_blank" rel="noreferrer noopener">Global</a></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/18/south-korea-extends-agrivoltaic-farmland-permits-from-8-to-23-years/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Ausgrid boosts its energy-storage-as-a-service program with seven community battery installs</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 23:45:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19202</guid>
+
+					<description><![CDATA[East coast distributor Ausgrid has expanded it's energy-storage-as-a-service program with the installation of seven new batteries in the Hunter region of NSW.]]></description>
+										<content:encoded><![CDATA[
+<p>Sydney-headquartered electricity distributor <a href="https://www.pv-magazine-australia.com/2026/11/12/ausgrid-energy-mapping-tool-backs-ci-community-power-network-trial/" target="_blank" rel="noreferrer noopener">Ausgrid</a> has expanded it&#8217;s energy-storage-as-a-service (ESaaS) program with the installation of seven new batteries in the Hunter region.</p>
+
+
+
+<p>ESaaS allows neighbourhoods to share energy from a community battery and use <a href="https://www.pv-magazine-australia.com/2026/09/18/ausgrid-trials-ci-rooftop-solar-initiative-to-share-energy-benefits-with-renters/" target="_blank" rel="noreferrer noopener">locally stored solar</a> power, reducing peak demand and reliance on fossil fuels. Each <a href="https://www.pv-magazine-australia.com/2026/05/27/ausgrid-adds-new-community-battery-to-share-benefits-of-solar-revolution/" target="_blank" rel="noreferrer noopener">5 MW battery</a> releases enough power to supply around 3,000 homes when demand is highest.</p>
+
+
+
+<p>Ausgrid has an $8 million (USD 5.1 million) Australian Renewable Energy Agency (ARENA) grant, with a $163.9 million total project budget, to rollout 21 front-of-the-meter community batteries totalling 100 MW / 292.4 MWh across Sydney, the Central Coast, and Hunter substations.</p>
+
+
+
+<p>According to ARENA, the model seeks to unlock network support (<a href="https://www.pv-magazine-australia.com/2026/12/17/more-rooftop-solar-and-battery-uptake-can-deliver-peak-demand-savings-of-up-to-28/" target="_blank" rel="noreferrer noopener">peak</a> shaving, voltage support), wholesale market arbitrage, frequency control ancillary services (FCAS), and ESaaS.</p>
+
+
+
+<p>To date, the east coast distributor has rolled out a total of 12 batteries in the Hunter region, at Adamstown, Mayfield, Cameron Park, Maitland and Avondale switching on since 2024, and additional batteries in the Upper Hunter, Lake Macquarie and Charmhaven areas are expected to come online in 2027. </p>
+
+
+
+<p>More than 80,000 new premises across Aberdeen, Argenton, Brandy Hill, Branxton, Kurri Kurri, Tomalpin and Paxton will join 44,000 existing local households and small businesses eligible to access the community battery network.</p>
+
+
+
+<p>Ausgrid aims to install up to 200 community batteries by 2035, allowing more rooftop solar and electric devices such as electric vehicle (EV) chargers to be connected without requiring National Electricity Market (NEM) network upgrades.</p>
+
+
+
+<figure class="wp-block-image size-full"><img fetchpriority="high" decoding="async" width="800" height="533" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Huntr-Battery-Launch3.jpeg" alt="" class="wp-image-153684" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Huntr-Battery-Launch3.jpeg 800w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Huntr-Battery-Launch3-300x200.jpeg 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Huntr-Battery-Launch3-768x512.jpeg 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Huntr-Battery-Launch3-260x173.jpeg 260w" sizes="(max-width: 800px) 100vw, 800px" /></figure>
+
+
+
+<p>Ausgrid Transmission Development and Growth Group Executive Kelly Wood said community batteries are one of the simplest ideas in the energy transition.</p>
+
+
+
+<p>&#8220;They store excess local solar during the day and make it available when households need it most. That’s good for customers, good for the grid and good for the environment,” Wood said.</p>
+
+
+
+<p>“Not only do these batteries save money at a time when people are really feeling the pinch, but they support the transition to a cleaner and more reliable energy system,” she said.</p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Postcode data flags pinch points as EVs outpace chargers</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/18/ev-charger-capacity-and-ev-uptake-at-postcode-level-flags-network-pressure-points/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/18/ev-charger-capacity-and-ev-uptake-at-postcode-level-flags-network-pressure-points/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:45:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19200</guid>
+
+					<description><![CDATA[Data and market intelligence platform EVloop has forecast increased pressure points across the public charger network in coming months, due to a sluggish infrastructure rollout compared to record breaking EV uptake.]]></description>
+										<content:encoded><![CDATA[
+<p>Victoria-headquartered electric-vehicle (EV) data and market-intelligence platform EVloop powered by carloop has forecast pressure points across the public charger network in coming months, due to a sluggish infrastructure rollout when compared to accelerated <a href="https://www.pv-magazine-australia.com/2026/01/09/australia-makes-gains-in-electric-vehicle-uptake/" target="_blank" rel="noreferrer noopener">EV uptake</a>.</p>
+
+
+
+<p>Australia&#8217;s EV fleet has grown 72% in a year, or by an additional 250,000 EVs in 2026, while fast-charging sites have grown 22%.</p>
+
+
+
+<p>EVloop postcode-level analysis tool compared EV registration growth with public fast-charging capacity finding a shortfall concentrated on a handful of significant routes, with at least one in every state or territory.</p>
+
+
+
+<p>The starkest growth in EV uptake was seen in South Australia (173%) compared to an 18% growth in EV charger rollout in the state. Overall highway EV charging network capacity has increased by only about 23% over the year, a figure well below EVs now on the road.</p>
+
+
+
+<p>Carloop also identified a <a href="https://www.pv-magazine-australia.com/2026/07/28/australia-needs-better-data-to-get-most-out-of-ev-shift/" target="_blank" rel="noreferrer noopener">lack of data</a> at the postcode level that indicates where charging infrastructure is or isn&#8217;t keeping up with EV growth locally, and is developing the EVloop Readiness Index for release in early 2027.</p>
+
+
+
+<p>Carloop and EVloop Chief Executive Officer and Founder Riz Akhtar said the national numbers hide where the pressure really sits on the network.</p>
+
+
+
+<p>&#8220;It sits on the roads people take to the coast in the last two weeks of December and into the new year,&#8221; Akhtar said.</p>
+
+
+
+<p>&#8220;The EVloop Readiness Index will show governments, <a href="https://www.pv-magazine-australia.com/2025/07/31/electric-vehicle-fleet-delivery-routes-optimised-to-find-local-surplus-solar/" target="_blank" rel="noreferrer noopener">charging networks</a>, carmakers, fleets and the Australian public the state of charging Down Under and where the next charger matters most,&#8221; Akhtar said.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="832" height="645" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-065641.png" alt="" class="wp-image-153681" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-065641.png 832w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-065641-300x233.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-065641-768x595.png 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-065641-260x202.png 260w" sizes="(max-width: 832px) 100vw, 832px" /><figcaption class="wp-element-caption">Christmas/Summer charging hotspots by state | <i>Image: EVloop</i></figcaption></figure>
+
+
+
+<p><strong>Summer break</strong></p>
+
+
+
+<p>EVloop data shows the Hume Highway between Sydney and Melbourne is the largest pinch point,  where during Easter 2026, some drivers waited up to five hours to charge, and capacity along the corridor&#8217;s regional sections is up about 18% on last year, but EV traffic has increased 50%.</p>
+
+
+
+<p>Over the summer holiday period, EVloop data forecast demand peaks on the first weekend post school break up (19 December 2026), Boxing Day, 3 January 2027, and the biggest queues anticipated between 11am and 2pm on most days.</p>
+
+
+
+<p>Carloop recommends start travel at 100%, plan stops with back-up sites, charge to 80% if there is a queue as the last 20% can take as much time as charging from 10-80%, and travel outside peak days or the middle of the day can reduce delays.</p>
+
+
+
+<p>&#8220;Be patient. Everyone in the queue is in the <a href="https://www.pv-magazine-australia.com/press-releases/ev-surge-continues-battery-electric-sales-more-than-triple-year-on-year/" target="_blank" rel="noreferrer noopener">same boat</a>,&#8221; Akhtar said.</p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/18/ev-charger-capacity-and-ev-uptake-at-postcode-level-flags-network-pressure-points/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>More rooftop solar and battery uptake can deliver peak demand savings of up to 28%</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/17/more-rooftop-solar-and-battery-uptake-can-deliver-peak-demand-savings-of-up-to-28/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/17/more-rooftop-solar-and-battery-uptake-can-deliver-peak-demand-savings-of-up-to-28/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 07:00:08 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19187</guid>
+
+					<description><![CDATA[A new report by the IEEFA has found that more uptake of rooftop solar could lower peak demand by up to 11% in some regions, but up to 28% when done with further uptake of home batteries.]]></description>
+										<content:encoded><![CDATA[
+<p>A <a href="https://ieefa.org/media/7213/download" target="_blank" rel="noreferrer noopener">new report</a> by the Institute for Energy Economics and Financial Analysis (IEEFA) has found that more uptake of <a href="https://www.pv-magazine-australia.com/2026/06/09/ieefa-calls-for-changes-to-boost-australias-ci-solar-uptake/" target="_blank" rel="noreferrer noopener">rooftop solar</a> could lower peak demand by up to 11% in some regions, but up to 28% when done with further uptake of home batteries.</p>
+
+
+
+<p>According to the &#8216;How efficient, smarter homes are better for the grid&#8217; report, IEEFA modelling found installing more rooftop solar on 50% of homes that do not currently have rooftop solar could lower peak demand in New South Wales (NSW) and the Australian Capital Territory (ACT), and Queensland by 11%, but modelling shows negligible savings in South Australia (SA) and Tasmania.</p>
+
+
+
+<p>SA, however, could most benefit with a significant saving of 15%, in a scenario where 50% of homes that currently have rooftop solar also installed a 20 kWh battery, in unison with an overall continued rooftop solar uptake expansion.</p>
+
+
+
+<p>Across all regions, the combination of adding rooftop solar and batteries was most effective, seeing power peak demand savings of up to 28% in Victoria.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="675" height="320" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172517.png" alt="" class="wp-image-153586" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172517.png 675w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172517-300x142.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172517-260x123.png 260w" sizes="auto, (max-width: 675px) 100vw, 675px" /></figure>
+
+
+
+<p>IEEFA Australian Electricity Energy Finance Analyst and report author Jay Gordon said growth in peak electricity demand is one of the most important determinants of the overall cost of the NEM.</p>
+
+
+
+<p>“We know that more efficient homes are cheaper to run, but our results show they also benefit all energy users, by reducing how much electricity the system must deliver at peak times,&#8221; Gordon said.</p>
+
+
+
+<p>“Reducing peak demand through household energy upgrades is an attractive, cost-effective way to reduce the expense of building new networks and generators.” </p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="629" height="205" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172510.png" alt="" class="wp-image-153587" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172510.png 629w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172510-300x98.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-172510-260x85.png 260w" sizes="auto, (max-width: 629px) 100vw, 629px" /></figure>
+
+
+
+<p><strong>Grid-interactive batteries</strong></p>
+
+
+
+<p>The report finds that batteries able to interact with the grid can enhance savings, but should be managed smartly to actually reduce peak demand, not shift it to other times of the day.</p>
+
+
+
+<p>“The demand-side actions identified in this report could significantly reduce peak demand, decreasing the amount of that investment that is needed, with the added benefit of lowering consumers’ energy bills,&#8221; Gordon said.</p>
+
+
+
+<p>The report addresses the issue of households that don&#8217;t have adequate excess rooftop solar to be able to charge a battery on peak days, but if allowed, a residential battery could import electricity from the grid in the middle of the day.</p>
+
+
+
+<p>For a household in Adelaide in winter, that battery is likely depleted before it has an opportunity to meaningfully lower the household&#8217;s evening peak demand, but could import energy from the grid to flatten that demand.</p>
+
+
+
+<p>Potentially storing more than it needs, the battery can also then return energy back to the grid for use in the wider electricity system, which has the benefit of displacing expensive forms of generation during an evening period, such as gas.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="732" height="445" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-173330.png" alt="" class="wp-image-153585" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-173330.png 732w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-173330-300x182.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-173330-260x158.png 260w" sizes="auto, (max-width: 732px) 100vw, 732px" /></figure>
+
+
+
+<p>&#8220;At over 20 kWh, the average size of most household batteries in the NEM is far larger than what is needed to meet their households’ needs on a day-to-day basis,&#8221; the report says.</p>
+
+
+
+<p>&#8220;In fact at the peak of uptake for the federal government’s <a href="https://www.pv-magazine-australia.com/2026/11/20/cutting-home-battery-subsidy-shapes-as-false-economics/" target="_blank" rel="noreferrer noopener">Cheaper Home Batteries</a> Program, the average size reached 36 kWh. This means that many batteries are likely to have the potential to export energy back to the grid during that evening peak period.&#8221;</p>
+
+
+
+<p>The IEEFA recommends that federal government policies encouraging the uptake of rooftop solar and batteries should be retained as they are likely to deliver continued grid benefits. However, these schemes should be designed to better incentivise participation in <a href="https://www.pv-magazine-australia.com/2026/12/11/vpp-of-5000-orchestrated-home-batteries-delivers-48-mwh-to-support-wa-grid/" target="_blank" rel="noreferrer noopener">virtual power plants</a> (VPPs).</p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/17/more-rooftop-solar-and-battery-uptake-can-deliver-peak-demand-savings-of-up-to-28/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Home electricity costs trigger 50% spike in rooftop solar and battery upgrade loans</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/17/home-electricity-costs-trigger-50-spike-in-rooftop-solar-and-battery-upgrade-loans/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/17/home-electricity-costs-trigger-50-spike-in-rooftop-solar-and-battery-upgrade-loans/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 04:07:50 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19184</guid>
+
+					<description><![CDATA[Commonwealth Bank data has shown that personal lending for clean energy upgrades like rooftop solar and battery energy storage systems has increased 50% in the past three months.]]></description>
+										<content:encoded><![CDATA[
+<p>Personal lending to upgrade residential energy systems with rooftop solar and battery energy storage systems (BESS)<a href="https://www.pv-magazine-australia.com/2026/11/27/nem-gains-890-mw-from-90000-rooftop-solar-systems-installed-in-q3-2026/" target="_blank" rel="noreferrer noopener"> increased</a> 50% in the past three months compared to the previous quarter, Commonwealth Bank (CommBank) data shows.</p>
+
+
+
+<p>The bank said the impetus for sourcing loans has been to reduce energy bills, citing Australia Bureau of Statistics (ABS) figures, which show electricity costs have risen 25.2% in the year to October 2026.</p>
+
+
+
+<p>Home energy intelligence company VALAI Founder Allys Todd said the Commbank&#8217;s personalised digital Home Energy Assessment Tool (HEAT) to help homeowners assess individual energy needs, draws on VALAI&#8217;s platform that analyses a property&#8217;s thermal envelope, <a href="https://www.pv-magazine.com/2026/12/07/australias-rooftop-solar-market-sets-record-with-3-47-gw-in-2026/" target="_blank" rel="noreferrer noopener">installed systems</a>, fuel sources and energy profile to model upgrades.</p>
+
+
+
+<p>&#8220;Rather than a one-size-fits-all approach, households get a clear view of which changes will move the needle most for their specific property and how the numbers stack up,&#8221; Todd said.</p>
+
+
+
+<p>CommBank&#8217;s Home Energy Upgrades personal loans for clean energy upgrades is also backed by $20 million (USD 12.8 million) in Clean Energy <a href="https://www.pv-magazine-australia.com/press-releases/cefc-mobilises-105-billion-in-clean-energy-project-value/" target="_blank" rel="noreferrer noopener">Finance Corporation</a> (CEFC) financing from it&#8217;s $1 billion Household Energy Upgrades Fund (HEUF).</p>
+
+
+
+<p>The HEUF also supports Westpac&#8217;s sustainable upgrades home loan backed by $160 million and ING Australia with $75 million.</p>
+
+
+
+<p>The Commonwealth Bank had previously reported on 2 June 2026 that new personal loan lending for solar and battery systems rose 35% in the March 2026 quarter, with a 75% jump in average daily visits to its electric vehicle car loan product page compared to February.</p>
+
+
+
+<p>The Great Southern Bank reported in its August 2026 annual report that its green lending portfolio had doubled in the previous 12 months, and its No Place Like Home survey flagged battery storage as the top planned upgrade for borrowers.</p>
+
+
+
+<p>Non-bank green loan specialist Plenti said in its March 2026 quarter update, that it had recorded new renewable energy personal loans of $68 million, up 30% year-on-year and 4% on the prior quarter.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/17/home-electricity-costs-trigger-50-spike-in-rooftop-solar-and-battery-upgrade-loans/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Regulator alleges improper creation of STCs, starts civil proceedings in court</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/17/regulator-alleges-improper-creation-of-stcs-starts-civil-proceedings-in-court/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/17/regulator-alleges-improper-creation-of-stcs-starts-civil-proceedings-in-court/#respond</comments>
+		
+		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 01:20:32 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19180</guid>
+
+					<description><![CDATA[The Clean Energy Regulator alleges Green Deal Finance, Green Deal and solar retailer Pioneer Marketing ]]></description>
+										<content:encoded><![CDATA[
+<p>The Clean Energy <a href="https://www.pv-magazine-australia.com/2026/11/16/60-of-home-battery-installs-rated-substandard-by-regulator/" target="_blank" rel="noreferrer noopener">Regulator</a> (CER) alleges Green Deal Finance, Green Deal and solar retailer Pioneer Marketing used false or misleading information to improperly create small-scale technology certificiates (STCs).</p>
+
+
+
+<p>The CER has commenced civil penalty proceedings in the Federal Court to challenge information about the size of a solar system installed in Victoria.</p>
+
+
+
+<p>The system&#8217;s installed capacity exceeded 100  kW, which is not eligible under the Small-scale Renewable Energy Scheme (SRES), prompting CER Chair Tony Chappel to say there is no place for deliberate <a href="https://www.pv-magazine-australia.com/2026/11/11/regulator-suspends-major-solar-and-battery-installer-from-sres/" target="_blank" rel="noreferrer noopener">non-compliance</a>.</p>
+
+
+
+<p>&#8220;Accurate information is fundamental to the integrity of the scheme,&#8221; Chappel said.</p>
+
+
+
+<p>&#8220;We want everyone in the solar industry to check the rules, understand their obligations and only claim certificates they are entitled to. If you are not eligible, don’t claim.&#8221;</p>
+
+
+
+<p>Chappel warned when conduct breaches the Renewable Energy (Electricity) Act 2000, the CER will <a href="https://www.pv-magazine-australia.com/2026/09/09/victorian-solar-installer-fined-100000-for-workplace-safety-breaches/" target="_blank" rel="noreferrer noopener">take action</a>.</p>
+
+
+
+<p>Previously, systems had to be 100 kW or less to qualify under the SRES, and systems exceeding 100 kW had to be accredited as power stations under the Large-scale Renewable Energy Target (LRET), earning large-scale generation certificiates (LGCs).</p>
+
+
+
+<p>From 1 October 2026, recent federal reforms introduced a &#8216;<a href="https://cer.gov.au/schemes/renewable-energy-target/small-scale-renewable-energy-scheme/small-scale-renewable-energy-systems/mid-scale-solar" target="_blank" rel="noreferrer noopener">mid-scale solar</a>&#8216; extension allowing systems between 100 kW and 1 MW to access STCs under dedicated rules, but are strictly bound by the 100 kW cap.</p>
+
+
+
+<p>A previous CER enforcement action in 2025, against E Connect Solar and Electrical for providing false or misleading information to generate STCs, resulted in a federal-court issued $240,000 civil penalty, which included $200,000 against the company and $20,000 for both directors.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/17/regulator-alleges-improper-creation-of-stcs-starts-civil-proceedings-in-court/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.pv-magazine-australia.com/</link>
 	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
-	<lastBuildDate>Fri, 18 Dec 2026 06:02:43 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 22:47:28 +0000</lastBuildDate>
 	<language>en-AU</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,129 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>New metric assesses pole-mounted solar performance based on footprint</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/#respond</comments>
+		
+		<dc:creator><![CDATA[Lior Kahana]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 23:23:00 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[Modules]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19231</guid>
+
+					<description><![CDATA[Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt.]]></description>
+										<content:encoded><![CDATA[
+<p>Aresearch team from Qatar’s <a href="https://www.pv-magazine.com/2026/05/01/20-month-field-tests-show-tracker-based-bifacial-pv-outpeforms-fixed-tilt-counterparts-with-13-5-higher-ouput-in-desert-enviroments/" target="_blank" rel="noreferrer noopener">Hamad Bin Khalifa University</a> has developed a new methodology for evaluating pole-mounted PV systems based on energy production per unit of horizontal footprint rather than installed capacity. Their new performance metric, called k_FP, was demonstrated across five configurations measured over a year.</p>
+
+
+
+<p>“PV configurations are almost always compared per installed watt (Wh/Wp). However, for pole-mounted systems the binding constraint is often the ground area the assembly occupies, and no existing metric captures it,” co-author Khaled A’amar told <strong>pv magazine</strong>.</p>
+
+
+
+<p>“Therefore, we introduce a footprint-normalised yield coefficient, k_FP, which links measured per-Wp yield to the installed power density of a single module assembly. It is derived from one full year of simultaneous outdoor measurements on five configurations at Qatar Environment and Energy Research Institute’s (QEERI’s) Outdoor Test Facility (OTF) in Doha.&#8221; </p>
+
+
+
+<p>&#8220;To our knowledge, this is the first experimental footprint-normalised comparison of a vertical photovoltaic tube (VPVT) with tilted and vertical flat-plate modules.”</p>
+
+
+
+<p>The researchers calculated the new metric by first determining the horizontal footprint of each PV configuration, defined as the horizontal projection of the module and its immediate mounting hardware. They then divided each configuration’s measured daily energy output by its footprint area and performed a linear regression, constrained to pass through the origin, against daily global horizontal irradiation. The resulting coefficient, k_FP, represents the energy generated per unit of footprint area for a given level of solar irradiation.</p>
+
+
+
+<p>To demonstrate this, the researchers tested two 425 W ultra-integrated back-contact (U-IBC) modules and two 370 W bifacial multi-busbar (MBB) modules, with one of each technology mounted vertically and the other at a 22-degree tilt angle. The fifth configuration was an octagonal VPVT supplied by Sunray Solutions, measuring 2,060 mm in height and 272 mm across opposite flat faces, with an expanded-flat rated power of 300 W and a vertical-service rating of 90 W.</p>
+
+
+
+<p>Electrical and meteorological measurements were recorded at one-minute intervals between August 2025 and August 2026, and regression analysis used 337 to 347 valid days per configuration after data quality screening. The researchers subsequently used the coefficient to calculate the footprint required to meet a representative daily electricity demand of 1 kWh under minimum, mean, and maximum irradiation conditions.</p>
+
+
+
+<p>“The most surprising result of our research is that the rankings invert,” A’amar said. “The tilted bifacial module has the highest yield per watt, but the VPVT delivers far more energy per square meter of footprint. For an off-grid critical load, the tube needs a footprint 9.6 times smaller than the 22° bifacial module and 11.4 times smaller than the 22° back-contact module. The VPVT’s yield per watt is 2.7 times lower, but its installed power density is about 26 times higher, so it comes out ahead.”</p>
+
+
+
+<p>According to the researcher, a second surprise is that the output per unit area of the vertical modules was almost independent of daily irradiation. </p>
+
+
+
+<p>“Higher summer irradiation is offset by the higher sun, which lowers the irradiance on a vertical plane,” he added.</p>
+
+
+
+<p>According to the results, the VPVT achieved a footprint-normalised yield coefficient of 1,749.4 Wh/m² per kWh/m² of irradiation, compared to 732.4–976.5 for the vertical flat-plate modules and 153.4–181.7 for their tilted counterparts. Under minimum irradiation conditions, supplying 1 kWh of electricity per day required footprints of 0.916 m², 1.641–2.188 m² and 8.822–10.450 m², respectively. The VPVT outperformed all configurations across all four seasons.</p>
+
+
+
+<p>The article “<a href="https://www.sciencedirect.com/science/article/pii/S0038092X26010005" target="_blank" rel="noreferrer noopener">Footprint-normalised energy yield of vertical and tilted photovoltaic configurations for pole-mounted systems</a>” appeared in <em>Solar Energy</em>.</p>
+
+
+
+<p><strong><a href="https://www.pv-magazine.com/">From pv magazine Global</a></strong></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>IPC provides tick of approval for solar and storage project</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 22:15:53 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19230</guid>
+
+					<description><![CDATA[Metis Energy’s plans to build a 200 MW solar farm and 300 MWh battery in northern New South Wales has received a major boost with the state’s Independent Planning Commission giving its tick of approval.]]></description>
+										<content:encoded><![CDATA[
+<p>The New South Wales (NSW) Independent Planning Commission (IPC) has approved development of the Bendemeer Solar Farm and battery project that is to include 200 MW of solar alongside a battery energy storage system (BESS) of up to 150 MW with two hours of storage capacity.</p>
+
+
+
+<p>The project, being developed by Singapore-based <a href="https://www.pv-magazine-australia.com/2024/04/02/metris-inks-power-purchase-deal-for-first-australian-solar-project/" target="_blank" rel="noreferrer noopener">Metis Energy</a> through subsidiary Athena Energy, near Tamworth in the NSW New England region, had been <a href="https://www.pv-magazine-australia.com/2026/11/17/community-opposition-sends-solar-and-storage-project-to-ipc-for-review/">referred to the IPC</a> for assessment after attracting at least 100 submissions objecting to its development.</p>
+
+
+
+<p>The solar and storage project, which has undergone considerable <a href="https://www.pv-magazine-australia.com/2025/04/23/community-response-triggers-redesign-of-solar-and-storage-project/">redesign</a> since it was initially announced, is part of the proposed $1.2 billion Bendemeer Renewable Energy Hub that could also include the development of a separately assessed&nbsp;360 MW wind farm.</p>
+
+
+
+<p>The Commission has, after a site visit and public hearing, now granted consent to the solar and BESS project subject to conditions including minimising clearing, establishing a vegetation buffer for screening, and developing a decommissioning plan to ensure the site is appropriately rehabilitated at the end of the project’s life.</p>
+
+
+
+<p>In its&nbsp;statement of reasons for the decision, the IPC said the project “demonstrates consistency with the state’s strategic planning framework by supporting the transition of the electricity sector from coal and gas-fired generation to low-emissions energy sources.”</p>
+
+
+
+<p>“The project would make a meaningful contribution to energy security and the transition to a cleaner energy system,” the IPC said.</p>
+
+
+
+<p>Partly sited within the proposed New England renewable energy zone and to connect to the grid via an existing 330 kV transmission line, the project will be built mostly on land cleared for sheep and cattle grazing. The IPC said the development would not result in any significant reduction in grazing, which is expected to continue within the development footprint, where practicable.</p>
+
+
+
+<p>The Bendemeer solar and battery project is one of 11 hybrids to be awarded <a href="https://www.pv-magazine-australia.com/2025/10/09/hybrid-developments-make-clean-sweep-of-capacity-investment-scheme-tender-4/">revenue underwriting agreements</a> in Tender 4 of the federal government’s Capacity Investment Scheme.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>First six months of FY27, CEFC invests $670 million into new renewables</title>
 		<link>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/</link>
 					<comments>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/#respond</comments>
@@ -583,144 +706,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/17/regulator-alleges-improper-creation-of-stcs-starts-civil-proceedings-in-court/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>European Energy inks new deal with AirTrunk to power Victorian data centre</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/17/european-energy-inks-new-deal-with-airtrunk-to-power-victorian-data-centre/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/17/european-energy-inks-new-deal-with-airtrunk-to-power-victorian-data-centre/#respond</comments>
-		
-		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 00:46:30 +0000</pubDate>
-				<category><![CDATA[Applications & Installations]]></category>
-		<category><![CDATA[Markets & Policy]]></category>
-		<category><![CDATA[Commercial & industrial]]></category>
-		<category><![CDATA[Energy Storage]]></category>
-		<category><![CDATA[Modules]]></category>
-		<category><![CDATA[Utility-scale]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19179</guid>
-
-					<description><![CDATA[European Energy Australia has entered into an exclusivity agreement with hyperscale data centre developer AirTrunk to build a proposed 400 MW of solar and/or wind generation, and 200 MW of storage to power the MEL3 data centre.]]></description>
-										<content:encoded><![CDATA[
-<p>Denmark-headquartered renewables developer European Energy Australia has entered into an exclusivity agreement with Sydney-based hyperscale data centre developer AirTrunk to develop 400 MW clean energy generation and 200 MW of storage to power the $4.3 billion (USD 2.7 billion) Mickelman (MEL3)<a href="https://www.pv-magazine-australia.com/2026/11/10/australias-data-centre-pipeline-provides-food-for-thought/" target="_blank" rel="noreferrer noopener"> data centre</a> campus, 31 kilometres north of Melbourne.</p>
-
-
-
-<p>AirTrunk already has an offtake agreement with European Energy&#8217;s 31 MW <a href="https://www.pv-magazine-australia.com/2026/12/03/endeavour-energy-self-healing-network-technology-restores-power-outages-in-minutes/" target="_blank" rel="noreferrer noopener">Mulwala Solar Farm</a> in New South Wales (NSW) and an exlusivity agreement for projects in the NSW Hunter region, which includes 610 MW of solar and wind generation, with over 800 MWh of battery storage.</p>
-
-
-
-<p>Under the proposed Victorian agreements, AirTrunk would contract for each project&#8217;s output and associated renewable certificates to support a commitment to match 100% of its electricity consumption with renewable energy by 2030.</p>
-
-
-
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="792" height="547" src="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-112608.png" alt="" class="wp-image-153572" srcset="https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-112608.png 792w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-112608-300x207.png 300w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-112608-768x530.png 768w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-112608-406x280.png 406w, https://www.pv-magazine-australia.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-112608-260x180.png 260w" sizes="auto, (max-width: 792px) 100vw, 792px" /><figcaption class="wp-element-caption">Mulawa Solar Farm | <i>Image: European Energy</i></figcaption></figure>
-
-
-
-<p>European Energy Australia Managing Director Catriona McLeod said long-term partnerships with customers like AirTrunk play an important role in supporting the development of new renewable energy projects. </p>
-
-
-
-<p>&#8220;Having AirTrunk as an anchor customer provides a strong foundation for progressing our proposed projects in Victoria and the Hunter,&#8221; McLeod said.</p>
-
-
-
-<p>AirTrunk Associate Vice President Utility and Energy Sabooh Whitelaw said as an anchor customer for projects in European Energy Australia’s pipeline, AirTrunk is working to help progress proposed wind and solar generation in Victoria and the Hunter region.</p>
-
-
-
-<p>&#8220;The Victorian arrangements would support renewable energy matching for MEL3 and sit within our broader procurement program. We’ll continue to add renewable supply as we work towards <a href="https://www.pv-magazine-australia.com/2026/11/13/260-mw-solar-project-part-of-airtrunk-european-energy-deal/" target="_blank" rel="noreferrer noopener">matching 100%</a> of our Australian electricity consumption with renewables by 2030.”</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/17/european-energy-inks-new-deal-with-airtrunk-to-power-victorian-data-centre/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/17/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/17/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells/#respond</comments>
-		
-		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 21:45:00 +0000</pubDate>
-				<category><![CDATA[Research & Development]]></category>
-		<category><![CDATA[Modules]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19177</guid>
-
-					<description><![CDATA[An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates. The researchers validated the ink on a pilot-scale production line operating at 8 m/min and demonstrated further performance gains through interface engineering.]]></description>
-										<content:encoded><![CDATA[
-<p>An international research team has developed a novel tin oxide (SnO2) ink formulation for the roll-to-roll (R2R) gravure printing of electron transport layers (ETLs) in <a href="https://www.pv-magazine-australia.com/2026/11/26/unsw-utmolight-achieve-19-6-efficiency-for-2-81-m%C2%B2-perovskite-solar-module/" target="_blank" rel="noreferrer noopener">perovskite</a> solar cells.</p>
-
-
-
-<p>The inks were designed to prevent tin oxide nanoparticles from agglomerating and ensure smooth transfer from the printing cylinder, enabling the formation of uniform layers on <a href="https://www.pv-magazine-australia.com/2026/12/15/halocell-targets-space-with-lightweight-single-junction-perovskite-solar-modules/" target="_blank" rel="noreferrer noopener">flexible</a> substrates.</p>
-
-
-
-<p>“By providing a thorough understanding of the relationships among colloidal stability, rheology, printability, and device performance, this study aims to contribute towards the scalable production of PSCs via gravure and R2R manufacturing,” the group said. </p>
-
-
-
-<p>“Ultimately, the insights gained herein can inform the broader design of printable metal oxide inks for solution-processed electronics beyond photovoltaics, including displays, sensors, and flexible energy storage devices.”</p>
-
-
-
-<p>The researchers initially diluted a commercial aqueous tin oxide nanoparticle dispersion with water and either isopropanol or a 2:1 mixture of isopropanol and 1-butanol. They varied the solvent ratios and assessed particle size, dispersion stability, viscosity, and wetting properties to identify formulations suitable for gravure printing.</p>
-
-
-
-<p>They then printed the selected inks onto flexible polyethylene terephthalate (PET) substrates coated with indium tin oxide (ITO), characterised the resulting films via optical and scanning electron microscopy, and fabricated laboratory-scale solar cells based on two ink formulations.</p>
-
-
-
-<p>The scientists subsequently transferred both formulations, along with a third formulation with a lower alcohol content, to a pilot-scale R2R production line. They printed 1.8 cm-wide stripes at a speed of 8 m/min on three rolls with lengths of 100 m, 100 m, and 50 m, respectively. The coatings were dried at 120 C for 30 seconds, resulting in tin oxide layers with a thickness of approximately 30 nm. Samples collected near the beginning of each roll were used to fabricate solar cells under laboratory conditions.</p>
-
-
-
-<p>In a separate experiment, the academics used tin oxide layers from the roll that yielded the highest individual cell efficiency to fabricate two sets of eight solar cells with a different device architecture. They deposited a thin layer of phenyl-C61-butyric acid (PCBA) between the tin oxide and perovskite layers via spin coating in one set, while the other served as a reference. The devices were tested under simulated one-sun illumination.</p>
-
-
-
-<p>In the laboratory-scale tests, the ink containing 60% water and 40% isopropanol-butanol blend enabled the solar cells to achieve a maximum power conversion efficiency of 16.32% and an average efficiency of 14.06% across 18 devices. The formulation containing 60% water and 40% isopropanol yielded efficiencies of 14.65% and 10.18%, respectively.</p>
-
-
-
-<p>In the pilot-scale experiment, the solar cells fabricated with tin oxide layers from the three rolls achieved maximum efficiencies of 9.57%, 10.07%, and 9.29%, respectively.</p>
-
-
-
-<p>The researchers used tin oxide layers from the second roll, which relied on the 60:40 water-to-alcohol-blend formulation, for the separate PCBA experiment.</p>
-
-
-
-<p>The PCBA treatment increased the maximum cell efficiency from 18.21% to 19.52% and the average efficiency from 17.49% to 19.09%. In the best-performing devices from each set, the short-circuit current density increased from 23.81 mA/cm2 to 24.52 mA/cm2 and the fill factor rose from 71.50% to 74.70%, while the open-circuit voltage remained unchanged at 1.07 V.</p>
-
-
-
-<p>“Overall, this study demonstrates that alcohol-based, environmentally benign solvent systems are well suited for SnO2 inks for <a href="https://www.pv-magazine.com/2026/09/01/researchers-team-with-queensland-manufacturer-to-drive-perovskite-silicon-tandem-solar-cell-development/" target="_blank" rel="noreferrer noopener">scalable</a> R2R processing and perovskite solar cells,” the group concluded. “Future work can build on these results by extending the approach from single cells to module-level fabrication, where ink rheology will play a critical role in controlling ink spreading and ensuring uniform large-area deposition.”</p>
-
-
-
-<p>The research team presented its findings in “<a href="https://www.sciencedirect.com/science/article/pii/S0927024826007075">Scalable SnO2 ink formulation for roll-to-roll gravure-printed electron transport layers in perovskite solar cells</a>,” published in <em>Solar Energy Materials and Solar Cells</em>.</p>
-
-
-
-<p>The group included researchers from the <a href="https://www.pv-magazine.com/2023/05/05/the-hydrogen-stream-electrolysis-is-cost-efficient-in-all-climates-says-finnish-team/">VTT Technical Research Centre of Finland</a>, Finland’s Tampere University, and Spain’s Institute of Chemical Research of Catalonia (ICIQ-CERCA).</p>
-
-
-
-<p>*</p>
-
-
-
-<p>From <a href="https://www.pv-magazine.com/" target="_blank" rel="noreferrer noopener">pv magazine Global</a></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/17/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
