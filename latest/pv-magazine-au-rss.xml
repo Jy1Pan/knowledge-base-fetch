@@ -12,7 +12,7 @@
 	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.pv-magazine-australia.com/</link>
 	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
-	<lastBuildDate>Tue, 22 Dec 2026 00:59:15 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 22:26:42 +0000</lastBuildDate>
 	<language>en-AU</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,281 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Australia mandates and subsidises commercial solar, it should mandate maintenance too</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/23/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/23/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 00:31:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19236</guid>
+
+					<description><![CDATA[One in four solar systems that Industrias inspects has a fault affecting its safety or performance, and nothing in federal law requires a commercial system to be inspected again after the day it is commissioned. Now that Canberra subsidises commercial solar up to 1 MW, it should make regular inspection and maintenance of those systems mandatory.]]></description>
+										<content:encoded><![CDATA[
+<p>The 2025 edition of the National Construction Code, released on 1 May, makes on-site solar mandatory for most new commercial buildings, including offices, shops, warehouses, hotels and hospitals, and it is already in force in Victoria with New South Wales (NSW) due to follow in May 2027. Five months later, on 1 October, the federal government expanded the Small-scale Renewable Energy Scheme from 100 kW to 1 MW, which cuts the upfront cost of a mid-scale system by about 20%.</p>
+
+
+
+<p>Neither measure says anything about the 25 years those systems are expected to keep working after the installer has left the roof.</p>
+
+
+
+<p>The gap is widest under the subsidy, because small-scale technology certificates are created up front and, for mid-scale systems, are calculated on a fixed five-year deeming period that rewards the generation a system is assumed to deliver through to 2030. The Clean Energy Regulator says it expects the components of an installed system to “remain connected to the system and generating electricity,&#8221; and it has said it will audit and inspect mid-scale installations. Those checks sit alongside a structural engineering report and an as-built electrical diagram at the start of a system’s life, and after that nobody is obliged to look at it again.</p>
+
+
+
+<p>The regulator’s own figures show how much there is to find even at that early stage, because of the 3,129 small-scale solar systems it inspected in 2025-26, 23% were rated substandard and 29 were unsafe, with poor workmanship behind almost all of the problems.</p>
+
+
+
+<p>Industrias inspects systems much later in their lives, and the faults we find concentrate in inverters, cabling and isolators, where the owner gets no visible sign because a system with a degraded cable run or a failing isolator keeps generating and keeps reporting numbers to its monitoring portal. One 99.5 kW system in northern NSW came to us running at 60% to 75% of its expected output because of a string fault that site history traced back to 2021, and in five years nobody had flagged it. A system in that condition under the new mid-scale rules would have collected certificates for five years of full generation while delivering as little as 60% of it.</p>
+
+
+
+<p>On another site an inverter logged an earth fault 263 times and marked it resolved every time, which left a defect capable of causing fire or electrocution sitting in the data on a site that looked healthy.</p>
+
+
+
+<p>The encouraging finding in our data is that one round of inspection and repair roughly halves the fault rate found at the next visit.</p>
+
+
+
+<p>What guidance exists today is advisory and written for households, and it changes at each state border. Energy Safe Victoria tells homeowners to have their solar serviced every two years, Queensland’s Electrical Safety Office suggests an annual inspection, and the owner of a 500 kW system on a warehouse roof is bound by neither.</p>
+
+
+
+<p>That is why Industrias is calling for a federal mandate built on a national inspection baseline, which for commercial systems should mean an on-site inspection by an accredited professional at least once a year. Those inspections need consistent safety and performance protocols so that a report on a Perth warehouse means the same thing as one on a Parramatta shopping centre, and the results belong in a standardised digital record that follows the system from commissioning to decommissioning.</p>
+
+
+
+<p>Canberra already holds the levers to do this, because the Clean Energy Regulator oversees installer accreditation, product approval and an inspection program under the same regulations that were amended in October. A requirement to hold a maintenance plan and lodge periodic inspection records could be attached to mid-scale certificates without building a new agency, and energy and building ministers could adopt the same baseline for the existing fleet so that an owner with sites in four states deals with one set of rules.</p>
+
+
+
+<p>Other countries have tied public support to upkeep, and Japan has required projects certified under its feed-in tariff to lodge a business plan covering how the facility will be maintained since 2017, with loss of certification among the penalties for failing to comply.</p>
+
+
+
+<p>The usual objection to a mandate is cost, and the evidence from actively monitored portfolios supports the mandate. An analysis of corrective maintenance across 573 MW and 1,341 commercial assets recorded 2.37 truck rolls per megawatt against an industry average of six, which equates to about 60% lower maintenance cost.</p>
+
+
+
+<p>Building owners already accept scheduled, documented inspections of fire systems and lifts as a routine cost of holding the asset, and an electrical generator on the roof warrants the same discipline.</p>
+
+
+
+<p>I run a national maintenance business and would benefit from mandatory inspections, so I have rested this argument on our inspection data and the regulator’s own figures, both of which readers can check.</p>
+
+
+
+<p>Australia has decided that commercial solar is important enough to require on new buildings and to subsidise at up to 1 MW. A requirement that someone qualified checks each system once a year is a small addition to that policy, and it would decide whether the country gets the generation the scheme has already paid for, in addition to a far safer one as well.</p>
+
+
+
+<p><em>Author: Daniel Lazarus, Chief Executive Officer<a href="https://industrias.com.au/">, Industrias</a></em></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/23/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Sicona lands federal funding to build battery materials production pilot</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/23/sicona-lands-federal-funding-to-build-battery-materials-production-pilot/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/23/sicona-lands-federal-funding-to-build-battery-materials-production-pilot/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 23:22:00 +0000</pubDate>
+				<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19253</guid>
+
+					<description><![CDATA[Australian battery materials innovator Sicona Battery Technologies has secured more than $2.26 million in government funding to scale the manufacturing of its silicon-carbon anode material that promises increased energy density and faster charge rates for lithium batteries.]]></description>
+										<content:encoded><![CDATA[
+<p>Sicona Battery Technologies, spun out of the University of Wollongong, has a received $2,266,944 (USD 1,468,753) federal grant to establish a 10-tonne-per-annum commercial demonstration plant for the manufacture of coated spherical purified graphite, a key material in lithium-ion battery anodes.</p>
+
+
+
+<p>The project aims to demonstrate a domestic production process and support an integrated Australian battery materials supply chain.</p>
+
+
+
+<p>“This is <a href="https://www.pv-magazine-australia.com/2026/10/02/no-late-stage-growth-capital-for-battery-materials-manufacturing-risks-billions/">a real step toward sovereign capability</a> in battery materials,” the company said.</p>
+
+
+
+<p>Sicona has developed innovative <a href="https://www.pv-magazine-australia.com/2025/05/22/sicona-signs-15-million-licensing-agreement-with-indian-chemical-giant/">silicon carbon composite</a> and multifunctional polymer binder materials for the lithium-ion battery market. The company said its battery materials technology delivers a more than 20% increase in energy density and more than 40% increase in charging rates over conventional graphite-only lithium-ion battery cells.</p>
+
+
+
+<p>Sicona has acknowledged that while silicon-based anodes have the potential to deliver major improvements in battery energy, power and charging performance, successful commercialisation depends on materials that can be manufactured safely, economically, and at meaningful scale.</p>
+
+
+
+<p>The new funds, provided through the Australian government’s Industry Growth Program, will be used to help Wollongong-headquartered Sicona build a pilot manufacturing plant and demonstrate the capacity to scale the manufacturing process of coated spherical purified graphite.</p>
+
+
+
+<p>The project will deliver a 10-tonne-per-annum commercial demonstration plant. Sicona said the facility will feature its one-step reactor technology, enabling a &#8220;faster, cleaner and more efficient way to coat purified spherical graphite at larger scale.&#8221;</p>
+
+
+
+<p>The company said the new production facility will help build a vertically integrated domestic supply chain for battery materials, reducing reliance on concentrated global suppliers.</p>
+
+
+
+<p>The new funding comes after Sicona earlier this year landed a <a href="https://www.pv-magazine-australia.com/2026/06/29/nsw-battery-materials-company-lands-45-million-to-scale-manufacturing/">$45 million grant</a> from the&nbsp;Australian Renewable Energy Agency&nbsp;(ARENA) to build and operate a commercial-scale silicon-carbon battery anode material production facility&nbsp;in the Illawarra region.&nbsp;</p>
+
+
+
+<p>In the first stage, the facility is expected to be capable of producing up to 230 tonnes of its SiCx silicon-carbon battery anode material per year. Sicona is then planning to scale up to 6,500 tonnes the material a year with longer-term expansion potential to 26,500 tonnes per annum.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/23/sicona-lands-federal-funding-to-build-battery-materials-production-pilot/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Ampol gets green light for $225 million Evie Networks acquisition</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 22:19:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[electric vehicles]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19254</guid>
+
+					<description><![CDATA[Australia’s consumer watchdog has cleared petrol station giant Ampol’s $225 million purchase of Evie Networks, the operator of one of the country’s largest public electric vehicle charging networks.]]></description>
+										<content:encoded><![CDATA[
+<p>The Australian Competition and Consumer Commission (ACC) has approved petrol retailer and refiner Ampol’s $225 million (USD 145.7 million) acquisition of electric vehicle (EV) charging provider Evie Networks.</p>
+
+
+
+<p>The acquisition, <a href="https://www.pv-magazine-australia.com/2026/10/02/ampol-expands-ev-charging-network-with-225-million-buyout-of-evie-networks/">announced</a> in October 2026, is expected to add more than 1,030 EV charging bays to Ampol&#8217;s existing AmpCharge network, creating a combined platform of approximately 1,425 bays nationally, across more than 400 sites.</p>
+
+
+
+<p>Ampol Managing Director and Chief Executive Officer Matt Halliday said with EV adoption in Australia accelerating, the transaction provides a stronger footing for the petrol station giant to continue its EV charging rollout strategy.</p>
+
+
+
+<p>“The acquisition of Evie Networks will accelerate Ampol’s strategy to develop leading e-mobility charging solutions and participate in the long-term growth of Australia’s EV charging market,” he said.</p>
+
+
+
+<p>&#8220;Alongside the continued growth of our existing AmpCharge network, the acquisition will significantly expand our public charging footprint, helping to reduce range anxiety and provide confidence for customers when transitioning to EVs.&#8221;</p>
+
+
+
+<p>Ampol expects the transaction to be complete at the end of January 2027, subject to remaining transaction requirements being met, with integration planning well advanced.</p>
+
+
+
+<p>The ACCC approval, announced on 18 December, is subject to the expiry of the statutory 14-day review period.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>1414 Degrees moves to commercialise silicon nanoparticle anode material</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/22/1414-degrees-moves-to-commercialise-silicon-nanoparticle-anode-material/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/22/1414-degrees-moves-to-commercialise-silicon-nanoparticle-anode-material/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 03:56:00 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19242</guid>
+
+					<description><![CDATA[Silicon battery pioneer and energy storage developer 1414 Degrees says it has taken the next step in commercialising its silicon nanoparticle anode material for lithium-ion batteries, teaming with the Rochester Institute of Technology in the United States to prototype cells.]]></description>
+										<content:encoded><![CDATA[
+<p>1414 Degrees has engaged the Battery Development Centre at Rochester Institute of Technology (RIT) in New York to deliver prototype battery cells for testing using its silicon nanoparticle (SiNTL) anode material.</p>
+
+
+
+<p>Adelaide-based <a href="https://www.pv-magazine-australia.com/2026/10/26/5b-pre-fab-solar-tech-gets-nod-for-1414-degrees-aurora-energy-precinct/">1414 Degrees</a>, which was originally founded as a long-duration <a href="https://www.pv-magazine-australia.com/2026/01/20/1414-degrees-scores-key-battery-approval-as-part-of-thermal-energy-storage-hopes/">thermal energy storage</a> company,&nbsp;said the cells are intended for evaluation by partners in Italy and Ukraine who will test them for space and drone applications.</p>
+
+
+
+<p>The company said its SiNTL anode material is designed to be simpler and substantially lower cost to manufacture than many competing approaches, while still delivering the performance battery customers require.</p>
+
+
+
+<p>1414 Degrees&nbsp;said trials of SiNTL test cells have demonstrated capacities of around 550 mAh/g, approximately 50% higher than conventional graphite anodes, and it&nbsp;is working toward an initial performance goal of 600 mAh/g, with further increases anticipated.</p>
+
+
+
+<p>RIT’s Battery Development Centre, which is operated in partnership&nbsp;with the New York Battery and Energy Storage Technology Consortium, is a rapid-prototyping facility that can build commercial-quality pouch and cylindrical cells.</p>
+
+
+
+<p>1414 Degrees said it will work with RIT to set parameters for turning SiNTL into electrodes and cells, including slurry, coating, calendering and formation. RIT will then build a run of prototype cells in several formats, with the first expected in March 2027, followed by delivery to commercial partners.</p>
+
+
+
+<p>Italian satellite manufacturer Space Industries will integrate and qualify cells at its Turin facility. with fellow Italian company Orbit Boy coordinating the space-testing program where energy density, reliability and cycling performance are important qualification parameters.</p>
+
+
+
+<p>In Ukraine, government-approved defence manufacturer Energia 2000 will test the cells across fixed-wing, heavy multi-rotor and first-person-view drones, with advisory firm Trecenta Systems supervising the six-stage program from cell validation to flight testing.</p>
+
+
+
+<p>Peter Yaron, who leads 1414 Degrees’ defence and aerospace division, said the prototype manufacturing and testing program is a significant milestone for the company.</p>
+
+
+
+<p>“Moving from making SiNTL material to putting it into cells our partners can test is the step that matters commercially,” he said. “We are handling export compliance at the same time, so it does not become the bottleneck.”</p>
+
+
+
+<p>The launch of the manufacturing and testing program comes as 1414 Degrees continues to scale-up production of its SiNTL material in Australia and the United States.</p>
+
+
+
+<p>In South Australia, equipment for the company’s manufacturing facility at Tonsley has been ordered and an agreement with Adelaide University to reproduce the production process is being finalised.</p>
+
+
+
+<p>Production of the SiNTL anode material is expected from March 2027, with material intended for development work with South Korean battery electrode and cell manufacturer JR Energy Solution (JRES).</p>
+
+
+
+<p>1414 Degrees earlier this year signed a letter of intent with JRES to jointly develop electrodes and battery cells incorporating its SiNTL anode material, with an initial focus on high-performance applications including defence, UAVs, space and robotics.</p>
+
+
+
+<p>1414 Degrees said this work will establish the technical base for an agreement covering scale-up and production of SiNTL-based battery cells at JRES’s facilities, providing the company with a pathway to scaled cell production in South Korea without needing to build its own manufacturing capability.</p>
+
+
+
+<p>In the US, the commissioning of 1414 Degrees-funded rotary furnace and related equipment at George Washington University has been delayed while the team waits for a system component.</p>
+
+
+
+<p>Scaled-up production, previously targeted to start in November 2026, is now expected early next year, with the equipment intended to lift output to 1-2 kg of silicon material a month.</p>
+
+
+
+<p>GWU is using existing equipment to supply material for the RIT cell builds while commissioning continues.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/22/1414-degrees-moves-to-commercialise-silicon-nanoparticle-anode-material/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Queensland power utilities go offline as cybersecurity risks rise</title>
 		<link>https://www.pv-magazine-australia.com/2026/12/22/queensland-power-utilities-go-offline-as-cybersecurity-risks-rise/</link>
 					<comments>https://www.pv-magazine-australia.com/2026/12/22/queensland-power-utilities-go-offline-as-cybersecurity-risks-rise/#respond</comments>
@@ -415,336 +690,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/miner-targets-86-renewables-with-off-grid-hybrid-energy-system/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Why commercial batteries in Australia earn less than they could</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/21/why-commercial-batteries-in-australia-earn-less-than-they-could/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/21/why-commercial-batteries-in-australia-earn-less-than-they-could/#respond</comments>
-		
-		<dc:creator><![CDATA[David Carroll]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 00:06:00 +0000</pubDate>
-				<category><![CDATA[Markets & Policy]]></category>
-		<category><![CDATA[Batteries]]></category>
-		<category><![CDATA[Energy Storage]]></category>
-		<category><![CDATA[Opinion]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19232</guid>
-
-					<description><![CDATA[Australian businesses are installing batteries faster than ever, and the hardware keeps getting cheaper. Government support is moving the other way: the Cheaper Home Batteries Program, which also covers small businesses, will offer less for larger systems from March 2027 and close at the end of 2029.]]></description>
-										<content:encoded><![CDATA[
-<p>Increasingly, this means that the investment case hangs off how the battery is run. A commercial battery earns money by charging at the right time, cutting the site’s most expensive hours and, where possible, selling energy or grid services. Most batteries are only doing a small part of that. Part of the shortfall comes from the software that controls them, and part from market rules that keep smaller sites away from the places where batteries earn most.</p>
-
-
-
-<h3 class="wp-block-heading">Why commercial batteries underperform</h3>
-
-
-
-<p>Many commercial batteries still run on fixed schedules: charge at one set time, discharge at another. That is simple to set up and easy to explain, but it ignores the weather, the site’s load and the tariff details that decide what each kWh is worth.</p>
-
-
-
-<h3 class="wp-block-heading">Fixed schedules ignore the weather</h3>
-
-
-
-<p>Take a business on Ergon Energy’s Tariff 22E in regional Queensland. Electricity costs about 8c/kWh from 11am to 1pm every day, about 57c/kWh from 5pm to 8pm on weekdays, and about 27c/kWh at other times (all including GST). A battery set to charge from the grid at 11am every day uses the cheap window, but on a sunny day it pays for electricity the panels would have supplied for free.</p>
-
-
-
-<p>The two kinds of mistake don’t cost the same. Charging unnecessarily from the grid wastes relatively cheap electricity. Failing to charge enough before the evening peak can mean buying electricity at more than six times the midday rate. The challenge is knowing how much to charge before the cheap window closes.</p>
-
-
-
-<h3 class="wp-block-heading">Demand charges punish one bad afternoon</h3>
-
-
-
-<p>Larger businesses usually also pay a demand charge, based on the site’s highest power draw during peak hours. If the battery runs flat early on one hot afternoon, that peak can set the charge for the whole month and cancel much of what the battery saved on other days.</p>
-
-
-
-<h3 class="wp-block-heading">Network limits change through the day</h3>
-
-
-
-<p>In South Australia, businesses on a flexible connection receive import and export limits from SA Power Networks that change through the day, depending on spare capacity in the local network. A battery that filled up from the grid in the morning may have no room left for solar the site isn’t allowed to export.</p>
-
-
-
-<h3 class="wp-block-heading">Where businesses miss out on income</h3>
-
-
-
-<p>Bill savings are only part of what a battery can earn. The rest comes from markets, and access to them is uneven.</p>
-
-
-
-<p>The wholesale market is the deepest energy market available, however most commercial batteries can only reach wholesale prices through the site’s retailer. Unless the retail contract passes spot prices through, the battery gets nothing for exporting during a price spike or soaking up cheap midday power. The value exists in the market but doesn’t reach the business.</p>
-
-
-
-<p>Frequency control ancillary services (FCAS), which pay batteries to help keep grid frequency stable, were once a reliable earner. Prices have fallen sharply since 2020 as large batteries and demand response have joined, so the income is now smaller and less predictable. It is still worth having, but only when the software checks that holding back charge for FCAS is worth more than using it on site.</p>
-
-
-
-<p>These uses also compete with each other. A battery that exports into a price spike at 4pm may have too little left to cover the site’s own peak at 6pm, and that one afternoon can set the month’s demand charge. Each opportunity looks good on its own, and only software that plans for all of them together can tell which combination pays.</p>
-
-
-
-<h3 class="wp-block-heading">Opening markets to smaller operators</h3>
-
-
-
-<p>Australia has made real progress. Since 1 November 2026, AEMO’s Flexible Trading Arrangements have let large customers meter their battery as a separate “secondary settlement point” and appoint a different provider to trade it, while keeping their existing supply contract. Small customers can set up a secondary settlement point too, but it stays with their existing retailer.</p>
-
-
-
-<p>For smaller sites, the main route into the wholesale market was meant to be dispatch mode, a framework that lets aggregated batteries and flexible loads be scheduled alongside power stations. It was due to start in May 2027. AEMO has now proposed moving full commencement to late 2029. Meanwhile, the AEMC has decided against opening the wholesale demand response mechanism to small customers, pointing them to dispatch mode instead.</p>
-
-
-
-<p>Great Britain took a different route. Since November 2024, a rule change known as P415 has let independent aggregators, registered as Virtual Trading Parties, trade a business’s flexibility in the wholesale market without the business changing supplier, whatever its size.</p>
-
-
-
-<p>The aggregator trades the difference between what a site was expected to use and what it actually used, and suppliers are compensated for the energy they would otherwise have sold, with the cost shared across all suppliers.</p>
-
-
-
-<p>The Great Britain model has its own costs and open questions, including how baselines are set and how compensation is priced. But it shows that a business doesn’t need to be large, or to switch supplier, to earn from its flexibility. As Australia settles the timetable for dispatch mode, Great Britain offers a working example of what smaller sites can do when the market lets them in.</p>
-
-
-
-<h3 class="wp-block-heading">What the industry can do now</h3>
-
-
-
-<p>Market rules take time to change, but some of the lost value can be recovered today. In our work with installers and businesses, the best-performing projects have a few things in common:</p>
-
-
-
-<p>● Quotes are tested against real bills and meter data, and show how the battery would behave on a sunny day and a cloudy one.</p>
-
-
-
-<p>● The software forecasts solar, load and prices, and plans charging, demand and trading together rather than one at a time.</p>
-
-
-
-<p>● Finance teams can see and test the assumptions behind the savings themselves.</p>
-
-
-
-<p>● All fees and revenue shares are set out in the quote.</p>
-
-
-
-<p>Panels and batteries are becoming commodities. Over a battery’s life, the difference between a good investment and a poor one will mostly come down to how it is run, and which markets it is allowed into.</p>
-
-
-
-<p><em>Author: Thomas Hayes, founder and Chief Executive Officer, <a href="https://www.gridvolt.com/">GridVolt</a></em></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/why-commercial-batteries-in-australia-earn-less-than-they-could/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>New metric assesses pole-mounted solar performance based on footprint</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/#respond</comments>
-		
-		<dc:creator><![CDATA[Lior Kahana]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 23:23:00 +0000</pubDate>
-				<category><![CDATA[Research & Development]]></category>
-		<category><![CDATA[Modules]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19231</guid>
-
-					<description><![CDATA[Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt.]]></description>
-										<content:encoded><![CDATA[
-<p>Aresearch team from Qatar’s <a href="https://www.pv-magazine.com/2026/05/01/20-month-field-tests-show-tracker-based-bifacial-pv-outpeforms-fixed-tilt-counterparts-with-13-5-higher-ouput-in-desert-enviroments/" target="_blank" rel="noreferrer noopener">Hamad Bin Khalifa University</a> has developed a new methodology for evaluating pole-mounted PV systems based on energy production per unit of horizontal footprint rather than installed capacity. Their new performance metric, called k_FP, was demonstrated across five configurations measured over a year.</p>
-
-
-
-<p>“PV configurations are almost always compared per installed watt (Wh/Wp). However, for pole-mounted systems the binding constraint is often the ground area the assembly occupies, and no existing metric captures it,” co-author Khaled A’amar told <strong>pv magazine</strong>.</p>
-
-
-
-<p>“Therefore, we introduce a footprint-normalised yield coefficient, k_FP, which links measured per-Wp yield to the installed power density of a single module assembly. It is derived from one full year of simultaneous outdoor measurements on five configurations at Qatar Environment and Energy Research Institute’s (QEERI’s) Outdoor Test Facility (OTF) in Doha.&#8221; </p>
-
-
-
-<p>&#8220;To our knowledge, this is the first experimental footprint-normalised comparison of a vertical photovoltaic tube (VPVT) with tilted and vertical flat-plate modules.”</p>
-
-
-
-<p>The researchers calculated the new metric by first determining the horizontal footprint of each PV configuration, defined as the horizontal projection of the module and its immediate mounting hardware. They then divided each configuration’s measured daily energy output by its footprint area and performed a linear regression, constrained to pass through the origin, against daily global horizontal irradiation. The resulting coefficient, k_FP, represents the energy generated per unit of footprint area for a given level of solar irradiation.</p>
-
-
-
-<p>To demonstrate this, the researchers tested two 425 W ultra-integrated back-contact (U-IBC) modules and two 370 W bifacial multi-busbar (MBB) modules, with one of each technology mounted vertically and the other at a 22-degree tilt angle. The fifth configuration was an octagonal VPVT supplied by Sunray Solutions, measuring 2,060 mm in height and 272 mm across opposite flat faces, with an expanded-flat rated power of 300 W and a vertical-service rating of 90 W.</p>
-
-
-
-<p>Electrical and meteorological measurements were recorded at one-minute intervals between August 2025 and August 2026, and regression analysis used 337 to 347 valid days per configuration after data quality screening. The researchers subsequently used the coefficient to calculate the footprint required to meet a representative daily electricity demand of 1 kWh under minimum, mean, and maximum irradiation conditions.</p>
-
-
-
-<p>“The most surprising result of our research is that the rankings invert,” A’amar said. “The tilted bifacial module has the highest yield per watt, but the VPVT delivers far more energy per square meter of footprint. For an off-grid critical load, the tube needs a footprint 9.6 times smaller than the 22° bifacial module and 11.4 times smaller than the 22° back-contact module. The VPVT’s yield per watt is 2.7 times lower, but its installed power density is about 26 times higher, so it comes out ahead.”</p>
-
-
-
-<p>According to the researcher, a second surprise is that the output per unit area of the vertical modules was almost independent of daily irradiation. </p>
-
-
-
-<p>“Higher summer irradiation is offset by the higher sun, which lowers the irradiance on a vertical plane,” he added.</p>
-
-
-
-<p>According to the results, the VPVT achieved a footprint-normalised yield coefficient of 1,749.4 Wh/m² per kWh/m² of irradiation, compared to 732.4–976.5 for the vertical flat-plate modules and 153.4–181.7 for their tilted counterparts. Under minimum irradiation conditions, supplying 1 kWh of electricity per day required footprints of 0.916 m², 1.641–2.188 m² and 8.822–10.450 m², respectively. The VPVT outperformed all configurations across all four seasons.</p>
-
-
-
-<p>The article “<a href="https://www.sciencedirect.com/science/article/pii/S0038092X26010005" target="_blank" rel="noreferrer noopener">Footprint-normalised energy yield of vertical and tilted photovoltaic configurations for pole-mounted systems</a>” appeared in <em>Solar Energy</em>.</p>
-
-
-
-<p><strong><a href="https://www.pv-magazine.com/">From pv magazine Global</a></strong></p>
-
-
-
-<p></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>IPC provides tick of approval for solar and storage project</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/#respond</comments>
-		
-		<dc:creator><![CDATA[David Carroll]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 22:15:53 +0000</pubDate>
-				<category><![CDATA[Applications & Installations]]></category>
-		<category><![CDATA[Energy Storage]]></category>
-		<category><![CDATA[Utility-scale]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19230</guid>
-
-					<description><![CDATA[Metis Energy’s plans to build a 200 MW solar farm and 300 MWh battery in northern New South Wales has received a major boost with the state’s Independent Planning Commission giving its tick of approval.]]></description>
-										<content:encoded><![CDATA[
-<p>The New South Wales (NSW) Independent Planning Commission (IPC) has approved development of the Bendemeer Solar Farm and battery project that is to include 200 MW of solar alongside a battery energy storage system (BESS) of up to 150 MW with two hours of storage capacity.</p>
-
-
-
-<p>The project, being developed by Singapore-based <a href="https://www.pv-magazine-australia.com/2024/04/02/metris-inks-power-purchase-deal-for-first-australian-solar-project/" target="_blank" rel="noreferrer noopener">Metis Energy</a> through subsidiary Athena Energy, near Tamworth in the NSW New England region, had been <a href="https://www.pv-magazine-australia.com/2026/11/17/community-opposition-sends-solar-and-storage-project-to-ipc-for-review/">referred to the IPC</a> for assessment after attracting at least 100 submissions objecting to its development.</p>
-
-
-
-<p>The solar and storage project, which has undergone considerable <a href="https://www.pv-magazine-australia.com/2025/04/23/community-response-triggers-redesign-of-solar-and-storage-project/">redesign</a> since it was initially announced, is part of the proposed $1.2 billion Bendemeer Renewable Energy Hub that could also include the development of a separately assessed&nbsp;360 MW wind farm.</p>
-
-
-
-<p>The Commission has, after a site visit and public hearing, now granted consent to the solar and BESS project subject to conditions including minimising clearing, establishing a vegetation buffer for screening, and developing a decommissioning plan to ensure the site is appropriately rehabilitated at the end of the project’s life.</p>
-
-
-
-<p>In its&nbsp;statement of reasons for the decision, the IPC said the project “demonstrates consistency with the state’s strategic planning framework by supporting the transition of the electricity sector from coal and gas-fired generation to low-emissions energy sources.”</p>
-
-
-
-<p>“The project would make a meaningful contribution to energy security and the transition to a cleaner energy system,” the IPC said.</p>
-
-
-
-<p>Partly sited within the proposed New England renewable energy zone and to connect to the grid via an existing 330 kV transmission line, the project will be built mostly on land cleared for sheep and cattle grazing. The IPC said the development would not result in any significant reduction in grazing, which is expected to continue within the development footprint, where practicable.</p>
-
-
-
-<p>The Bendemeer solar and battery project is one of 11 hybrids to be awarded <a href="https://www.pv-magazine-australia.com/2025/10/09/hybrid-developments-make-clean-sweep-of-capacity-investment-scheme-tender-4/">revenue underwriting agreements</a> in Tender 4 of the federal government’s Capacity Investment Scheme.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>First six months of FY27, CEFC invests $670 million into new renewables</title>
-		<link>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/</link>
-					<comments>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/#respond</comments>
-		
-		<dc:creator><![CDATA[Ev Foley]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 05:54:55 +0000</pubDate>
-				<category><![CDATA[Markets & Policy]]></category>
-		<category><![CDATA[Commercial & industrial]]></category>
-		<category><![CDATA[Energy Storage]]></category>
-		<category><![CDATA[Modules]]></category>
-		<category><![CDATA[Utility-scale]]></category>
-		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19209</guid>
-
-					<description><![CDATA[The Clean Energy Finance Corporation has committed $670 million to new utility-scale renewables projects in the first half of FY27, which includes solar-hybrid and stand-alone battery storage projects.]]></description>
-										<content:encoded><![CDATA[
-<p>The Clean Energy Finance Corporation (CEFC) has committed $670 million (USD 433 million) to new utility-scale renewables in the first half of FY27, which includes solar-hybrid and stand-alone battery storage projects.</p>
-
-
-
-<p>CEFC Head of Solar and Storage Nick Hawke said strong projects shouldn&#8217;t stall for lack of finance at a time when lending conditions for renewables remain challenging.</p>
-
-
-
-<p>&#8220;The CEFC is leaning in to help creditworthy renewables projects get to financial close,&#8221; Hawke said.</p>
-
-
-
-<p>The organisations most recent commitment of $200 million as part of a debt facility for the Netherlands-headquartered developer Yanara&#8217;s $1.1 billion solar-battery hybrid <a href="https://www.pv-magazine-australia.com/2026/07/23/mortlake-energy-hub-gets-share-of-developers-244-million-investment-win/" target="_blank" rel="noreferrer noopener">Mortlake</a> Energy Hub&#8217;s Stage 1 (MEH-1) was announced 16 December 2026.</p>
-
-
-
-<p>The 333 MW solar generation and 316 MW, 4.5-hour battery energy storage system (BESS) is located 200 kilometres west of Melbourne, Victoria.</p>
-
-
-
-<p>Yanara Chief Executive Officer Australia David Delmas said it was an important milestone in establishing a substantial, long-term presence in Australia.</p>
-
-
-
-<p>&#8220;With financing secured, our focus is firmly on execution and delivering an asset that will serve Victoria’s evolving energy needs for decades to come,&#8221; Delmas said.</p>
-
-
-
-<p>Two solar-hybrid projects and one stand-alone BESS across Queensland and New South Wales (NSW) amounting to more than 900 MW of new generation and 2 GWh of storage, are also included in the CEFC&#8217;s July to December 2026 investments.</p>
-
-
-
-<p>The CEFC also committed <a href="https://www.google.com/search?q=CEFC+pv+magazine+Asutralia&amp;sca_esv=d4b7f69b26c72e04&amp;rlz=1C1CHBF_en-GBAU1055AU1055&amp;sxsrf=AKL5yDhGQPT-HtRi9xN7lkYvs2bq85PL5w%3A1797572334623&amp;ei=7sYka8G-JePE4-EP6c2v0AQ&amp;biw=733&amp;bih=678&amp;uact=5&amp;oq=CEFC+pv+magazine+Asutralia&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiGkNFRkMgcHYgbWFnYXppbmUgQXN1dHJhbGlhMgUQIRigATIFECEYoAEyBRAhGKABMgUQIRigATIEECEYFUj7MVCwB1jQMXAJeAGQAQCYAesBoAHZJqoBBjAuOS4xNbgBA8gBAPgBAZgCIaACyijCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICChAAGIAEGIoFGEPCAgUQABiABMICCxAuGIAEGMcBGK8BwgIGEAAYFhgewgIIEAAYiQUYogTCAgUQABjvBcICBxAhGAoYoAGYAwCIBgGQBgySBwY5LjYuMTigB8ousgcGMC42LjE4uAf7J8IHCDAuOS4yMS4zyAeTAYAIAQ&amp;sclient=gws-wiz-serp" target="_blank" rel="noreferrer noopener">$100 million</a> to progress mid-range renewables projects through an Infradebt-managed program, the Distribution Connected Accelerator Program (DCAP) to drive development of the &#8216;missing middle&#8217; smaller-scale, distribution-connected projects.</p>
-
-
-
-<p>The DCAP is expected to finance the development of up to 16 hybrid solar, battery and <a href="https://www.pv-magazine.com/2026/10/28/retrofits-on-the-rise-down-under/" target="_blank" rel="noreferrer noopener">battery retrofit projects</a> and supports shovel-ready projects commencing construction in 2027.</p>
-
-
-
-<p>Infradebt is focussing on projects up to 5 MW but will consider larger projects.</p>
-
-
-
-<p>CEFC Chief Executive Officer Paul McCartney said where higher costs and tighter debt markets have left finance gaps, the CEFC works with sponsors alongside commercial lenders to help renewable projects reach financial close and start construction. </p>
-
-
-
-<p>&#8220;CEFC support for renewable energy projects is building a system that provides reliable, affordable power, strengthens energy security and supports a more competitive economy as we push the National Electricity Market beyond 50% renewable electricity supply,&#8221; McCartney said.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/18/first-six-months-of-fy27-cefc-invests-670-million-into-new-renewables/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

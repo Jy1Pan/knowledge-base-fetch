@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>pv magazine Australia</title>
+	<atom:link href="https://www.pv-magazine-australia.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.pv-magazine-australia.com/</link>
+	<description>pv magazine Australia, the leading solar and energy storage trade media platform. Industry news covering market trends, technological advancements, expert commentary, and more.</description>
+	<lastBuildDate>Tue, 22 Dec 2026 22:26:42 +0000</lastBuildDate>
+	<language>en-AU</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.8.13</generator>
+
+<image>
+	<url>https://www.pv-magazine-australia.com/wp-content/uploads/2024/12/cropped-fav-australia-32x32.png</url>
+	<title>pv magazine Australia</title>
+	<link>https://www.pv-magazine-australia.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Australia mandates and subsidises commercial solar, it should mandate maintenance too</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/23/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/23/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 00:31:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Commercial & industrial]]></category>
+		<category><![CDATA[Modules]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19236</guid>
+
+					<description><![CDATA[One in four solar systems that Industrias inspects has a fault affecting its safety or performance, and nothing in federal law requires a commercial system to be inspected again after the day it is commissioned. Now that Canberra subsidises commercial solar up to 1 MW, it should make regular inspection and maintenance of those systems mandatory.]]></description>
+										<content:encoded><![CDATA[
+<p>The 2025 edition of the National Construction Code, released on 1 May, makes on-site solar mandatory for most new commercial buildings, including offices, shops, warehouses, hotels and hospitals, and it is already in force in Victoria with New South Wales (NSW) due to follow in May 2027. Five months later, on 1 October, the federal government expanded the Small-scale Renewable Energy Scheme from 100 kW to 1 MW, which cuts the upfront cost of a mid-scale system by about 20%.</p>
+
+
+
+<p>Neither measure says anything about the 25 years those systems are expected to keep working after the installer has left the roof.</p>
+
+
+
+<p>The gap is widest under the subsidy, because small-scale technology certificates are created up front and, for mid-scale systems, are calculated on a fixed five-year deeming period that rewards the generation a system is assumed to deliver through to 2030. The Clean Energy Regulator says it expects the components of an installed system to “remain connected to the system and generating electricity,&#8221; and it has said it will audit and inspect mid-scale installations. Those checks sit alongside a structural engineering report and an as-built electrical diagram at the start of a system’s life, and after that nobody is obliged to look at it again.</p>
+
+
+
+<p>The regulator’s own figures show how much there is to find even at that early stage, because of the 3,129 small-scale solar systems it inspected in 2025-26, 23% were rated substandard and 29 were unsafe, with poor workmanship behind almost all of the problems.</p>
+
+
+
+<p>Industrias inspects systems much later in their lives, and the faults we find concentrate in inverters, cabling and isolators, where the owner gets no visible sign because a system with a degraded cable run or a failing isolator keeps generating and keeps reporting numbers to its monitoring portal. One 99.5 kW system in northern NSW came to us running at 60% to 75% of its expected output because of a string fault that site history traced back to 2021, and in five years nobody had flagged it. A system in that condition under the new mid-scale rules would have collected certificates for five years of full generation while delivering as little as 60% of it.</p>
+
+
+
+<p>On another site an inverter logged an earth fault 263 times and marked it resolved every time, which left a defect capable of causing fire or electrocution sitting in the data on a site that looked healthy.</p>
+
+
+
+<p>The encouraging finding in our data is that one round of inspection and repair roughly halves the fault rate found at the next visit.</p>
+
+
+
+<p>What guidance exists today is advisory and written for households, and it changes at each state border. Energy Safe Victoria tells homeowners to have their solar serviced every two years, Queensland’s Electrical Safety Office suggests an annual inspection, and the owner of a 500 kW system on a warehouse roof is bound by neither.</p>
+
+
+
+<p>That is why Industrias is calling for a federal mandate built on a national inspection baseline, which for commercial systems should mean an on-site inspection by an accredited professional at least once a year. Those inspections need consistent safety and performance protocols so that a report on a Perth warehouse means the same thing as one on a Parramatta shopping centre, and the results belong in a standardised digital record that follows the system from commissioning to decommissioning.</p>
+
+
+
+<p>Canberra already holds the levers to do this, because the Clean Energy Regulator oversees installer accreditation, product approval and an inspection program under the same regulations that were amended in October. A requirement to hold a maintenance plan and lodge periodic inspection records could be attached to mid-scale certificates without building a new agency, and energy and building ministers could adopt the same baseline for the existing fleet so that an owner with sites in four states deals with one set of rules.</p>
+
+
+
+<p>Other countries have tied public support to upkeep, and Japan has required projects certified under its feed-in tariff to lodge a business plan covering how the facility will be maintained since 2017, with loss of certification among the penalties for failing to comply.</p>
+
+
+
+<p>The usual objection to a mandate is cost, and the evidence from actively monitored portfolios supports the mandate. An analysis of corrective maintenance across 573 MW and 1,341 commercial assets recorded 2.37 truck rolls per megawatt against an industry average of six, which equates to about 60% lower maintenance cost.</p>
+
+
+
+<p>Building owners already accept scheduled, documented inspections of fire systems and lifts as a routine cost of holding the asset, and an electrical generator on the roof warrants the same discipline.</p>
+
+
+
+<p>I run a national maintenance business and would benefit from mandatory inspections, so I have rested this argument on our inspection data and the regulator’s own figures, both of which readers can check.</p>
+
+
+
+<p>Australia has decided that commercial solar is important enough to require on new buildings and to subsidise at up to 1 MW. A requirement that someone qualified checks each system once a year is a small addition to that policy, and it would decide whether the country gets the generation the scheme has already paid for, in addition to a far safer one as well.</p>
+
+
+
+<p><em>Author: Daniel Lazarus, Chief Executive Officer<a href="https://industrias.com.au/">, Industrias</a></em></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/23/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Sicona lands federal funding to build battery materials production pilot</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/23/sicona-lands-federal-funding-to-build-battery-materials-production-pilot/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/23/sicona-lands-federal-funding-to-build-battery-materials-production-pilot/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 23:22:00 +0000</pubDate>
+				<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19253</guid>
+
+					<description><![CDATA[Australian battery materials innovator Sicona Battery Technologies has secured more than $2.26 million in government funding to scale the manufacturing of its silicon-carbon anode material that promises increased energy density and faster charge rates for lithium batteries.]]></description>
+										<content:encoded><![CDATA[
+<p>Sicona Battery Technologies, spun out of the University of Wollongong, has a received $2,266,944 (USD 1,468,753) federal grant to establish a 10-tonne-per-annum commercial demonstration plant for the manufacture of coated spherical purified graphite, a key material in lithium-ion battery anodes.</p>
+
+
+
+<p>The project aims to demonstrate a domestic production process and support an integrated Australian battery materials supply chain.</p>
+
+
+
+<p>“This is <a href="https://www.pv-magazine-australia.com/2026/10/02/no-late-stage-growth-capital-for-battery-materials-manufacturing-risks-billions/">a real step toward sovereign capability</a> in battery materials,” the company said.</p>
+
+
+
+<p>Sicona has developed innovative <a href="https://www.pv-magazine-australia.com/2025/05/22/sicona-signs-15-million-licensing-agreement-with-indian-chemical-giant/">silicon carbon composite</a> and multifunctional polymer binder materials for the lithium-ion battery market. The company said its battery materials technology delivers a more than 20% increase in energy density and more than 40% increase in charging rates over conventional graphite-only lithium-ion battery cells.</p>
+
+
+
+<p>Sicona has acknowledged that while silicon-based anodes have the potential to deliver major improvements in battery energy, power and charging performance, successful commercialisation depends on materials that can be manufactured safely, economically, and at meaningful scale.</p>
+
+
+
+<p>The new funds, provided through the Australian government’s Industry Growth Program, will be used to help Wollongong-headquartered Sicona build a pilot manufacturing plant and demonstrate the capacity to scale the manufacturing process of coated spherical purified graphite.</p>
+
+
+
+<p>The project will deliver a 10-tonne-per-annum commercial demonstration plant. Sicona said the facility will feature its one-step reactor technology, enabling a &#8220;faster, cleaner and more efficient way to coat purified spherical graphite at larger scale.&#8221;</p>
+
+
+
+<p>The company said the new production facility will help build a vertically integrated domestic supply chain for battery materials, reducing reliance on concentrated global suppliers.</p>
+
+
+
+<p>The new funding comes after Sicona earlier this year landed a <a href="https://www.pv-magazine-australia.com/2026/06/29/nsw-battery-materials-company-lands-45-million-to-scale-manufacturing/">$45 million grant</a> from the&nbsp;Australian Renewable Energy Agency&nbsp;(ARENA) to build and operate a commercial-scale silicon-carbon battery anode material production facility&nbsp;in the Illawarra region.&nbsp;</p>
+
+
+
+<p>In the first stage, the facility is expected to be capable of producing up to 230 tonnes of its SiCx silicon-carbon battery anode material per year. Sicona is then planning to scale up to 6,500 tonnes the material a year with longer-term expansion potential to 26,500 tonnes per annum.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/23/sicona-lands-federal-funding-to-build-battery-materials-production-pilot/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Ampol gets green light for $225 million Evie Networks acquisition</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 22:19:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[electric vehicles]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19254</guid>
+
+					<description><![CDATA[Australia’s consumer watchdog has cleared petrol station giant Ampol’s $225 million purchase of Evie Networks, the operator of one of the country’s largest public electric vehicle charging networks.]]></description>
+										<content:encoded><![CDATA[
+<p>The Australian Competition and Consumer Commission (ACC) has approved petrol retailer and refiner Ampol’s $225 million (USD 145.7 million) acquisition of electric vehicle (EV) charging provider Evie Networks.</p>
+
+
+
+<p>The acquisition, <a href="https://www.pv-magazine-australia.com/2026/10/02/ampol-expands-ev-charging-network-with-225-million-buyout-of-evie-networks/">announced</a> in October 2026, is expected to add more than 1,030 EV charging bays to Ampol&#8217;s existing AmpCharge network, creating a combined platform of approximately 1,425 bays nationally, across more than 400 sites.</p>
+
+
+
+<p>Ampol Managing Director and Chief Executive Officer Matt Halliday said with EV adoption in Australia accelerating, the transaction provides a stronger footing for the petrol station giant to continue its EV charging rollout strategy.</p>
+
+
+
+<p>“The acquisition of Evie Networks will accelerate Ampol’s strategy to develop leading e-mobility charging solutions and participate in the long-term growth of Australia’s EV charging market,” he said.</p>
+
+
+
+<p>&#8220;Alongside the continued growth of our existing AmpCharge network, the acquisition will significantly expand our public charging footprint, helping to reduce range anxiety and provide confidence for customers when transitioning to EVs.&#8221;</p>
+
+
+
+<p>Ampol expects the transaction to be complete at the end of January 2027, subject to remaining transaction requirements being met, with integration planning well advanced.</p>
+
+
+
+<p>The ACCC approval, announced on 18 December, is subject to the expiry of the statutory 14-day review period.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>1414 Degrees moves to commercialise silicon nanoparticle anode material</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/22/1414-degrees-moves-to-commercialise-silicon-nanoparticle-anode-material/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/22/1414-degrees-moves-to-commercialise-silicon-nanoparticle-anode-material/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 03:56:00 +0000</pubDate>
+				<category><![CDATA[Research & Development]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19242</guid>
+
+					<description><![CDATA[Silicon battery pioneer and energy storage developer 1414 Degrees says it has taken the next step in commercialising its silicon nanoparticle anode material for lithium-ion batteries, teaming with the Rochester Institute of Technology in the United States to prototype cells.]]></description>
+										<content:encoded><![CDATA[
+<p>1414 Degrees has engaged the Battery Development Centre at Rochester Institute of Technology (RIT) in New York to deliver prototype battery cells for testing using its silicon nanoparticle (SiNTL) anode material.</p>
+
+
+
+<p>Adelaide-based <a href="https://www.pv-magazine-australia.com/2026/10/26/5b-pre-fab-solar-tech-gets-nod-for-1414-degrees-aurora-energy-precinct/">1414 Degrees</a>, which was originally founded as a long-duration <a href="https://www.pv-magazine-australia.com/2026/01/20/1414-degrees-scores-key-battery-approval-as-part-of-thermal-energy-storage-hopes/">thermal energy storage</a> company,&nbsp;said the cells are intended for evaluation by partners in Italy and Ukraine who will test them for space and drone applications.</p>
+
+
+
+<p>The company said its SiNTL anode material is designed to be simpler and substantially lower cost to manufacture than many competing approaches, while still delivering the performance battery customers require.</p>
+
+
+
+<p>1414 Degrees&nbsp;said trials of SiNTL test cells have demonstrated capacities of around 550 mAh/g, approximately 50% higher than conventional graphite anodes, and it&nbsp;is working toward an initial performance goal of 600 mAh/g, with further increases anticipated.</p>
+
+
+
+<p>RIT’s Battery Development Centre, which is operated in partnership&nbsp;with the New York Battery and Energy Storage Technology Consortium, is a rapid-prototyping facility that can build commercial-quality pouch and cylindrical cells.</p>
+
+
+
+<p>1414 Degrees said it will work with RIT to set parameters for turning SiNTL into electrodes and cells, including slurry, coating, calendering and formation. RIT will then build a run of prototype cells in several formats, with the first expected in March 2027, followed by delivery to commercial partners.</p>
+
+
+
+<p>Italian satellite manufacturer Space Industries will integrate and qualify cells at its Turin facility. with fellow Italian company Orbit Boy coordinating the space-testing program where energy density, reliability and cycling performance are important qualification parameters.</p>
+
+
+
+<p>In Ukraine, government-approved defence manufacturer Energia 2000 will test the cells across fixed-wing, heavy multi-rotor and first-person-view drones, with advisory firm Trecenta Systems supervising the six-stage program from cell validation to flight testing.</p>
+
+
+
+<p>Peter Yaron, who leads 1414 Degrees’ defence and aerospace division, said the prototype manufacturing and testing program is a significant milestone for the company.</p>
+
+
+
+<p>“Moving from making SiNTL material to putting it into cells our partners can test is the step that matters commercially,” he said. “We are handling export compliance at the same time, so it does not become the bottleneck.”</p>
+
+
+
+<p>The launch of the manufacturing and testing program comes as 1414 Degrees continues to scale-up production of its SiNTL material in Australia and the United States.</p>
+
+
+
+<p>In South Australia, equipment for the company’s manufacturing facility at Tonsley has been ordered and an agreement with Adelaide University to reproduce the production process is being finalised.</p>
+
+
+
+<p>Production of the SiNTL anode material is expected from March 2027, with material intended for development work with South Korean battery electrode and cell manufacturer JR Energy Solution (JRES).</p>
+
+
+
+<p>1414 Degrees earlier this year signed a letter of intent with JRES to jointly develop electrodes and battery cells incorporating its SiNTL anode material, with an initial focus on high-performance applications including defence, UAVs, space and robotics.</p>
+
+
+
+<p>1414 Degrees said this work will establish the technical base for an agreement covering scale-up and production of SiNTL-based battery cells at JRES’s facilities, providing the company with a pathway to scaled cell production in South Korea without needing to build its own manufacturing capability.</p>
+
+
+
+<p>In the US, the commissioning of 1414 Degrees-funded rotary furnace and related equipment at George Washington University has been delayed while the team waits for a system component.</p>
+
+
+
+<p>Scaled-up production, previously targeted to start in November 2026, is now expected early next year, with the equipment intended to lift output to 1-2 kg of silicon material a month.</p>
+
+
+
+<p>GWU is using existing equipment to supply material for the RIT cell builds while commissioning continues.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/22/1414-degrees-moves-to-commercialise-silicon-nanoparticle-anode-material/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Queensland power utilities go offline as cybersecurity risks rise</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/22/queensland-power-utilities-go-offline-as-cybersecurity-risks-rise/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/22/queensland-power-utilities-go-offline-as-cybersecurity-risks-rise/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 02:12:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[transmission]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19252</guid>
+
+					<description><![CDATA[Queensland’s two largest electricity distributors, Energex and Ergon Energy Network, have taken multiple online portals offline as a precaution amid escalating global cybersecurity threats and a wave of cyberattacks targeting Australian businesses.]]></description>
+										<content:encoded><![CDATA[
+<p>Queensland government-owned electricity distributors Energex and Ergon Energy Network, which operate under Energy Queensland, confirmed the shutdown in a public notice citing heightened global cybersecurity risks.</p>
+
+
+
+<p>“As a precautionary measure in response to the current heightened global cyber risk environment, Ergon Energy Network and Energex have temporarily taken our Electrical Partner, Customer Self Service and Retailer Portals offline to safeguard our systems,” the companies said in a statement.</p>
+
+
+
+<p>The move affects online services used by customers, electricity retailers and electrical contractors across Queensland.</p>
+
+
+
+<p>Energex, which operates the electricity distribution network across southeast Queensland, and Ergon, which serves regional and remote communities throughout the state, said there was currently no impact on the electricity network.  </p>
+
+
+
+<p>“This is a precautionary measure to protect your privacy, which is our priority,” a notice on Ergon’s customer portal said. “We continue to actively monitor and review our systems to manage potential risks. Importantly, there currently is no impact to the electricity network.,”</p>
+
+
+
+<p>No timeline was provided for restoring the online portals.</p>
+
+
+
+<p>Electrical contractors have been asked to defer non-urgent applications and requests while the online systems remain unavailable. Energy Queensland has confirmed interim manual arrangements while the portals stay offline.</p>
+
+
+
+<p>Neither public notice indicated that the companies had suffered a confirmed cyberattack or that customer information had been compromised.</p>
+
+
+
+<p>The precautionary shutdowns come amid a succession of cybersecurity incidents affecting some of Australia’s largest companies, raising concerns about the exposure of essential services and critical infrastructure.</p>
+
+
+
+<p>Woolworths, Australia Post, Bunnings and National Australia Bank are among the organisations that have disclosed cybersecurity incidents in recent weeks.</p>
+
+
+
+<p>Origin Energy, one of Australia’s largest electricity retailers, confirmed last week that it was investigating a breach involving its online customer portal, separate from an earlier incident affecting its subsidiary 1Bill.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/22/queensland-power-utilities-go-offline-as-cybersecurity-risks-rise/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Meridian gets green light for South Island solar farm</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/22/meridian-gets-green-light-for-south-island-solar-farm/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/22/meridian-gets-green-light-for-south-island-solar-farm/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 00:31:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19247</guid>
+
+					<description><![CDATA[New Zealand’s largest renewable electricity generator, Meridian Energy, has secured consent to build a 200 MW solar farm on the country’s South Island, adding to its growing pipeline of renewable energy developments.]]></description>
+										<content:encoded><![CDATA[
+<p>Meridian Energy is a step closer to commencing construction on what would be the gen-tailer’s first solar farm on New Zealand’s South Island, confirming it has been granted development consent to construct the 200 MW Swannanoa Solar Farm in North Canterbury.</p>
+
+
+
+<p>The proposed solar farm, planned for an approximately 252-hectare site about 12 kilometres northwest of Christchurch, would feature about 415,000 solar panels and once operational would generate an estimated 355 GWh of renewable electricity each year. The facility would connect to the national grid via existing high-voltage transmission lines that stretch across the property.</p>
+
+
+
+<p>Meridian, which holds about 19% of New Zealand’s retail connections, said the proposal also allows for the potential addition of a battery energy storage system (BESS), which would provide further flexibility to support the country’s electricity system.</p>
+
+
+
+<p>Meridian Chief Executive Mike Roan said securing consent for the Swannanoa project is an exciting milestone, and another example of the progress the company is making in building out a strong pipeline of renewable energy projects to help meet New Zealand&#8217;s growing electricity needs.</p>
+
+
+
+<p>“It’s fantastic to reach this milestone,” he said. “New Zealand needs much more renewable electricity to meet growing demand, and projects like Swannanoa could play an important role in delivering it.”</p>
+
+
+
+<p>Roan said Meridian’s growing pipeline of development projects offers “huge potential” to strengthen New Zealand’s electricity supply.</p>
+
+
+
+<p>The company is currently working on several projects, including the 130 MW <a href="https://www.pv-magazine-australia.com/2025/03/25/meridian-to-proceed-with-206-million-ruakaka-solar-farm/">Ruakākā Solar Farm</a> which is being built adjacent to the operational 100 MW <a href="https://www.pv-magazine-australia.com/2025/05/23/new-zealand-gentailer-completes-100-mw-battery-energy-storage-system/">Ruakākā BESS</a> near Whangārei on the west of the North Island.</p>
+
+
+
+<p>Other projects in its portfolio include the Bunnythorpe Energy Park, a 120 MW solar and battery project planned for Palmerston North, a 110 MW solar farm near <a href="https://www.pv-magazine-australia.com/press-releases/meridian-secures-consent-for-morrinsville-solar-farm/">Morrinsville</a>, and the proposed Waiinu Energy Park which would include 230 MW of solar alongside a 392 MW wind farm, and battery energy storage.</p>
+
+
+
+<p>It is also developing the Western Bays Solar Farm near Taupō which is to include 420 MW of solar generation and a 250 MW / 2,000 MWh BESS, and has teamed with Nova Energy to build the 400 MW <a href="https://www.pv-magazine-australia.com/2025/09/01/jv-partners-give-go-ahead-for-first-stage-of-400-mw-nz-solar-farm/">Te Rahui Solar Farm</a>, also near Taupō.</p>
+
+
+
+<p>The company said it has invested more than $830 million (NZD 1 billion) in the last five years and a further $1.65 billion is planned for the next three years. Meridian said the projects delivered so far, and in the next three years, will deliver almost 2,500 GWh of new annual generation, a 6% increase to the electricity system.</p>
+
+
+
+<p>The Swannanoa Solar Farm project is still subject to a final investment decision by Meridian’s board.&nbsp;</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/22/meridian-gets-green-light-for-south-island-solar-farm/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Who pays to protect date project starts earning?</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/22/who-pays-to-protect-date-project-starts-earning/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/22/who-pays-to-protect-date-project-starts-earning/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 23:53:00 +0000</pubDate>
+				<category><![CDATA[Markets & Policy]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19235</guid>
+
+					<description><![CDATA[A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case.]]></description>
+										<content:encoded><![CDATA[
+<p>Think about a hypothetical battery project that needs its main transformer on site in June. The supplier says it can make June if the order is released by September. The developer doesn’t expect to reach a final investment decision until November, and the contractor bidding for the EPC work has no authority to reserve a factory slot before it’s appointed.</p>
+
+
+
+<p>Everyone in that example knows the lead time, and the supplier has been clear about what it needs. The decision for the owner is how much it’s prepared to put at risk before November to protect the date the project starts earning.</p>
+
+
+
+<p>Before I started InfraDBM, I ran transformation projects at one of Australia’s largest electricity networks. In conversations with contractors and suppliers, I’ve come to see how much of a procurement outcome can be settled by decisions made before anyone is authorised to place an order.</p>
+
+
+
+<p>Experienced developers and EPC contractors already test specifications and lead times early, and some owners reserve capacity or buy critical equipment directly while other work carries on. A long development program gives them room to do that, but it doesn’t settle who can commit when the order deadline arrives before the money has been approved.</p>
+
+
+
+<p>A transformer quote gives the team a price and a lead time to work with. For the investment case, it matters whether the supplier has agreed to hold that delivery window, what it will cost to hold it and what happens if the project slips.</p>
+
+
+
+<p>Networks deal with the same problem at a much larger scale, and HumeLink shows one way through it. Transgrid used an approved early-works pathway to commit to long-lead equipment ahead of the main delivery approval.</p>
+
+
+
+<p>The Chichester Solar Gas Hybrid Project in the Pilbara is a developer’s version of the same idea. Alinta bought the main transformers and high-voltage switchgear directly while its EPC contractors handled most of the other procurement.</p>
+
+
+
+<p>Alinta reported that buying the equipment early took it off the critical path. The owner also had to manage the interfaces between the equipment it bought and the installation work it contracted out. That division of responsibility has to make sense for the project.</p>
+
+
+
+<p>Back on the battery project, by September I’d want the owner’s investment committee to see two figures. One is how much money the project could lose if it reserves the slot and the investment doesn’t go ahead or the design changes. The other is what it could cost to wait until November if the slot goes and energisation slips. That second figure could include extra financing and holding costs, deferred revenue and any effect on contracted milestones. It depends on whether the transformer would actually hold up energisation.</p>
+
+
+
+<p>A capped reservation may be worth paying for if the schedule is tight and the exposure from a delay is large. If the design is still moving or there’s enough time in the program to absorb a later delivery, waiting may be the better use of capital. The contract matters here. Before paying to reserve anything, the owner needs to know what the supplier will hold and how much of the payment the project could lose.</p>
+
+
+
+<p>I’d put the last date to make that decision in the investment papers alongside the date the equipment needs to be on site. Give the committee a recommendation and a clear limit on what the team can commit. If the decision is to wait, show what a later delivery would do to the business case. By November, that choice may already have been made by someone else taking the slot.</p>
+
+
+
+<p><em>Author: Catherine Federici, founder and Chief Executive Offcier, <a href="https://infradbm.com/">InfraDBM</a></em></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/22/who-pays-to-protect-date-project-starts-earning/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Huawei launches all-in-one residential energy system</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/22/huawei-launches-all-in-one-residential-energy-system/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/22/huawei-launches-all-in-one-residential-energy-system/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 22:49:00 +0000</pubDate>
+				<category><![CDATA[Technology & Products]]></category>
+		<category><![CDATA[Batteries]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Residential]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19241</guid>
+
+					<description><![CDATA[Chinese manufacturer Huawei has announced the Asia Pacific launch of an all-in-one residential energy system that integrates hybrid inverter, storage, and AI-powered energy management in one stackable unit. ]]></description>
+										<content:encoded><![CDATA[
+<p>Huawei Digital Power, the energy technology business unit of Chinese technology group <a href="https://www.pv-magazine.com/2026/11/03/huawei-plans-5-to-15-price-increases-for-solar-storage-equipment/">Huawei</a>, has launched its modular Luterra S2 all-in-one residential energy storage solution in the Asia Pacific.</p>
+
+
+
+<p>Steve Zhang, president of Huawei’s distributed PV and battery business, said the Luterra S2 is the industry’s first all-in-one residential energy system built on the company’s proprietary full-SiC (silicon carbide) architecture.</p>
+
+
+
+<p>&#8220;By combining full-SiC architecture, AI-driven energy management, and industry-leading safety, Luterra S2 is designed to be smaller, lighter, quieter, safer, smarter and more powerful than ever before,” he said.</p>
+
+
+
+<p>The Luterra S2 uses 5 kWh and 7 kWh battery modules featuring LFP technology and cells rated at 318 Ah. The 7 kWh module weighs 57 kg and provides 6.9 kWh of usable energy, while the 5 kWh module weighs 46 kg and provides 4.9 kWh. The system occupies 0.15 m2 of floor space and 0.69 m2 of wall space.</p>
+
+
+
+<p>Huawei said the residential system delivers power outputs of up to 10 kW in single-phase configurations and 20 kW in three-phase configurations, and can support up to three inverters operating in parallel and up to 48 battery modules, providing a combined capacity of 336 kWh.</p>
+
+
+
+<p>“It also supports integration with third-party inverters in existing photovoltaic installations, enables both grid-connected and off-grid operation, and provides monitoring of those inverters,” the company said.</p>
+
+
+
+<p>Huawei said the inverter incorporates Energy Boost technology, and has a peak efficiency in excess of 99%, while the low-load algorithm enables efficiency levels above 98.5%. The manufacturer said the system’s full charge-discharge round-trip efficiency exceeds 90%.</p>
+
+
+
+<p>The system also features Glacier Cooling, a technology that Huawei said reduces total heat generation by 33%.</p>
+
+
+
+<p>The company said the system has been designed for easy deployment, with integrated hand grips, stackable modules and plug-and-play connection enabling installation and commissioning in less than 10 minutes.</p>
+
+
+
+<p>Commissioning is carried out through automatic connectivity via Huawei Home Gateway, NearLink communication and dual-channel WLAN.</p>
+
+
+
+<p>Huawei said the Luterra S2 sets a new benchmark for residential energy solutions with pre-orders already surpassing 30,000 units, LUTERRA S2 has demonstrated strong market demand and growing recognition across the residential energy sector.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/22/huawei-launches-all-in-one-residential-energy-system/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Genex lands fresh funding to finish 2 GWh pumped hydro energy storage project</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/21/genex-lands-fresh-funding-to-finish-2-gwh-pumped-hydro-energy-storage-project/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/21/genex-lands-fresh-funding-to-finish-2-gwh-pumped-hydro-energy-storage-project/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 04:10:44 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[finance]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19238</guid>
+
+					<description><![CDATA[The 2 GWh Kidston pumped hydro energy storage project being developed in North Queensland is on track to commence commercial operations next year with the federal government tipping an additional $100 million in to help complete the project.]]></description>
+										<content:encoded><![CDATA[
+<p>The federal government&#8217;s $7 billion (USD 4.53 billion) Northern Australia Infrastructure Facility (NAIF) has announced $100 million in new financing for <a href="https://www.pv-magazine-australia.com/2026/09/02/genex-names-epc-contractor-for-reconfigured-solar-and-battery-project/">Genex Power&#8217;s</a> Kidston large-scale pumped hydro project in North Queensland.</p>
+
+
+
+<p>The additional funding brings NAIF&#8217;s total financing commitment for the estimated $1 billion project to $710 million, following an initial <a href="https://www.pv-magazine-australia.com/2019/07/11/genexs-kidston-pumped-hydro-project-lands-610-million-federal-loan/">$610 million loan&nbsp;</a>announced in 2019.</p>
+
+
+
+<p>One of Australia&#8217;s largest renewable energy infrastructure projects, the Kidston pumped hydro project is converting a former gold mine about 270 kilometres northwest of Townsville into one of the country’s biggest energy storage systems.</p>
+
+
+
+<p>The 250 MW / 2,000 MWh system utilises two existing mining pits as the upper and lower reservoirs, transforming the site into a renewable energy storage hub that can provide grid stability services and energy arbitrage across extended timeframes.</p>
+
+
+
+<p>The facility connects to the National Electricity Market (NEM) through a new 275 kV transmission line built by Powerlink Queensland and an existing 50 MW solar farm already operates beside the former mine.</p>
+
+
+
+<p>But the transformation of the mine is not finished yet. Initially due to be operational by 2024, the pumped hydro project was beset by delays and was finally registered with the Australian Energy Market Operator (AEMO) in late 2025. The pumped hydro project is now due to be ready for commercial operation by the middle of next year.</p>
+
+
+
+<p>Federal Resources Minister Madeleine King said <a href="https://www.pv-magazine-australia.com/2025/05/14/genex-reaches-construction-milestone-on-2-gwh-pumped-hydro-project-2/">construction of the project</a> is well advanced, with the project expected to be fully commissioned and online in 2027, adding that the new NAIF funding will support the project&#8217;s completion.</p>
+
+
+
+<p>“Turning an old gold mine into one of Australia’s largest energy storage projects is a pretty remarkable achievement,” she said.</p>
+
+
+
+<p>“This extra $100 million will help get Kidston finished and delivering reliable power into the North Queensland grid.”</p>
+
+
+
+<p>Genex, owned by Japanese utility <a href="https://www.pv-magazine-australia.com/2024/08/01/genex-power-381-million-takeover-by-japanese-utility-j-power-is-finalised/">J-Power</a>, commenced construction of the pumped hydro project in 2021 following financial close.</p>
+
+
+
+<p>EnergyAustralia holds dispatch rights for the Kidston pumped hydro facility through a binding energy storage services agreement with Genex.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/genex-lands-fresh-funding-to-finish-2-gwh-pumped-hydro-energy-storage-project/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Miner targets 86% renewables with off-grid hybrid energy system</title>
+		<link>https://www.pv-magazine-australia.com/2026/12/21/miner-targets-86-renewables-with-off-grid-hybrid-energy-system/</link>
+					<comments>https://www.pv-magazine-australia.com/2026/12/21/miner-targets-86-renewables-with-off-grid-hybrid-energy-system/#respond</comments>
+		
+		<dc:creator><![CDATA[David Carroll]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 01:12:00 +0000</pubDate>
+				<category><![CDATA[Applications & Installations]]></category>
+		<category><![CDATA[Energy Storage]]></category>
+		<category><![CDATA[Utility-scale]]></category>
+		<guid isPermaLink="false">https://www.pv-magazine-australia.com/?p=19237</guid>
+
+					<description><![CDATA[Remote power specialist Zenith Energy has signed on to deliver a hybrid renewable energy system – including solar and battery energy storage – to help power an off-gid gold mining operation in Western Australia with almost 90% renewables.]]></description>
+										<content:encoded><![CDATA[
+<p>Zenith Energy has inked an agreement to deliver an off-grid hybrid power plant that will mix solar, wind, and battery storage with some thermal generation to supply electricity to Minerals 260’s Bullabulling gold mining project in Western Australia’s Goldfields region.</p>
+
+
+
+<p>Perth-headquartered <a href="https://www.pv-magazine.com/2026/06/22/off-grid-mine-goes-155-consecutive-hours-on-100-renewable-energy/">Zenith</a> said it has signed an early works agreement (EWA) for a multi-stage hybrid power station to help power Minerals 260’s Bullabulling mine and processing plant about 65 kilometres west of Kalgoorlie.</p>
+
+
+
+<p>The arrangement contemplates a 20-year power purchase agreement (PPA) under which Zenith would build, own, operate and maintain the facilities. Execution of the PPA is expected following a final investment decision, targeted for early next year.</p>
+
+
+
+<p>Zenith Managing Director Hamish Moffat said the EWA enables procurement of long-lead items, including generators, solar panels and battery equipment, alongside engineering design and detailed modelling of the generation facilities and distribution system.</p>
+
+
+
+<p>“This agreement enables us to advance engineering and secure long-lead equipment, supporting the project’s development schedule and a reliable, cost-competitive power solution that can grow with the operation and incorporate increasing levels of renewable energy,” he said.</p>
+
+
+
+<p>The power plant is expected to be built in stages with the initial phase combining solar, battery energy storage and some thermal generation. The second stage would add additional generation capacity, including wind.</p>
+
+
+
+<p>The first stage of the power plant is expected to run the mine and processing plant on an average of 59% renewables, rising to approximately 86% with the second stage.</p>
+
+
+
+<p>Minerals 260 Managing Director Luke McFadyen said the agreement with Zenith follows a competitive tender and advances power planning before the company makes its final investment decision.</p>
+
+
+
+<p>“Signing the early works agreement is an important step in de-risking the Bullabulling development schedule,” he said.</p>
+
+
+
+<p>“The off-grid hybrid solution delivers reliable and cost-competitive power from day one at Bullabulling.”</p>
+
+
+
+<p>Zenith’s signing of the EWA comes as it looks to deploy United States-headquartered cleantech software company Kitu’s Convoy platform to coordinate its residential solar assets.</p>
+
+
+
+<p>Kitu said Convoy energy management platform delivers end-to-end connectivity, control, and communication across distributed energy resources such as solar inverters, batteries and electric vehicle (EV) chargers.</p>
+
+
+
+<p>Jason Good, Connected Energy Executive at Zenith, said the platform will provide real-time visibility and control of residential PV assets connected to its urban microgrids, helping maximise renewable output while maintaining reliable power for its customers.</p>
+
+
+
+<p>“It gives us the visibility and control we need to get the most out of every residential PV asset connected to our urban microgrids,” he said. “As we bring more renewables and storage into our urban microgrid projects and systems, smart, real-time coordination becomes critical to delivering reliable, lower-cost power for our customers.”</p>
+
+
+
+<p>Zenith, which has more than 1.3 GW contracted capacity across its off-grid power generation assets and urban microgrids, said the deployment is expected to go live in 2027, with testing of the Convoy platform already under way.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.pv-magazine-australia.com/2026/12/21/miner-targets-86-renewables-with-off-grid-hybrid-energy-system/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
